@@ -1,0 +1,955 @@
+{
+  "metadata": {
+    "source_file": "District wise collection of ration card holders.pdf",
+    "file_type": "PDF",
+    "sha256": "78625b5ec44418ab575fff13b229f48b2ed41ecbf6d9356054c831f1c2999fcf",
+    "converted_at": "2026-12-14T06:28:52.484863+00:00",
+    "dataset_id": "ration_card",
+    "title": "District-wise Number of Ration Cards",
+    "annexure": "4.10",
+    "reporting_period": "As on 31 December 2025",
+    "unit": "Number of ration cards",
+    "column_labels": [
+      "BPL",
+      "AAY",
+      "PHH",
+      "PHH Farmers",
+      "NPH",
+      "Annapurna",
+      "White",
+      "Total Ration Cards"
+    ],
+    "column_order": [
+      "bpl",
+      "aay",
+      "phh",
+      "phh_farmers",
+      "nph",
+      "annapurna",
+      "white",
+      "total_ration_cards"
+    ],
+    "extraction_method": "dataset_specific_mapping"
+  },
+  "validation": {
+    "expected_district_rows": 35,
+    "extracted_district_rows": 35,
+    "row_count_match": true,
+    "duplicate_district_keys": [],
+    "review_required_rows": 0,
+    "ready_for_dashboard": true
+  },
+  "data": [
+    {
+      "district": "Mumbai",
+      "district_key": "mumbai",
+      "bpl": 24424,
+      "aay": 20432,
+      "phh": 1886764,
+      "phh_farmers": 0,
+      "nph": 1513820,
+      "annapurna": 0,
+      "white": 950262,
+      "total_ration_cards": 4395702,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 16,
+        "source_values": {
+          "bpl": "24,424",
+          "aay": "20,432",
+          "phh": "18,86,764",
+          "phh_farmers": "0",
+          "nph": "15,13,820",
+          "annapurna": "0",
+          "white": "9,50,262",
+          "total_ration_cards": "43,95,702"
+        }
+      }
+    },
+    {
+      "district": "Thane",
+      "district_key": "thane",
+      "bpl": 58001,
+      "aay": 48765,
+      "phh": 57821,
+      "phh_farmers": 0,
+      "nph": 41282,
+      "annapurna": 0,
+      "white": 4829,
+      "total_ration_cards": 210698,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 17,
+        "source_values": {
+          "bpl": "58,001",
+          "aay": "48,765",
+          "phh": "57,821",
+          "phh_farmers": "0",
+          "nph": "41,282",
+          "annapurna": "0",
+          "white": "4,829",
+          "total_ration_cards": "2,10,698"
+        }
+      }
+    },
+    {
+      "district": "Palghar",
+      "district_key": "palghar",
+      "bpl": 100571,
+      "aay": 99076,
+      "phh": 216196,
+      "phh_farmers": 0,
+      "nph": 290139,
+      "annapurna": 0,
+      "white": 42896,
+      "total_ration_cards": 748878,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 18,
+        "source_values": {
+          "bpl": "1,00,571",
+          "aay": "99,076",
+          "phh": "2,16,196",
+          "phh_farmers": "0",
+          "nph": "2,90,139",
+          "annapurna": "0",
+          "white": "42,896",
+          "total_ration_cards": "7,48,878"
+        }
+      }
+    },
+    {
+      "district": "Raigad",
+      "district_key": "raigad",
+      "bpl": 99080,
+      "aay": 85252,
+      "phh": 283194,
+      "phh_farmers": 0,
+      "nph": 222093,
+      "annapurna": 0,
+      "white": 120593,
+      "total_ration_cards": 810212,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 19,
+        "source_values": {
+          "bpl": "99,080",
+          "aay": "85,252",
+          "phh": "2,83,194",
+          "phh_farmers": "0",
+          "nph": "2,22,093",
+          "annapurna": "0",
+          "white": "1,20,593",
+          "total_ration_cards": "8,10,212"
+        }
+      }
+    },
+    {
+      "district": "Ratnagiri",
+      "district_key": "ratnagiri",
+      "bpl": 46859,
+      "aay": 40285,
+      "phh": 200162,
+      "phh_farmers": 0,
+      "nph": 116512,
+      "annapurna": 0,
+      "white": 44852,
+      "total_ration_cards": 448670,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 20,
+        "source_values": {
+          "bpl": "46,859",
+          "aay": "40,285",
+          "phh": "2,00,162",
+          "phh_farmers": "0",
+          "nph": "1,16,512",
+          "annapurna": "0",
+          "white": "44,852",
+          "total_ration_cards": "4,48,670"
+        }
+      }
+    },
+    {
+      "district": "Sindhudurg",
+      "district_key": "sindhudurg",
+      "bpl": 45548,
+      "aay": 21500,
+      "phh": 110398,
+      "phh_farmers": 0,
+      "nph": 40283,
+      "annapurna": 0,
+      "white": 22719,
+      "total_ration_cards": 240448,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 21,
+        "source_values": {
+          "bpl": "45,548",
+          "aay": "21,500",
+          "phh": "1,10,398",
+          "phh_farmers": "0",
+          "nph": "40,283",
+          "annapurna": "0",
+          "white": "22,719",
+          "total_ration_cards": "2,40,448"
+        }
+      }
+    },
+    {
+      "district": "Nashik",
+      "district_key": "nashik",
+      "bpl": 325531,
+      "aay": 194141,
+      "phh": 374576,
+      "phh_farmers": 0,
+      "nph": 621544,
+      "annapurna": 0,
+      "white": 107057,
+      "total_ration_cards": 1622849,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 22,
+        "source_values": {
+          "bpl": "3,25,531",
+          "aay": "1,94,141",
+          "phh": "3,74,576",
+          "phh_farmers": "0",
+          "nph": "6,21,544",
+          "annapurna": "0",
+          "white": "1,07,057",
+          "total_ration_cards": "16,22,849"
+        }
+      }
+    },
+    {
+      "district": "Dhule",
+      "district_key": "dhule",
+      "bpl": 123999,
+      "aay": 75783,
+      "phh": 130483,
+      "phh_farmers": 0,
+      "nph": 188372,
+      "annapurna": 0,
+      "white": 18384,
+      "total_ration_cards": 537021,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 23,
+        "source_values": {
+          "bpl": "1,23,999",
+          "aay": "75,783",
+          "phh": "1,30,483",
+          "phh_farmers": "0",
+          "nph": "1,88,372",
+          "annapurna": "0",
+          "white": "18,384",
+          "total_ration_cards": "5,37,021"
+        }
+      }
+    },
+    {
+      "district": "Nandurbar",
+      "district_key": "nandurbar",
+      "bpl": 100712,
+      "aay": 106180,
+      "phh": 87822,
+      "phh_farmers": 0,
+      "nph": 96264,
+      "annapurna": 0,
+      "white": 11514,
+      "total_ration_cards": 402492,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 24,
+        "source_values": {
+          "bpl": "1,00,712",
+          "aay": "1,06,180",
+          "phh": "87,822",
+          "phh_farmers": "0",
+          "nph": "96,264",
+          "annapurna": "0",
+          "white": "11,514",
+          "total_ration_cards": "4,02,492"
+        }
+      }
+    },
+    {
+      "district": "Jalgaon",
+      "district_key": "jalgaon",
+      "bpl": 214481,
+      "aay": 134512,
+      "phh": 311683,
+      "phh_farmers": 0,
+      "nph": 411892,
+      "annapurna": 0,
+      "white": 72222,
+      "total_ration_cards": 1144790,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 25,
+        "source_values": {
+          "bpl": "2,14,481",
+          "aay": "1,34,512",
+          "phh": "3,11,683",
+          "phh_farmers": "0",
+          "nph": "4,11,892",
+          "annapurna": "0",
+          "white": "72,222",
+          "total_ration_cards": "11,44,790"
+        }
+      }
+    },
+    {
+      "district": "Ahmednagar",
+      "district_key": "ahmednagar",
+      "bpl": 216133,
+      "aay": 87069,
+      "phh": 435955,
+      "phh_farmers": 0,
+      "nph": 307186,
+      "annapurna": 0,
+      "white": 49482,
+      "total_ration_cards": 1095825,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 26,
+        "source_values": {
+          "bpl": "2,16,133",
+          "aay": "87,069",
+          "phh": "4,35,955",
+          "phh_farmers": "0",
+          "nph": "3,07,186",
+          "annapurna": "0",
+          "white": "49,482",
+          "total_ration_cards": "10,95,825"
+        }
+      }
+    },
+    {
+      "district": "Pune",
+      "district_key": "pune",
+      "bpl": 0,
+      "aay": 55767,
+      "phh": 956463,
+      "phh_farmers": 0,
+      "nph": 749062,
+      "annapurna": 0,
+      "white": 181693,
+      "total_ration_cards": 1942985,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 27,
+        "source_values": {
+          "bpl": "0",
+          "aay": "55,767",
+          "phh": "9,56,463",
+          "phh_farmers": "0",
+          "nph": "7,49,062",
+          "annapurna": "0",
+          "white": "1,81,693",
+          "total_ration_cards": "19,42,985"
+        }
+      }
+    },
+    {
+      "district": "Satara",
+      "district_key": "satara",
+      "bpl": 120341,
+      "aay": 27013,
+      "phh": 294153,
+      "phh_farmers": 0,
+      "nph": 239934,
+      "annapurna": 0,
+      "white": 29057,
+      "total_ration_cards": 710498,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 28,
+        "source_values": {
+          "bpl": "1,20,341",
+          "aay": "27,013",
+          "phh": "2,94,153",
+          "phh_farmers": "0",
+          "nph": "2,39,934",
+          "annapurna": "0",
+          "white": "29,057",
+          "total_ration_cards": "7,10,498"
+        }
+      }
+    },
+    {
+      "district": "Sangli",
+      "district_key": "sangli",
+      "bpl": 43883,
+      "aay": 30788,
+      "phh": 353236,
+      "phh_farmers": 0,
+      "nph": 244144,
+      "annapurna": 0,
+      "white": 82492,
+      "total_ration_cards": 754543,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 29,
+        "source_values": {
+          "bpl": "43,883",
+          "aay": "30,788",
+          "phh": "3,53,236",
+          "phh_farmers": "0",
+          "nph": "2,44,144",
+          "annapurna": "0",
+          "white": "82,492",
+          "total_ration_cards": "7,54,543"
+        }
+      }
+    },
+    {
+      "district": "Solapur",
+      "district_key": "solapur",
+      "bpl": 173866,
+      "aay": 56466,
+      "phh": 326167,
+      "phh_farmers": 0,
+      "nph": 473541,
+      "annapurna": 0,
+      "white": 77379,
+      "total_ration_cards": 1107419,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 30,
+        "source_values": {
+          "bpl": "1,73,866",
+          "aay": "56,466",
+          "phh": "3,26,167",
+          "phh_farmers": "0",
+          "nph": "4,73,541",
+          "annapurna": "0",
+          "white": "77,379",
+          "total_ration_cards": "11,07,419"
+        }
+      }
+    },
+    {
+      "district": "Kolhapur",
+      "district_key": "kolhapur",
+      "bpl": 146976,
+      "aay": 53215,
+      "phh": 395226,
+      "phh_farmers": 0,
+      "nph": 332200,
+      "annapurna": 0,
+      "white": 104437,
+      "total_ration_cards": 1032054,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 31,
+        "source_values": {
+          "bpl": "1,46,976",
+          "aay": "53,215",
+          "phh": "3,95,226",
+          "phh_farmers": "0",
+          "nph": "3,32,200",
+          "annapurna": "0",
+          "white": "1,04,437",
+          "total_ration_cards": "10,32,054"
+        }
+      }
+    },
+    {
+      "district": "Chhatrapati Sambhajinagar",
+      "district_key": "chhatrapati_sambhajinagar",
+      "bpl": 123058,
+      "aay": 66560,
+      "phh": 363356,
+      "phh_farmers": 52505,
+      "nph": 245218,
+      "annapurna": 0,
+      "white": 8131,
+      "total_ration_cards": 858828,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 33,
+        "source_values": {
+          "bpl": "1,23,058",
+          "aay": "66,560",
+          "phh": "3,63,356",
+          "phh_farmers": "52,505",
+          "nph": "2,45,218",
+          "annapurna": "0",
+          "white": "8,131",
+          "total_ration_cards": "8,58,828"
+        }
+      }
+    },
+    {
+      "district": "Jalna",
+      "district_key": "jalna",
+      "bpl": 112346,
+      "aay": 45056,
+      "phh": 196849,
+      "phh_farmers": 32180,
+      "nph": 32561,
+      "annapurna": 0,
+      "white": 3623,
+      "total_ration_cards": 422615,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 35,
+        "source_values": {
+          "bpl": "1,12,346",
+          "aay": "45,056",
+          "phh": "1,96,849",
+          "phh_farmers": "32,180",
+          "nph": "32,561",
+          "annapurna": "0",
+          "white": "3,623",
+          "total_ration_cards": "4,22,615"
+        }
+      }
+    },
+    {
+      "district": "Parbhani",
+      "district_key": "parbhani",
+      "bpl": 72868,
+      "aay": 44773,
+      "phh": 176681,
+      "phh_farmers": 43743,
+      "nph": 95064,
+      "annapurna": 0,
+      "white": 4103,
+      "total_ration_cards": 437232,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 36,
+        "source_values": {
+          "bpl": "72,868",
+          "aay": "44,773",
+          "phh": "1,76,681",
+          "phh_farmers": "43,743",
+          "nph": "95,064",
+          "annapurna": "0",
+          "white": "4,103",
+          "total_ration_cards": "4,37,232"
+        }
+      }
+    },
+    {
+      "district": "Hingoli",
+      "district_key": "hingoli",
+      "bpl": 15260,
+      "aay": 29682,
+      "phh": 146273,
+      "phh_farmers": 36598,
+      "nph": 26755,
+      "annapurna": 0,
+      "white": 3279,
+      "total_ration_cards": 257847,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 37,
+        "source_values": {
+          "bpl": "15,260",
+          "aay": "29,682",
+          "phh": "1,46,273",
+          "phh_farmers": "36,598",
+          "nph": "26,755",
+          "annapurna": "0",
+          "white": "3,279",
+          "total_ration_cards": "2,57,847"
+        }
+      }
+    },
+    {
+      "district": "Beed",
+      "district_key": "beed",
+      "bpl": 230112,
+      "aay": 38762,
+      "phh": 127168,
+      "phh_farmers": 119883,
+      "nph": 44363,
+      "annapurna": 0,
+      "white": 6859,
+      "total_ration_cards": 567147,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 38,
+        "source_values": {
+          "bpl": "2,30,112",
+          "aay": "38,762",
+          "phh": "1,27,168",
+          "phh_farmers": "1,19,883",
+          "nph": "44,363",
+          "annapurna": "0",
+          "white": "6,859",
+          "total_ration_cards": "5,67,147"
+        }
+      }
+    },
+    {
+      "district": "Nanded",
+      "district_key": "nanded",
+      "bpl": 0,
+      "aay": 78819,
+      "phh": 471464,
+      "phh_farmers": 69714,
+      "nph": 52377,
+      "annapurna": 0,
+      "white": 11823,
+      "total_ration_cards": 684197,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 39,
+        "source_values": {
+          "bpl": "0",
+          "aay": "78,819",
+          "phh": "4,71,464",
+          "phh_farmers": "69,714",
+          "nph": "52,377",
+          "annapurna": "0",
+          "white": "11,823",
+          "total_ration_cards": "6,84,197"
+        }
+      }
+    },
+    {
+      "district": "Dharashiv",
+      "district_key": "dharashiv",
+      "bpl": 104315,
+      "aay": 38183,
+      "phh": 117014,
+      "phh_farmers": 49768,
+      "nph": 35523,
+      "annapurna": 0,
+      "white": 11694,
+      "total_ration_cards": 356497,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 40,
+        "source_values": {
+          "bpl": "1,04,315",
+          "aay": "38,183",
+          "phh": "1,17,014",
+          "phh_farmers": "49,768",
+          "nph": "35,523",
+          "annapurna": "0",
+          "white": "11,694",
+          "total_ration_cards": "3,56,497"
+        }
+      }
+    },
+    {
+      "district": "Latur",
+      "district_key": "latur",
+      "bpl": 85854,
+      "aay": 42368,
+      "phh": 274900,
+      "phh_farmers": 42486,
+      "nph": 27041,
+      "annapurna": 0,
+      "white": 21322,
+      "total_ration_cards": 493971,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 41,
+        "source_values": {
+          "bpl": "85,854",
+          "aay": "42,368",
+          "phh": "2,74,900",
+          "phh_farmers": "42,486",
+          "nph": "27,041",
+          "annapurna": "0",
+          "white": "21,322",
+          "total_ration_cards": "4,93,971"
+        }
+      }
+    },
+    {
+      "district": "Buldhana",
+      "district_key": "buldhana",
+      "bpl": 64024,
+      "aay": 126926,
+      "phh": 277289,
+      "phh_farmers": 54631,
+      "nph": 67226,
+      "annapurna": 0,
+      "white": 14446,
+      "total_ration_cards": 604542,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 42,
+        "source_values": {
+          "bpl": "64,024",
+          "aay": "1,26,926",
+          "phh": "2,77,289",
+          "phh_farmers": "54,631",
+          "nph": "67,226",
+          "annapurna": "0",
+          "white": "14,446",
+          "total_ration_cards": "6,04,542"
+        }
+      }
+    },
+    {
+      "district": "Akola",
+      "district_key": "akola",
+      "bpl": 45838,
+      "aay": 41055,
+      "phh": 245548,
+      "phh_farmers": 24509,
+      "nph": 79765,
+      "annapurna": 0,
+      "white": 15613,
+      "total_ration_cards": 452328,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 43,
+        "source_values": {
+          "bpl": "45,838",
+          "aay": "41,055",
+          "phh": "2,45,548",
+          "phh_farmers": "24,509",
+          "nph": "79,765",
+          "annapurna": "0",
+          "white": "15,613",
+          "total_ration_cards": "4,52,328"
+        }
+      }
+    },
+    {
+      "district": "Washim",
+      "district_key": "washim",
+      "bpl": 50773,
+      "aay": 66862,
+      "phh": 148764,
+      "phh_farmers": 8647,
+      "nph": 20965,
+      "annapurna": 0,
+      "white": 10456,
+      "total_ration_cards": 306467,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 44,
+        "source_values": {
+          "bpl": "50,773",
+          "aay": "66,862",
+          "phh": "1,48,764",
+          "phh_farmers": "8,647",
+          "nph": "20,965",
+          "annapurna": "0",
+          "white": "10,456",
+          "total_ration_cards": "3,06,467"
+        }
+      }
+    },
+    {
+      "district": "Amravati",
+      "district_key": "amravati",
+      "bpl": 129456,
+      "aay": 46839,
+      "phh": 337835,
+      "phh_farmers": 67510,
+      "nph": 71237,
+      "annapurna": 0,
+      "white": 14476,
+      "total_ration_cards": 667353,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 45,
+        "source_values": {
+          "bpl": "1,29,456",
+          "aay": "46,839",
+          "phh": "3,37,835",
+          "phh_farmers": "67,510",
+          "nph": "71,237",
+          "annapurna": "0",
+          "white": "14,476",
+          "total_ration_cards": "6,67,353"
+        }
+      }
+    },
+    {
+      "district": "Yavatmal",
+      "district_key": "yavatmal",
+      "bpl": 135362,
+      "aay": 141887,
+      "phh": 282015,
+      "phh_farmers": 53778,
+      "nph": 51913,
+      "annapurna": 0,
+      "white": 15293,
+      "total_ration_cards": 680248,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 46,
+        "source_values": {
+          "bpl": "1,35,362",
+          "aay": "1,41,887",
+          "phh": "2,82,015",
+          "phh_farmers": "53,778",
+          "nph": "51,913",
+          "annapurna": "0",
+          "white": "15,293",
+          "total_ration_cards": "6,80,248"
+        }
+      }
+    },
+    {
+      "district": "Wardha",
+      "district_key": "wardha",
+      "bpl": 43806,
+      "aay": 49566,
+      "phh": 193298,
+      "phh_farmers": 8820,
+      "nph": 26120,
+      "annapurna": 0,
+      "white": 12612,
+      "total_ration_cards": 334222,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 47,
+        "source_values": {
+          "bpl": "43,806",
+          "aay": "49,566",
+          "phh": "1,93,298",
+          "phh_farmers": "8,820",
+          "nph": "26,120",
+          "annapurna": "0",
+          "white": "12,612",
+          "total_ration_cards": "3,34,222"
+        }
+      }
+    },
+    {
+      "district": "Nagpur",
+      "district_key": "nagpur",
+      "bpl": 116550,
+      "aay": 127422,
+      "phh": 595167,
+      "phh_farmers": 0,
+      "nph": 404607,
+      "annapurna": 0,
+      "white": 73484,
+      "total_ration_cards": 1317230,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 48,
+        "source_values": {
+          "bpl": "1,16,550",
+          "aay": "1,27,422",
+          "phh": "5,95,167",
+          "phh_farmers": "0",
+          "nph": "4,04,607",
+          "annapurna": "0",
+          "white": "73,484",
+          "total_ration_cards": "13,17,230"
+        }
+      }
+    },
+    {
+      "district": "Bhandara",
+      "district_key": "bhandara",
+      "bpl": 75770,
+      "aay": 67181,
+      "phh": 113578,
+      "phh_farmers": 0,
+      "nph": 23790,
+      "annapurna": 0,
+      "white": 12884,
+      "total_ration_cards": 293203,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 49,
+        "source_values": {
+          "bpl": "75,770",
+          "aay": "67,181",
+          "phh": "1,13,578",
+          "phh_farmers": "0",
+          "nph": "23,790",
+          "annapurna": "0",
+          "white": "12,884",
+          "total_ration_cards": "2,93,203"
+        }
+      }
+    },
+    {
+      "district": "Gondia",
+      "district_key": "gondia",
+      "bpl": 81561,
+      "aay": 82572,
+      "phh": 114819,
+      "phh_farmers": 0,
+      "nph": 60123,
+      "annapurna": 0,
+      "white": 7691,
+      "total_ration_cards": 346766,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 50,
+        "source_values": {
+          "bpl": "81,561",
+          "aay": "82,572",
+          "phh": "1,14,819",
+          "phh_farmers": "0",
+          "nph": "60,123",
+          "annapurna": "0",
+          "white": "7,691",
+          "total_ration_cards": "3,46,766"
+        }
+      }
+    },
+    {
+      "district": "Chandrapur",
+      "district_key": "chandrapur",
+      "bpl": 0,
+      "aay": 142710,
+      "phh": 294109,
+      "phh_farmers": 0,
+      "nph": 60488,
+      "annapurna": 0,
+      "white": 26899,
+      "total_ration_cards": 524206,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 51,
+        "source_values": {
+          "bpl": "0",
+          "aay": "1,42,710",
+          "phh": "2,94,109",
+          "phh_farmers": "0",
+          "nph": "60,488",
+          "annapurna": "0",
+          "white": "26,899",
+          "total_ration_cards": "5,24,206"
+        }
+      }
+    },
+    {
+      "district": "Gadchiroli",
+      "district_key": "gadchiroli",
+      "bpl": 24851,
+      "aay": 102553,
+      "phh": 126610,
+      "phh_farmers": 0,
+      "nph": 15524,
+      "annapurna": 0,
+      "white": 7232,
+      "total_ration_cards": 276770,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 52,
+        "source_values": {
+          "bpl": "24,851",
+          "aay": "1,02,553",
+          "phh": "1,26,610",
+          "phh_farmers": "0",
+          "nph": "15,524",
+          "annapurna": "0",
+          "white": "7,232",
+          "total_ration_cards": "2,76,770"
+        }
+      }
+    }
+  ],
+  "review_required": []
+}

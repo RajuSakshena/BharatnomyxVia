@@ -1,0 +1,763 @@
+{
+  "metadata": {
+    "source_file": "District wise human development index.pdf",
+    "file_type": "PDF",
+    "sha256": "426bc0f13bb58ae32e41ecec3de15d187106591225a5297fbc402f3d87079270",
+    "converted_at": "2026-12-14T06:28:52.484863+00:00",
+    "dataset_id": "human_development",
+    "title": "District-wise Human Development Index",
+    "annexure": "10.18",
+    "reporting_period": "2011",
+    "unit": "Source-specific units",
+    "column_labels": [
+      "Total Literacy Rate (2011)",
+      "Gross Enrolment Ratio (2011-12)",
+      "Infant Mortality Rate (2007-08)",
+      "PCDDP Constant Price (1999-2000)",
+      "Human Development Index (HDI) 2011",
+      "HDI Status"
+    ],
+    "column_order": [
+      "total_literacy_rate_2011",
+      "gross_enrolment_ratio_2011_12",
+      "infant_mortality_rate_2007_08",
+      "pcddp_constant_price_1999_2000",
+      "hdi_2011"
+    ],
+    "extraction_method": "dataset_specific_mapping"
+  },
+  "validation": {
+    "expected_district_rows": 34,
+    "extracted_district_rows": 34,
+    "row_count_match": true,
+    "duplicate_district_keys": [],
+    "review_required_rows": 1,
+    "ready_for_dashboard": false
+  },
+  "data": [
+    {
+      "district": "Nandurbar",
+      "district_key": "nandurbar",
+      "total_literacy_rate_2011": 63.0,
+      "gross_enrolment_ratio_2011_12": 67.7,
+      "infant_mortality_rate_2007_08": 75,
+      "pcddp_constant_price_1999_2000": 19156,
+      "hdi_2011": 0.604,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 19,
+        "source_values": {
+          "total_literacy_rate_2011": "63.0",
+          "gross_enrolment_ratio_2011_12": "67.7",
+          "infant_mortality_rate_2007_08": "75",
+          "pcddp_constant_price_1999_2000": "19,156",
+          "hdi_2011": "0.604"
+        }
+      },
+      "hdi_status": "Low"
+    },
+    {
+      "district": "Gadchiroli",
+      "district_key": "gadchiroli",
+      "total_literacy_rate_2011": 70.6,
+      "gross_enrolment_ratio_2011_12": 80.7,
+      "infant_mortality_rate_2007_08": 63,
+      "pcddp_constant_price_1999_2000": 14913,
+      "hdi_2011": 0.608,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 20,
+        "source_values": {
+          "total_literacy_rate_2011": "70.6",
+          "gross_enrolment_ratio_2011_12": "80.7",
+          "infant_mortality_rate_2007_08": "63",
+          "pcddp_constant_price_1999_2000": "14,913",
+          "hdi_2011": "0.608"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Washim",
+      "district_key": "washim",
+      "total_literacy_rate_2011": 81.7,
+      "gross_enrolment_ratio_2011_12": 88.0,
+      "infant_mortality_rate_2007_08": 46,
+      "pcddp_constant_price_1999_2000": 14885,
+      "hdi_2011": 0.646,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 21,
+        "source_values": {
+          "total_literacy_rate_2011": "81.7",
+          "gross_enrolment_ratio_2011_12": "88.0",
+          "infant_mortality_rate_2007_08": "46",
+          "pcddp_constant_price_1999_2000": "14,885",
+          "hdi_2011": "0.646"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Hingoli",
+      "district_key": "hingoli",
+      "total_literacy_rate_2011": 76.0,
+      "gross_enrolment_ratio_2011_12": 78.7,
+      "infant_mortality_rate_2007_08": 50,
+      "pcddp_constant_price_1999_2000": 18286,
+      "hdi_2011": 0.648,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 22,
+        "source_values": {
+          "total_literacy_rate_2011": "76.0",
+          "gross_enrolment_ratio_2011_12": "78.7",
+          "infant_mortality_rate_2007_08": "50",
+          "pcddp_constant_price_1999_2000": "18,286",
+          "hdi_2011": "0.648"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Dharashiv",
+      "district_key": "dharashiv",
+      "total_literacy_rate_2011": 76.3,
+      "gross_enrolment_ratio_2011_12": 81.9,
+      "infant_mortality_rate_2007_08": 50,
+      "pcddp_constant_price_1999_2000": 17847,
+      "hdi_2011": 0.649,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 23,
+        "source_values": {
+          "total_literacy_rate_2011": "76.3",
+          "gross_enrolment_ratio_2011_12": "81.9",
+          "infant_mortality_rate_2007_08": "50",
+          "pcddp_constant_price_1999_2000": "17,847",
+          "hdi_2011": "0.649"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Nanded",
+      "district_key": "nanded",
+      "total_literacy_rate_2011": 76.9,
+      "gross_enrolment_ratio_2011_12": 80.3,
+      "infant_mortality_rate_2007_08": 30,
+      "pcddp_constant_price_1999_2000": 18155,
+      "hdi_2011": 0.657,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 24,
+        "source_values": {
+          "total_literacy_rate_2011": "76.9",
+          "gross_enrolment_ratio_2011_12": "80.3",
+          "infant_mortality_rate_2007_08": "30",
+          "pcddp_constant_price_1999_2000": "18,155",
+          "hdi_2011": "0.657"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Jalna",
+      "district_key": "jalna",
+      "total_literacy_rate_2011": 73.6,
+      "gross_enrolment_ratio_2011_12": 83.7,
+      "infant_mortality_rate_2007_08": 48,
+      "pcddp_constant_price_1999_2000": 20565,
+      "hdi_2011": 0.663,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 25,
+        "source_values": {
+          "total_literacy_rate_2011": "73.6",
+          "gross_enrolment_ratio_2011_12": "83.7",
+          "infant_mortality_rate_2007_08": "48",
+          "pcddp_constant_price_1999_2000": "20,565",
+          "hdi_2011": "0.663"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Latur",
+      "district_key": "latur",
+      "total_literacy_rate_2011": 79.0,
+      "gross_enrolment_ratio_2011_12": 91.1,
+      "infant_mortality_rate_2007_08": 53,
+      "pcddp_constant_price_1999_2000": 17674,
+      "hdi_2011": 0.663,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 26,
+        "source_values": {
+          "total_literacy_rate_2011": "79.0",
+          "gross_enrolment_ratio_2011_12": "91.1",
+          "infant_mortality_rate_2007_08": "53",
+          "pcddp_constant_price_1999_2000": "17,674",
+          "hdi_2011": "0.663"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Dhule",
+      "district_key": "dhule",
+      "total_literacy_rate_2011": 74.6,
+      "gross_enrolment_ratio_2011_12": 83.7,
+      "infant_mortality_rate_2007_08": 44,
+      "pcddp_constant_price_1999_2000": 21442,
+      "hdi_2011": 0.671,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 27,
+        "source_values": {
+          "total_literacy_rate_2011": "74.6",
+          "gross_enrolment_ratio_2011_12": "83.7",
+          "infant_mortality_rate_2007_08": "44",
+          "pcddp_constant_price_1999_2000": "21,442",
+          "hdi_2011": "0.671"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Beed",
+      "district_key": "beed",
+      "total_literacy_rate_2011": 73.5,
+      "gross_enrolment_ratio_2011_12": 90.4,
+      "infant_mortality_rate_2007_08": 33,
+      "pcddp_constant_price_1999_2000": 21013,
+      "hdi_2011": 0.678,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 28,
+        "source_values": {
+          "total_literacy_rate_2011": "73.5",
+          "gross_enrolment_ratio_2011_12": "90.4",
+          "infant_mortality_rate_2007_08": "33",
+          "pcddp_constant_price_1999_2000": "21,013",
+          "hdi_2011": "0.678"
+        }
+      },
+      "hdi_status": "Medium"
+    },
+    {
+      "district": "Parbhani",
+      "district_key": "parbhani",
+      "total_literacy_rate_2011": 75.2,
+      "gross_enrolment_ratio_2011_12": 86.3,
+      "infant_mortality_rate_2007_08": 51,
+      "pcddp_constant_price_1999_2000": 23146,
+      "hdi_2011": 0.683,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 29,
+        "source_values": {
+          "total_literacy_rate_2011": "75.2",
+          "gross_enrolment_ratio_2011_12": "86.3",
+          "infant_mortality_rate_2007_08": "51",
+          "pcddp_constant_price_1999_2000": "23,146",
+          "hdi_2011": "0.683"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Buldhana",
+      "district_key": "buldhana",
+      "total_literacy_rate_2011": 82.1,
+      "gross_enrolment_ratio_2011_12": 87.6,
+      "infant_mortality_rate_2007_08": 34,
+      "pcddp_constant_price_1999_2000": 19487,
+      "hdi_2011": 0.684,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 30,
+        "source_values": {
+          "total_literacy_rate_2011": "82.1",
+          "gross_enrolment_ratio_2011_12": "87.6",
+          "infant_mortality_rate_2007_08": "34",
+          "pcddp_constant_price_1999_2000": "19,487",
+          "hdi_2011": "0.684"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Yavatmal",
+      "district_key": "yavatmal",
+      "total_literacy_rate_2011": 80.7,
+      "gross_enrolment_ratio_2011_12": 84.9,
+      "infant_mortality_rate_2007_08": 47,
+      "pcddp_constant_price_1999_2000": 24118,
+      "hdi_2011": 0.7,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 31,
+        "source_values": {
+          "total_literacy_rate_2011": "80.7",
+          "gross_enrolment_ratio_2011_12": "84.9",
+          "infant_mortality_rate_2007_08": "47",
+          "pcddp_constant_price_1999_2000": "24,118",
+          "hdi_2011": "0.700"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Gondia",
+      "district_key": "gondia",
+      "total_literacy_rate_2011": 85.4,
+      "gross_enrolment_ratio_2011_12": 87.2,
+      "infant_mortality_rate_2007_08": 67,
+      "pcddp_constant_price_1999_2000": 23091,
+      "hdi_2011": 0.701,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 32,
+        "source_values": {
+          "total_literacy_rate_2011": "85.4",
+          "gross_enrolment_ratio_2011_12": "87.2",
+          "infant_mortality_rate_2007_08": "67",
+          "pcddp_constant_price_1999_2000": "23,091",
+          "hdi_2011": "0.701"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Amravati",
+      "district_key": "amravati",
+      "total_literacy_rate_2011": 88.2,
+      "gross_enrolment_ratio_2011_12": 86.0,
+      "infant_mortality_rate_2007_08": 59,
+      "pcddp_constant_price_1999_2000": 21804,
+      "hdi_2011": 0.701,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 33,
+        "source_values": {
+          "total_literacy_rate_2011": "88.2",
+          "gross_enrolment_ratio_2011_12": "86.0",
+          "infant_mortality_rate_2007_08": "59",
+          "pcddp_constant_price_1999_2000": "21,804",
+          "hdi_2011": "0.701"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Bhandara",
+      "district_key": "bhandara",
+      "total_literacy_rate_2011": 85.1,
+      "gross_enrolment_ratio_2011_12": 89.3,
+      "infant_mortality_rate_2007_08": 60,
+      "pcddp_constant_price_1999_2000": 25735,
+      "hdi_2011": 0.718,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 34,
+        "source_values": {
+          "total_literacy_rate_2011": "85.1",
+          "gross_enrolment_ratio_2011_12": "89.3",
+          "infant_mortality_rate_2007_08": "60",
+          "pcddp_constant_price_1999_2000": "25,735",
+          "hdi_2011": "0.718"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Chandrapur",
+      "district_key": "chandrapur",
+      "total_literacy_rate_2011": 81.4,
+      "gross_enrolment_ratio_2011_12": 88.9,
+      "infant_mortality_rate_2007_08": 74,
+      "pcddp_constant_price_1999_2000": 28730,
+      "hdi_2011": 0.718,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 35,
+        "source_values": {
+          "total_literacy_rate_2011": "81.4",
+          "gross_enrolment_ratio_2011_12": "88.9",
+          "infant_mortality_rate_2007_08": "74",
+          "pcddp_constant_price_1999_2000": "28,730",
+          "hdi_2011": "0.718"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Ahilyanagar",
+      "district_key": "ahilyanagar",
+      "total_literacy_rate_2011": 80.2,
+      "gross_enrolment_ratio_2011_12": 87.9,
+      "infant_mortality_rate_2007_08": 41,
+      "pcddp_constant_price_1999_2000": 27392,
+      "hdi_2011": 0.72,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 36,
+        "source_values": {
+          "total_literacy_rate_2011": "80.2",
+          "gross_enrolment_ratio_2011_12": "87.9",
+          "infant_mortality_rate_2007_08": "41",
+          "pcddp_constant_price_1999_2000": "27,392",
+          "hdi_2011": "0.720"
+        }
+      },
+      "hdi_status": "High"
+    },
+    {
+      "district": "Akola",
+      "district_key": "akola",
+      "total_literacy_rate_2011": 87.6,
+      "gross_enrolment_ratio_2011_12": 85.6,
+      "infant_mortality_rate_2007_08": 28,
+      "pcddp_constant_price_1999_2000": 24055,
+      "hdi_2011": 0.722,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 37,
+        "source_values": {
+          "total_literacy_rate_2011": "87.6",
+          "gross_enrolment_ratio_2011_12": "85.6",
+          "infant_mortality_rate_2007_08": "28",
+          "pcddp_constant_price_1999_2000": "24,055",
+          "hdi_2011": "0.722"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Wardha",
+      "district_key": "wardha",
+      "total_literacy_rate_2011": 87.2,
+      "gross_enrolment_ratio_2011_12": 87.9,
+      "infant_mortality_rate_2007_08": 62,
+      "pcddp_constant_price_1999_2000": 26130,
+      "hdi_2011": 0.723,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 38,
+        "source_values": {
+          "total_literacy_rate_2011": "87.2",
+          "gross_enrolment_ratio_2011_12": "87.9",
+          "infant_mortality_rate_2007_08": "62",
+          "pcddp_constant_price_1999_2000": "26,130",
+          "hdi_2011": "0.723"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Jalgaon",
+      "district_key": "jalgaon",
+      "total_literacy_rate_2011": 79.7,
+      "gross_enrolment_ratio_2011_12": 88.2,
+      "infant_mortality_rate_2007_08": 48,
+      "pcddp_constant_price_1999_2000": 28939,
+      "hdi_2011": 0.723,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 39,
+        "source_values": {
+          "total_literacy_rate_2011": "79.7",
+          "gross_enrolment_ratio_2011_12": "88.2",
+          "infant_mortality_rate_2007_08": "48",
+          "pcddp_constant_price_1999_2000": "28,939",
+          "hdi_2011": "0.723"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Chhatrapati Sambhajinagar",
+      "district_key": "chhatrapati_sambhajinagar",
+      "total_literacy_rate_2011": 80.4,
+      "gross_enrolment_ratio_2011_12": 82.2,
+      "infant_mortality_rate_2007_08": 44,
+      "pcddp_constant_price_1999_2000": 30690,
+      "hdi_2011": 0.727,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 41,
+        "source_values": {
+          "total_literacy_rate_2011": "80.4",
+          "gross_enrolment_ratio_2011_12": "82.2",
+          "infant_mortality_rate_2007_08": "44",
+          "pcddp_constant_price_1999_2000": "30,690",
+          "hdi_2011": "0.727"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Solapur",
+      "district_key": "solapur",
+      "total_literacy_rate_2011": 77.7,
+      "gross_enrolment_ratio_2011_12": 89.5,
+      "infant_mortality_rate_2007_08": 23,
+      "pcddp_constant_price_1999_2000": 28828,
+      "hdi_2011": 0.728,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 42,
+        "source_values": {
+          "total_literacy_rate_2011": "77.7",
+          "gross_enrolment_ratio_2011_12": "89.5",
+          "infant_mortality_rate_2007_08": "23",
+          "pcddp_constant_price_1999_2000": "28,828",
+          "hdi_2011": "0.728"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Ratnagiri",
+      "district_key": "ratnagiri",
+      "total_literacy_rate_2011": 82.4,
+      "gross_enrolment_ratio_2011_12": 89.0,
+      "infant_mortality_rate_2007_08": 25,
+      "pcddp_constant_price_1999_2000": 27685,
+      "hdi_2011": 0.732,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 43,
+        "source_values": {
+          "total_literacy_rate_2011": "82.4",
+          "gross_enrolment_ratio_2011_12": "89.0",
+          "infant_mortality_rate_2007_08": "25",
+          "pcddp_constant_price_1999_2000": "27,685",
+          "hdi_2011": "0.732"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Satara",
+      "district_key": "satara",
+      "total_literacy_rate_2011": 84.2,
+      "gross_enrolment_ratio_2011_12": 85.7,
+      "infant_mortality_rate_2007_08": 27,
+      "pcddp_constant_price_1999_2000": 29916,
+      "hdi_2011": 0.742,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 44,
+        "source_values": {
+          "total_literacy_rate_2011": "84.2",
+          "gross_enrolment_ratio_2011_12": "85.7",
+          "infant_mortality_rate_2007_08": "27",
+          "pcddp_constant_price_1999_2000": "29,916",
+          "hdi_2011": "0.742"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Sangli",
+      "district_key": "sangli",
+      "total_literacy_rate_2011": 82.6,
+      "gross_enrolment_ratio_2011_12": 87.9,
+      "infant_mortality_rate_2007_08": 33,
+      "pcddp_constant_price_1999_2000": 33713,
+      "hdi_2011": 0.742,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 45,
+        "source_values": {
+          "total_literacy_rate_2011": "82.6",
+          "gross_enrolment_ratio_2011_12": "87.9",
+          "infant_mortality_rate_2007_08": "33",
+          "pcddp_constant_price_1999_2000": "33,713",
+          "hdi_2011": "0.742"
+        }
+      },
+      "hdi_status": "VeryHigh"
+    },
+    {
+      "district": "Nashik",
+      "district_key": "nashik",
+      "total_literacy_rate_2011": 81.0,
+      "gross_enrolment_ratio_2011_12": 82.2,
+      "infant_mortality_rate_2007_08": 46,
+      "pcddp_constant_price_1999_2000": 35545,
+      "hdi_2011": 0.746,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 46,
+        "source_values": {
+          "total_literacy_rate_2011": "81.0",
+          "gross_enrolment_ratio_2011_12": "82.2",
+          "infant_mortality_rate_2007_08": "46",
+          "pcddp_constant_price_1999_2000": "35,545",
+          "hdi_2011": "0.746"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Sindhudurg",
+      "district_key": "sindhudurg",
+      "total_literacy_rate_2011": 86.5,
+      "gross_enrolment_ratio_2011_12": 87.5,
+      "infant_mortality_rate_2007_08": 35,
+      "pcddp_constant_price_1999_2000": 31563,
+      "hdi_2011": 0.753,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 47,
+        "source_values": {
+          "total_literacy_rate_2011": "86.5",
+          "gross_enrolment_ratio_2011_12": "87.5",
+          "infant_mortality_rate_2007_08": "35",
+          "pcddp_constant_price_1999_2000": "31,563",
+          "hdi_2011": "0.753"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Raigad",
+      "district_key": "raigad",
+      "total_literacy_rate_2011": 83.9,
+      "gross_enrolment_ratio_2011_12": 88.9,
+      "infant_mortality_rate_2007_08": 35,
+      "pcddp_constant_price_1999_2000": 34377,
+      "hdi_2011": 0.759,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 48,
+        "source_values": {
+          "total_literacy_rate_2011": "83.9",
+          "gross_enrolment_ratio_2011_12": "88.9",
+          "infant_mortality_rate_2007_08": "35",
+          "pcddp_constant_price_1999_2000": "34,377",
+          "hdi_2011": "0.759"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Kolhapur",
+      "district_key": "kolhapur",
+      "total_literacy_rate_2011": 82.9,
+      "gross_enrolment_ratio_2011_12": 88.4,
+      "infant_mortality_rate_2007_08": 13,
+      "pcddp_constant_price_1999_2000": 36178,
+      "hdi_2011": 0.77,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 49,
+        "source_values": {
+          "total_literacy_rate_2011": "82.9",
+          "gross_enrolment_ratio_2011_12": "88.4",
+          "infant_mortality_rate_2007_08": "13",
+          "pcddp_constant_price_1999_2000": "36,178",
+          "hdi_2011": "0.770"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Nagpur",
+      "district_key": "nagpur",
+      "total_literacy_rate_2011": 89.5,
+      "gross_enrolment_ratio_2011_12": 92.6,
+      "infant_mortality_rate_2007_08": 40,
+      "pcddp_constant_price_1999_2000": 37995,
+      "hdi_2011": 0.786,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 50,
+        "source_values": {
+          "total_literacy_rate_2011": "89.5",
+          "gross_enrolment_ratio_2011_12": "92.6",
+          "infant_mortality_rate_2007_08": "40",
+          "pcddp_constant_price_1999_2000": "37,995",
+          "hdi_2011": "0.786"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Thane",
+      "district_key": "thane",
+      "total_literacy_rate_2011": 86.2,
+      "gross_enrolment_ratio_2011_12": 78.5,
+      "infant_mortality_rate_2007_08": 34,
+      "pcddp_constant_price_1999_2000": 50408,
+      "hdi_2011": 0.8,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 51,
+        "source_values": {
+          "total_literacy_rate_2011": "86.2",
+          "gross_enrolment_ratio_2011_12": "78.5",
+          "infant_mortality_rate_2007_08": "34",
+          "pcddp_constant_price_1999_2000": "50,408",
+          "hdi_2011": "0.800"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Pune",
+      "district_key": "pune",
+      "total_literacy_rate_2011": 87.2,
+      "gross_enrolment_ratio_2011_12": 88.2,
+      "infant_mortality_rate_2007_08": 28,
+      "pcddp_constant_price_1999_2000": 50158,
+      "hdi_2011": 0.814,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 52,
+        "source_values": {
+          "total_literacy_rate_2011": "87.2",
+          "gross_enrolment_ratio_2011_12": "88.2",
+          "infant_mortality_rate_2007_08": "28",
+          "pcddp_constant_price_1999_2000": "50,158",
+          "hdi_2011": "0.814"
+        }
+      },
+      "hdi_status": null
+    },
+    {
+      "district": "Mumbai",
+      "district_key": "mumbai",
+      "total_literacy_rate_2011": 90.3,
+      "gross_enrolment_ratio_2011_12": 85.5,
+      "infant_mortality_rate_2007_08": 18,
+      "pcddp_constant_price_1999_2000": 58818,
+      "hdi_2011": 0.841,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 53,
+        "source_values": {
+          "total_literacy_rate_2011": "90.3",
+          "gross_enrolment_ratio_2011_12": "85.5",
+          "infant_mortality_rate_2007_08": "18",
+          "pcddp_constant_price_1999_2000": "58,818",
+          "hdi_2011": "0.841"
+        }
+      },
+      "hdi_status": null
+    }
+  ],
+  "review_required": [
+    {
+      "page": 1,
+      "line": 40,
+      "source_text": "ChhatrapatiSambhajinagar",
+      "expected_values": 5,
+      "detected_values": 0,
+      "status": "COLUMN_COUNT_MISMATCH"
+    }
+  ]
+}

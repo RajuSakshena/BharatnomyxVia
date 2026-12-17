@@ -1,0 +1,685 @@
+{
+  "metadata": {
+    "source_file": "District wise PM Jan dhan numbers.pdf",
+    "file_type": "PDF",
+    "sha256": "72cf00b7b52d6d170dbeecb76028180cdf3db71fd70a324edd6c0180867e9b04",
+    "converted_at": "2026-12-14T06:28:52.484863+00:00",
+    "dataset_id": "jan_dhan",
+    "title": "District-wise Details of Pradhan Mantri Jan Dhan Yojana",
+    "annexure": "6.3",
+    "reporting_period": "As on 30 September 2025",
+    "unit": "Accounts and INR Crore",
+    "column_labels": [
+      "Total Accounts Opened",
+      "No. of RuPay Cards Issued",
+      "No. of Zero Balance Accounts",
+      "Total Deposit in Accounts (Crore)"
+    ],
+    "column_order": [
+      "total_accounts_opened",
+      "no_of_rupay_cards_issued",
+      "no_of_zero_balance_accounts",
+      "total_deposit_crore"
+    ],
+    "extraction_method": "dataset_specific_mapping"
+  },
+  "validation": {
+    "expected_district_rows": 36,
+    "extracted_district_rows": 36,
+    "row_count_match": true,
+    "duplicate_district_keys": [],
+    "review_required_rows": 0,
+    "ready_for_dashboard": true
+  },
+  "data": [
+    {
+      "district": "Mumbai City",
+      "district_key": "mumbai_city",
+      "total_accounts_opened": 618961,
+      "no_of_rupay_cards_issued": 521435,
+      "no_of_zero_balance_accounts": 81824,
+      "total_deposit_crore": 370.88,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 16,
+        "source_values": {
+          "total_accounts_opened": "6,18,961",
+          "no_of_rupay_cards_issued": "5,21,435",
+          "no_of_zero_balance_accounts": "81,824",
+          "total_deposit_crore": "370.88"
+        }
+      }
+    },
+    {
+      "district": "Mumbai Suburban",
+      "district_key": "mumbai_suburban",
+      "total_accounts_opened": 1041699,
+      "no_of_rupay_cards_issued": 851628,
+      "no_of_zero_balance_accounts": 138724,
+      "total_deposit_crore": 571.41,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 17,
+        "source_values": {
+          "total_accounts_opened": "10,41,699",
+          "no_of_rupay_cards_issued": "8,51,628",
+          "no_of_zero_balance_accounts": "1,38,724",
+          "total_deposit_crore": "571.41"
+        }
+      }
+    },
+    {
+      "district": "Thane",
+      "district_key": "thane",
+      "total_accounts_opened": 1613980,
+      "no_of_rupay_cards_issued": 1227308,
+      "no_of_zero_balance_accounts": 204212,
+      "total_deposit_crore": 827.86,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 18,
+        "source_values": {
+          "total_accounts_opened": "16,13,980",
+          "no_of_rupay_cards_issued": "12,27,308",
+          "no_of_zero_balance_accounts": "2,04,212",
+          "total_deposit_crore": "827.86"
+        }
+      }
+    },
+    {
+      "district": "Palghar",
+      "district_key": "palghar",
+      "total_accounts_opened": 988083,
+      "no_of_rupay_cards_issued": 673291,
+      "no_of_zero_balance_accounts": 67278,
+      "total_deposit_crore": 509.88,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 19,
+        "source_values": {
+          "total_accounts_opened": "9,88,083",
+          "no_of_rupay_cards_issued": "6,73,291",
+          "no_of_zero_balance_accounts": "67,278",
+          "total_deposit_crore": "509.88"
+        }
+      }
+    },
+    {
+      "district": "Raigad",
+      "district_key": "raigad",
+      "total_accounts_opened": 673814,
+      "no_of_rupay_cards_issued": 460377,
+      "no_of_zero_balance_accounts": 70020,
+      "total_deposit_crore": 417.4,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 20,
+        "source_values": {
+          "total_accounts_opened": "6,73,814",
+          "no_of_rupay_cards_issued": "4,60,377",
+          "no_of_zero_balance_accounts": "70,020",
+          "total_deposit_crore": "417.40"
+        }
+      }
+    },
+    {
+      "district": "Ratnagiri",
+      "district_key": "ratnagiri",
+      "total_accounts_opened": 401088,
+      "no_of_rupay_cards_issued": 252672,
+      "no_of_zero_balance_accounts": 34407,
+      "total_deposit_crore": 263.46,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 21,
+        "source_values": {
+          "total_accounts_opened": "4,01,088",
+          "no_of_rupay_cards_issued": "2,52,672",
+          "no_of_zero_balance_accounts": "34,407",
+          "total_deposit_crore": "263.46"
+        }
+      }
+    },
+    {
+      "district": "Sindhudurg",
+      "district_key": "sindhudurg",
+      "total_accounts_opened": 200574,
+      "no_of_rupay_cards_issued": 139223,
+      "no_of_zero_balance_accounts": 18945,
+      "total_deposit_crore": 145.5,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 22,
+        "source_values": {
+          "total_accounts_opened": "2,00,574",
+          "no_of_rupay_cards_issued": "1,39,223",
+          "no_of_zero_balance_accounts": "18,945",
+          "total_deposit_crore": "145.50"
+        }
+      }
+    },
+    {
+      "district": "Nashik",
+      "district_key": "nashik",
+      "total_accounts_opened": 2411005,
+      "no_of_rupay_cards_issued": 1591182,
+      "no_of_zero_balance_accounts": 170443,
+      "total_deposit_crore": 1329.95,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 23,
+        "source_values": {
+          "total_accounts_opened": "24,11,005",
+          "no_of_rupay_cards_issued": "15,91,182",
+          "no_of_zero_balance_accounts": "1,70,443",
+          "total_deposit_crore": "1,329.95"
+        }
+      }
+    },
+    {
+      "district": "Dhule",
+      "district_key": "dhule",
+      "total_accounts_opened": 887516,
+      "no_of_rupay_cards_issued": 617649,
+      "no_of_zero_balance_accounts": 85669,
+      "total_deposit_crore": 303.49,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 24,
+        "source_values": {
+          "total_accounts_opened": "8,87,516",
+          "no_of_rupay_cards_issued": "6,17,649",
+          "no_of_zero_balance_accounts": "85,669",
+          "total_deposit_crore": "303.49"
+        }
+      }
+    },
+    {
+      "district": "Nandurbar",
+      "district_key": "nandurbar",
+      "total_accounts_opened": 805369,
+      "no_of_rupay_cards_issued": 594341,
+      "no_of_zero_balance_accounts": 61271,
+      "total_deposit_crore": 243.59,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 25,
+        "source_values": {
+          "total_accounts_opened": "8,05,369",
+          "no_of_rupay_cards_issued": "5,94,341",
+          "no_of_zero_balance_accounts": "61,271",
+          "total_deposit_crore": "243.59"
+        }
+      }
+    },
+    {
+      "district": "Jalgaon",
+      "district_key": "jalgaon",
+      "total_accounts_opened": 1622937,
+      "no_of_rupay_cards_issued": 1158873,
+      "no_of_zero_balance_accounts": 118018,
+      "total_deposit_crore": 624.13,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 26,
+        "source_values": {
+          "total_accounts_opened": "16,22,937",
+          "no_of_rupay_cards_issued": "11,58,873",
+          "no_of_zero_balance_accounts": "1,18,018",
+          "total_deposit_crore": "624.13"
+        }
+      }
+    },
+    {
+      "district": "Ahilyanagar",
+      "district_key": "ahilyanagar",
+      "total_accounts_opened": 1724326,
+      "no_of_rupay_cards_issued": 1285369,
+      "no_of_zero_balance_accounts": 116370,
+      "total_deposit_crore": 926.32,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 27,
+        "source_values": {
+          "total_accounts_opened": "17,24,326",
+          "no_of_rupay_cards_issued": "12,85,369",
+          "no_of_zero_balance_accounts": "1,16,370",
+          "total_deposit_crore": "926.32"
+        }
+      }
+    },
+    {
+      "district": "Pune",
+      "district_key": "pune",
+      "total_accounts_opened": 2081120,
+      "no_of_rupay_cards_issued": 1465289,
+      "no_of_zero_balance_accounts": 211162,
+      "total_deposit_crore": 1443.83,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 28,
+        "source_values": {
+          "total_accounts_opened": "20,81,120",
+          "no_of_rupay_cards_issued": "14,65,289",
+          "no_of_zero_balance_accounts": "2,11,162",
+          "total_deposit_crore": "1,443.83"
+        }
+      }
+    },
+    {
+      "district": "Satara",
+      "district_key": "satara",
+      "total_accounts_opened": 891755,
+      "no_of_rupay_cards_issued": 614509,
+      "no_of_zero_balance_accounts": 69667,
+      "total_deposit_crore": 405.07,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 29,
+        "source_values": {
+          "total_accounts_opened": "8,91,755",
+          "no_of_rupay_cards_issued": "6,14,509",
+          "no_of_zero_balance_accounts": "69,667",
+          "total_deposit_crore": "405.07"
+        }
+      }
+    },
+    {
+      "district": "Sangli",
+      "district_key": "sangli",
+      "total_accounts_opened": 966583,
+      "no_of_rupay_cards_issued": 689622,
+      "no_of_zero_balance_accounts": 95586,
+      "total_deposit_crore": 371.13,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 30,
+        "source_values": {
+          "total_accounts_opened": "9,66,583",
+          "no_of_rupay_cards_issued": "6,89,622",
+          "no_of_zero_balance_accounts": "95,586",
+          "total_deposit_crore": "371.13"
+        }
+      }
+    },
+    {
+      "district": "Solapur",
+      "district_key": "solapur",
+      "total_accounts_opened": 1759646,
+      "no_of_rupay_cards_issued": 1354075,
+      "no_of_zero_balance_accounts": 132518,
+      "total_deposit_crore": 865.63,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 31,
+        "source_values": {
+          "total_accounts_opened": "17,59,646",
+          "no_of_rupay_cards_issued": "13,54,075",
+          "no_of_zero_balance_accounts": "1,32,518",
+          "total_deposit_crore": "865.63"
+        }
+      }
+    },
+    {
+      "district": "Kolhapur",
+      "district_key": "kolhapur",
+      "total_accounts_opened": 1473245,
+      "no_of_rupay_cards_issued": 1075102,
+      "no_of_zero_balance_accounts": 119545,
+      "total_deposit_crore": 635.47,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 32,
+        "source_values": {
+          "total_accounts_opened": "14,73,245",
+          "no_of_rupay_cards_issued": "10,75,102",
+          "no_of_zero_balance_accounts": "1,19,545",
+          "total_deposit_crore": "635.47"
+        }
+      }
+    },
+    {
+      "district": "Chhatapati Sambhajinagar",
+      "district_key": "chhatrapati_sambhajinagar",
+      "total_accounts_opened": 1564649,
+      "no_of_rupay_cards_issued": 1020873,
+      "no_of_zero_balance_accounts": 146049,
+      "total_deposit_crore": 703.21,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 33,
+        "source_values": {
+          "total_accounts_opened": "15,64,649",
+          "no_of_rupay_cards_issued": "10,20,873",
+          "no_of_zero_balance_accounts": "1,46,049",
+          "total_deposit_crore": "703.21"
+        }
+      }
+    },
+    {
+      "district": "Jalna",
+      "district_key": "jalna",
+      "total_accounts_opened": 858374,
+      "no_of_rupay_cards_issued": 506727,
+      "no_of_zero_balance_accounts": 64904,
+      "total_deposit_crore": 327.49,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 34,
+        "source_values": {
+          "total_accounts_opened": "8,58,374",
+          "no_of_rupay_cards_issued": "5,06,727",
+          "no_of_zero_balance_accounts": "64,904",
+          "total_deposit_crore": "327.49"
+        }
+      }
+    },
+    {
+      "district": "Parbhani",
+      "district_key": "parbhani",
+      "total_accounts_opened": 910683,
+      "no_of_rupay_cards_issued": 553154,
+      "no_of_zero_balance_accounts": 82947,
+      "total_deposit_crore": 330.85,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 35,
+        "source_values": {
+          "total_accounts_opened": "9,10,683",
+          "no_of_rupay_cards_issued": "5,53,154",
+          "no_of_zero_balance_accounts": "82,947",
+          "total_deposit_crore": "330.85"
+        }
+      }
+    },
+    {
+      "district": "Hingoli",
+      "district_key": "hingoli",
+      "total_accounts_opened": 658673,
+      "no_of_rupay_cards_issued": 412357,
+      "no_of_zero_balance_accounts": 60519,
+      "total_deposit_crore": 232.49,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 36,
+        "source_values": {
+          "total_accounts_opened": "6,58,673",
+          "no_of_rupay_cards_issued": "4,12,357",
+          "no_of_zero_balance_accounts": "60,519",
+          "total_deposit_crore": "232.49"
+        }
+      }
+    },
+    {
+      "district": "Beed",
+      "district_key": "beed",
+      "total_accounts_opened": 1277493,
+      "no_of_rupay_cards_issued": 834489,
+      "no_of_zero_balance_accounts": 104031,
+      "total_deposit_crore": 760.39,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 37,
+        "source_values": {
+          "total_accounts_opened": "12,77,493",
+          "no_of_rupay_cards_issued": "8,34,489",
+          "no_of_zero_balance_accounts": "1,04,031",
+          "total_deposit_crore": "760.39"
+        }
+      }
+    },
+    {
+      "district": "Nanded",
+      "district_key": "nanded",
+      "total_accounts_opened": 1523787,
+      "no_of_rupay_cards_issued": 1033276,
+      "no_of_zero_balance_accounts": 140919,
+      "total_deposit_crore": 564.78,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 38,
+        "source_values": {
+          "total_accounts_opened": "15,23,787",
+          "no_of_rupay_cards_issued": "10,33,276",
+          "no_of_zero_balance_accounts": "1,40,919",
+          "total_deposit_crore": "564.78"
+        }
+      }
+    },
+    {
+      "district": "Dharashiv",
+      "district_key": "dharashiv",
+      "total_accounts_opened": 742251,
+      "no_of_rupay_cards_issued": 478006,
+      "no_of_zero_balance_accounts": 70453,
+      "total_deposit_crore": 461.1,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 39,
+        "source_values": {
+          "total_accounts_opened": "7,42,251",
+          "no_of_rupay_cards_issued": "4,78,006",
+          "no_of_zero_balance_accounts": "70,453",
+          "total_deposit_crore": "461.10"
+        }
+      }
+    },
+    {
+      "district": "Latur",
+      "district_key": "latur",
+      "total_accounts_opened": 955564,
+      "no_of_rupay_cards_issued": 674649,
+      "no_of_zero_balance_accounts": 91320,
+      "total_deposit_crore": 407.1,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 40,
+        "source_values": {
+          "total_accounts_opened": "9,55,564",
+          "no_of_rupay_cards_issued": "6,74,649",
+          "no_of_zero_balance_accounts": "91,320",
+          "total_deposit_crore": "407.10"
+        }
+      }
+    },
+    {
+      "district": "Buldhana",
+      "district_key": "buldhana",
+      "total_accounts_opened": 943783,
+      "no_of_rupay_cards_issued": 708902,
+      "no_of_zero_balance_accounts": 45090,
+      "total_deposit_crore": 299.71,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 41,
+        "source_values": {
+          "total_accounts_opened": "9,43,783",
+          "no_of_rupay_cards_issued": "7,08,902",
+          "no_of_zero_balance_accounts": "45,090",
+          "total_deposit_crore": "299.71"
+        }
+      }
+    },
+    {
+      "district": "Akola",
+      "district_key": "akola",
+      "total_accounts_opened": 649260,
+      "no_of_rupay_cards_issued": 432238,
+      "no_of_zero_balance_accounts": 43390,
+      "total_deposit_crore": 215.59,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 42,
+        "source_values": {
+          "total_accounts_opened": "6,49,260",
+          "no_of_rupay_cards_issued": "4,32,238",
+          "no_of_zero_balance_accounts": "43,390",
+          "total_deposit_crore": "215.59"
+        }
+      }
+    },
+    {
+      "district": "Washim",
+      "district_key": "washim",
+      "total_accounts_opened": 440555,
+      "no_of_rupay_cards_issued": 320383,
+      "no_of_zero_balance_accounts": 26575,
+      "total_deposit_crore": 130.42,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 43,
+        "source_values": {
+          "total_accounts_opened": "4,40,555",
+          "no_of_rupay_cards_issued": "3,20,383",
+          "no_of_zero_balance_accounts": "26,575",
+          "total_deposit_crore": "130.42"
+        }
+      }
+    },
+    {
+      "district": "Amravati",
+      "district_key": "amravati",
+      "total_accounts_opened": 949798,
+      "no_of_rupay_cards_issued": 666969,
+      "no_of_zero_balance_accounts": 62590,
+      "total_deposit_crore": 365.45,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 44,
+        "source_values": {
+          "total_accounts_opened": "9,49,798",
+          "no_of_rupay_cards_issued": "6,66,969",
+          "no_of_zero_balance_accounts": "62,590",
+          "total_deposit_crore": "365.45"
+        }
+      }
+    },
+    {
+      "district": "Yavatmal",
+      "district_key": "yavatmal",
+      "total_accounts_opened": 1237007,
+      "no_of_rupay_cards_issued": 868647,
+      "no_of_zero_balance_accounts": 91069,
+      "total_deposit_crore": 354.17,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 45,
+        "source_values": {
+          "total_accounts_opened": "12,37,007",
+          "no_of_rupay_cards_issued": "8,68,647",
+          "no_of_zero_balance_accounts": "91,069",
+          "total_deposit_crore": "354.17"
+        }
+      }
+    },
+    {
+      "district": "Wardha",
+      "district_key": "wardha",
+      "total_accounts_opened": 379985,
+      "no_of_rupay_cards_issued": 289456,
+      "no_of_zero_balance_accounts": 28379,
+      "total_deposit_crore": 211.09,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 46,
+        "source_values": {
+          "total_accounts_opened": "3,79,985",
+          "no_of_rupay_cards_issued": "2,89,456",
+          "no_of_zero_balance_accounts": "28,379",
+          "total_deposit_crore": "211.09"
+        }
+      }
+    },
+    {
+      "district": "Nagpur",
+      "district_key": "nagpur",
+      "total_accounts_opened": 1448043,
+      "no_of_rupay_cards_issued": 1145206,
+      "no_of_zero_balance_accounts": 107203,
+      "total_deposit_crore": 867.24,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 47,
+        "source_values": {
+          "total_accounts_opened": "14,48,043",
+          "no_of_rupay_cards_issued": "11,45,206",
+          "no_of_zero_balance_accounts": "1,07,203",
+          "total_deposit_crore": "867.24"
+        }
+      }
+    },
+    {
+      "district": "Bhandara",
+      "district_key": "bhandara",
+      "total_accounts_opened": 518577,
+      "no_of_rupay_cards_issued": 393047,
+      "no_of_zero_balance_accounts": 25983,
+      "total_deposit_crore": 356.03,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 49,
+        "source_values": {
+          "total_accounts_opened": "5,18,577",
+          "no_of_rupay_cards_issued": "3,93,047",
+          "no_of_zero_balance_accounts": "25,983",
+          "total_deposit_crore": "356.03"
+        }
+      }
+    },
+    {
+      "district": "Gondia",
+      "district_key": "gondia",
+      "total_accounts_opened": 681525,
+      "no_of_rupay_cards_issued": 461787,
+      "no_of_zero_balance_accounts": 41509,
+      "total_deposit_crore": 407.17,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 50,
+        "source_values": {
+          "total_accounts_opened": "6,81,525",
+          "no_of_rupay_cards_issued": "4,61,787",
+          "no_of_zero_balance_accounts": "41,509",
+          "total_deposit_crore": "407.17"
+        }
+      }
+    },
+    {
+      "district": "Chandrapur",
+      "district_key": "chandrapur",
+      "total_accounts_opened": 702329,
+      "no_of_rupay_cards_issued": 501593,
+      "no_of_zero_balance_accounts": 38890,
+      "total_deposit_crore": 413.89,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 51,
+        "source_values": {
+          "total_accounts_opened": "7,02,329",
+          "no_of_rupay_cards_issued": "5,01,593",
+          "no_of_zero_balance_accounts": "38,890",
+          "total_deposit_crore": "413.89"
+        }
+      }
+    },
+    {
+      "district": "Gadchiroli",
+      "district_key": "gadchiroli",
+      "total_accounts_opened": 343265,
+      "no_of_rupay_cards_issued": 248487,
+      "no_of_zero_balance_accounts": 15519,
+      "total_deposit_crore": 237.02,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 52,
+        "source_values": {
+          "total_accounts_opened": "3,43,265",
+          "no_of_rupay_cards_issued": "2,48,487",
+          "no_of_zero_balance_accounts": "15,519",
+          "total_deposit_crore": "237.02"
+        }
+      }
+    }
+  ],
+  "review_required": []
+}

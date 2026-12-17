@@ -1,0 +1,1936 @@
+{
+  "metadata": {
+    "source_file": "1789033680295-Maharashtra.csv",
+    "file_type": "CSV",
+    "sha256": "86b165ebd94aa8cddcc5f407adc287734215e0886eecc49a24617b52af0db701",
+    "converted_at": "2026-12-14T06:28:52.484863+00:00",
+    "dataset_id": "maharashtra_establishment_indicators",
+    "title": "Maharashtra District-wise Establishment Indicators",
+    "state": "Maharashtra",
+    "encoding": "utf-8-sig",
+    "table_count": 2,
+    "important_indicators_column_labels": [
+      "District",
+      "Sample Size",
+      "Number of Establishments",
+      "Percentage of Market Establishments",
+      "Percentage of Proprietary and Partnership Establishments",
+      "Percentage of hired worker establishment",
+      "Number of Workers",
+      "Percentage of Female workers",
+      "Percentage of Establishment registered under some act/authority",
+      "Percentage of female owned Proprietary establishments",
+      "Emoluments (Rs.) per Hired Worker",
+      "GVA (Rs.) per Establishment*",
+      "GVA (Rs.) per worker*"
+    ],
+    "important_indicators_column_order": [
+      "sample_size",
+      "number_of_establishments",
+      "percentage_of_market_establishments",
+      "percentage_of_proprietary_and_partnership_establishments",
+      "percentage_of_hired_worker_establishments",
+      "number_of_workers",
+      "percentage_of_female_workers",
+      "percentage_of_establishments_registered_under_authority",
+      "percentage_of_female_owned_proprietary_establishments",
+      "emoluments_per_hired_worker",
+      "gva_per_establishment",
+      "gva_per_worker"
+    ],
+    "important_indicators_field_labels": {
+      "sample_size": "Sample Size",
+      "number_of_establishments": "Number of Establishments",
+      "percentage_of_market_establishments": "Percentage of Market Establishments",
+      "percentage_of_proprietary_and_partnership_establishments": "Percentage of Proprietary and Partnership Establishments",
+      "percentage_of_hired_worker_establishments": "Percentage of hired worker establishment",
+      "number_of_workers": "Number of Workers",
+      "percentage_of_female_workers": "Percentage of Female workers",
+      "percentage_of_establishments_registered_under_authority": "Percentage of Establishment registered under some act/authority",
+      "percentage_of_female_owned_proprietary_establishments": "Percentage of female owned Proprietary establishments",
+      "emoluments_per_hired_worker": "Emoluments (Rs.) per Hired Worker",
+      "gva_per_establishment": "GVA (Rs.) per Establishment*",
+      "gva_per_worker": "GVA (Rs.) per worker*"
+    },
+    "important_indicators_units": {
+      "sample_size": "count",
+      "number_of_establishments": "count",
+      "percentage_of_market_establishments": "percent",
+      "percentage_of_proprietary_and_partnership_establishments": "percent",
+      "percentage_of_hired_worker_establishments": "percent",
+      "number_of_workers": "count",
+      "percentage_of_female_workers": "percent",
+      "percentage_of_establishments_registered_under_authority": "percent",
+      "percentage_of_female_owned_proprietary_establishments": "percent",
+      "emoluments_per_hired_worker": "INR",
+      "gva_per_establishment": "INR",
+      "gva_per_worker": "INR"
+    },
+    "relative_standard_error_column_labels": [
+      "District",
+      "Number of Establishments",
+      "Number of Workers",
+      "Emoluments per Hired Worker",
+      "GVA per Establishment*",
+      "GVA per worker*"
+    ],
+    "relative_standard_error_column_order": [
+      "number_of_establishments",
+      "number_of_workers",
+      "emoluments_per_hired_worker",
+      "gva_per_establishment",
+      "gva_per_worker"
+    ],
+    "relative_standard_error_unit": "Percent",
+    "footnote": "GVA figures marked with * pertain only to market establishment.",
+    "extraction_method": "position_based_two_table_csv_parser; does_not_use_DictReader"
+  },
+  "validation": {
+    "important_indicators": {
+      "expected_district_rows": 35,
+      "extracted_district_rows": 35,
+      "row_count_match": true,
+      "duplicate_district_keys": [],
+      "ready_for_dashboard": true
+    },
+    "relative_standard_error": {
+      "expected_district_rows": 35,
+      "extracted_district_rows": 35,
+      "row_count_match": true,
+      "duplicate_district_keys": [],
+      "ready_for_dashboard": true
+    },
+    "district_sets_match": true,
+    "missing_from_important_indicators": [],
+    "missing_from_relative_standard_error": [],
+    "ready_for_dashboard": true
+  },
+  "important_indicators": [
+    {
+      "district": "Ahilyanagar",
+      "district_key": "ahilyanagar",
+      "sample_size": 1252,
+      "number_of_establishments": 186965,
+      "percentage_of_market_establishments": 99.29,
+      "percentage_of_proprietary_and_partnership_establishments": 97.42,
+      "percentage_of_hired_worker_establishments": 16.16,
+      "number_of_workers": 361051,
+      "percentage_of_female_workers": 29.01,
+      "percentage_of_establishments_registered_under_authority": 62.91,
+      "percentage_of_female_owned_proprietary_establishments": 27.5,
+      "emoluments_per_hired_worker": 187048,
+      "gva_per_establishment": 413431,
+      "gva_per_worker": 214014,
+      "_audit": {
+        "source_row": 6,
+        "source_values": {
+          "sample_size": "1,252",
+          "number_of_establishments": "186,965",
+          "percentage_of_market_establishments": "99.29",
+          "percentage_of_proprietary_and_partnership_establishments": "97.42",
+          "percentage_of_hired_worker_establishments": "16.16",
+          "number_of_workers": "361,051",
+          "percentage_of_female_workers": "29.01",
+          "percentage_of_establishments_registered_under_authority": "62.91",
+          "percentage_of_female_owned_proprietary_establishments": "27.50",
+          "emoluments_per_hired_worker": "187,048",
+          "gva_per_establishment": "413,431",
+          "gva_per_worker": "214,014"
+        }
+      }
+    },
+    {
+      "district": "Akola",
+      "district_key": "akola",
+      "sample_size": 994,
+      "number_of_establishments": 109134,
+      "percentage_of_market_establishments": 99.82,
+      "percentage_of_proprietary_and_partnership_establishments": 95.9,
+      "percentage_of_hired_worker_establishments": 21.31,
+      "number_of_workers": 212212,
+      "percentage_of_female_workers": 16.79,
+      "percentage_of_establishments_registered_under_authority": 45.98,
+      "percentage_of_female_owned_proprietary_establishments": 20.2,
+      "emoluments_per_hired_worker": 115378,
+      "gva_per_establishment": 351981,
+      "gva_per_worker": 180924,
+      "_audit": {
+        "source_row": 7,
+        "source_values": {
+          "sample_size": "994",
+          "number_of_establishments": "109,134",
+          "percentage_of_market_establishments": "99.82",
+          "percentage_of_proprietary_and_partnership_establishments": "95.90",
+          "percentage_of_hired_worker_establishments": "21.31",
+          "number_of_workers": "212,212",
+          "percentage_of_female_workers": "16.79",
+          "percentage_of_establishments_registered_under_authority": "45.98",
+          "percentage_of_female_owned_proprietary_establishments": "20.20",
+          "emoluments_per_hired_worker": "115,378",
+          "gva_per_establishment": "351,981",
+          "gva_per_worker": "180,924"
+        }
+      }
+    },
+    {
+      "district": "Amravati",
+      "district_key": "amravati",
+      "sample_size": 799,
+      "number_of_establishments": 128857,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 97.23,
+      "percentage_of_hired_worker_establishments": 9.34,
+      "number_of_workers": 182993,
+      "percentage_of_female_workers": 32.07,
+      "percentage_of_establishments_registered_under_authority": 41.4,
+      "percentage_of_female_owned_proprietary_establishments": 30.47,
+      "emoluments_per_hired_worker": 116104,
+      "gva_per_establishment": 177441,
+      "gva_per_worker": 124947,
+      "_audit": {
+        "source_row": 8,
+        "source_values": {
+          "sample_size": "799",
+          "number_of_establishments": "128,857",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "97.23",
+          "percentage_of_hired_worker_establishments": "9.34",
+          "number_of_workers": "182,993",
+          "percentage_of_female_workers": "32.07",
+          "percentage_of_establishments_registered_under_authority": "41.40",
+          "percentage_of_female_owned_proprietary_establishments": "30.47",
+          "emoluments_per_hired_worker": "116,104",
+          "gva_per_establishment": "177,441",
+          "gva_per_worker": "124,947"
+        }
+      }
+    },
+    {
+      "district": "Beed",
+      "district_key": "beed",
+      "sample_size": 972,
+      "number_of_establishments": 120633,
+      "percentage_of_market_establishments": 99.95,
+      "percentage_of_proprietary_and_partnership_establishments": 97.24,
+      "percentage_of_hired_worker_establishments": 13.42,
+      "number_of_workers": 200369,
+      "percentage_of_female_workers": 30.72,
+      "percentage_of_establishments_registered_under_authority": 47.29,
+      "percentage_of_female_owned_proprietary_establishments": 31.11,
+      "emoluments_per_hired_worker": 153618,
+      "gva_per_establishment": 243648,
+      "gva_per_worker": 146704,
+      "_audit": {
+        "source_row": 9,
+        "source_values": {
+          "sample_size": "972",
+          "number_of_establishments": "120,633",
+          "percentage_of_market_establishments": "99.95",
+          "percentage_of_proprietary_and_partnership_establishments": "97.24",
+          "percentage_of_hired_worker_establishments": "13.42",
+          "number_of_workers": "200,369",
+          "percentage_of_female_workers": "30.72",
+          "percentage_of_establishments_registered_under_authority": "47.29",
+          "percentage_of_female_owned_proprietary_establishments": "31.11",
+          "emoluments_per_hired_worker": "153,618",
+          "gva_per_establishment": "243,648",
+          "gva_per_worker": "146,704"
+        }
+      }
+    },
+    {
+      "district": "Bhandara",
+      "district_key": "bhandara",
+      "sample_size": 772,
+      "number_of_establishments": 86868,
+      "percentage_of_market_establishments": 99.87,
+      "percentage_of_proprietary_and_partnership_establishments": 85.36,
+      "percentage_of_hired_worker_establishments": 14.27,
+      "number_of_workers": 129418,
+      "percentage_of_female_workers": 31.85,
+      "percentage_of_establishments_registered_under_authority": 51.02,
+      "percentage_of_female_owned_proprietary_establishments": 24.82,
+      "emoluments_per_hired_worker": 111079,
+      "gva_per_establishment": 237817,
+      "gva_per_worker": 159744,
+      "_audit": {
+        "source_row": 10,
+        "source_values": {
+          "sample_size": "772",
+          "number_of_establishments": "86,868",
+          "percentage_of_market_establishments": "99.87",
+          "percentage_of_proprietary_and_partnership_establishments": "85.36",
+          "percentage_of_hired_worker_establishments": "14.27",
+          "number_of_workers": "129,418",
+          "percentage_of_female_workers": "31.85",
+          "percentage_of_establishments_registered_under_authority": "51.02",
+          "percentage_of_female_owned_proprietary_establishments": "24.82",
+          "emoluments_per_hired_worker": "111,079",
+          "gva_per_establishment": "237,817",
+          "gva_per_worker": "159,744"
+        }
+      }
+    },
+    {
+      "district": "Buldhana",
+      "district_key": "buldhana",
+      "sample_size": 1484,
+      "number_of_establishments": 145821,
+      "percentage_of_market_establishments": 99.34,
+      "percentage_of_proprietary_and_partnership_establishments": 90.1,
+      "percentage_of_hired_worker_establishments": 8.02,
+      "number_of_workers": 210751,
+      "percentage_of_female_workers": 24.27,
+      "percentage_of_establishments_registered_under_authority": 46.85,
+      "percentage_of_female_owned_proprietary_establishments": 18.61,
+      "emoluments_per_hired_worker": 124939,
+      "gva_per_establishment": 194531,
+      "gva_per_worker": 133989,
+      "_audit": {
+        "source_row": 11,
+        "source_values": {
+          "sample_size": "1,484",
+          "number_of_establishments": "145,821",
+          "percentage_of_market_establishments": "99.34",
+          "percentage_of_proprietary_and_partnership_establishments": "90.10",
+          "percentage_of_hired_worker_establishments": "8.02",
+          "number_of_workers": "210,751",
+          "percentage_of_female_workers": "24.27",
+          "percentage_of_establishments_registered_under_authority": "46.85",
+          "percentage_of_female_owned_proprietary_establishments": "18.61",
+          "emoluments_per_hired_worker": "124,939",
+          "gva_per_establishment": "194,531",
+          "gva_per_worker": "133,989"
+        }
+      }
+    },
+    {
+      "district": "Chandrapur",
+      "district_key": "chandrapur",
+      "sample_size": 877,
+      "number_of_establishments": 120727,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 86.48,
+      "percentage_of_hired_worker_establishments": 10.5,
+      "number_of_workers": 156092,
+      "percentage_of_female_workers": 32.34,
+      "percentage_of_establishments_registered_under_authority": 47.92,
+      "percentage_of_female_owned_proprietary_establishments": 27.56,
+      "emoluments_per_hired_worker": 105080,
+      "gva_per_establishment": 159453,
+      "gva_per_worker": 123326,
+      "_audit": {
+        "source_row": 12,
+        "source_values": {
+          "sample_size": "877",
+          "number_of_establishments": "120,727",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "86.48",
+          "percentage_of_hired_worker_establishments": "10.50",
+          "number_of_workers": "156,092",
+          "percentage_of_female_workers": "32.34",
+          "percentage_of_establishments_registered_under_authority": "47.92",
+          "percentage_of_female_owned_proprietary_establishments": "27.56",
+          "emoluments_per_hired_worker": "105,080",
+          "gva_per_establishment": "159,453",
+          "gva_per_worker": "123,326"
+        }
+      }
+    },
+    {
+      "district": "Chhatrapati Sambhajinagar",
+      "district_key": "chhatrapati_sambhajinagar",
+      "sample_size": 1571,
+      "number_of_establishments": 268457,
+      "percentage_of_market_establishments": 99.95,
+      "percentage_of_proprietary_and_partnership_establishments": 96.98,
+      "percentage_of_hired_worker_establishments": 11.28,
+      "number_of_workers": 434423,
+      "percentage_of_female_workers": 31.26,
+      "percentage_of_establishments_registered_under_authority": 50.93,
+      "percentage_of_female_owned_proprietary_establishments": 33.51,
+      "emoluments_per_hired_worker": 130510,
+      "gva_per_establishment": 252205,
+      "gva_per_worker": 156601,
+      "_audit": {
+        "source_row": 13,
+        "source_values": {
+          "sample_size": "1,571",
+          "number_of_establishments": "268,457",
+          "percentage_of_market_establishments": "99.95",
+          "percentage_of_proprietary_and_partnership_establishments": "96.98",
+          "percentage_of_hired_worker_establishments": "11.28",
+          "number_of_workers": "434,423",
+          "percentage_of_female_workers": "31.26",
+          "percentage_of_establishments_registered_under_authority": "50.93",
+          "percentage_of_female_owned_proprietary_establishments": "33.51",
+          "emoluments_per_hired_worker": "130,510",
+          "gva_per_establishment": "252,205",
+          "gva_per_worker": "156,601"
+        }
+      }
+    },
+    {
+      "district": "Dharashiv",
+      "district_key": "dharashiv",
+      "sample_size": 748,
+      "number_of_establishments": 73712,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 96.56,
+      "percentage_of_hired_worker_establishments": 15,
+      "number_of_workers": 137270,
+      "percentage_of_female_workers": 28.63,
+      "percentage_of_establishments_registered_under_authority": 63.4,
+      "percentage_of_female_owned_proprietary_establishments": 22.46,
+      "emoluments_per_hired_worker": 132823,
+      "gva_per_establishment": 303275,
+      "gva_per_worker": 162856,
+      "_audit": {
+        "source_row": 14,
+        "source_values": {
+          "sample_size": "748",
+          "number_of_establishments": "73,712",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "96.56",
+          "percentage_of_hired_worker_establishments": "15.00",
+          "number_of_workers": "137,270",
+          "percentage_of_female_workers": "28.63",
+          "percentage_of_establishments_registered_under_authority": "63.40",
+          "percentage_of_female_owned_proprietary_establishments": "22.46",
+          "emoluments_per_hired_worker": "132,823",
+          "gva_per_establishment": "303,275",
+          "gva_per_worker": "162,856"
+        }
+      }
+    },
+    {
+      "district": "Dhule",
+      "district_key": "dhule",
+      "sample_size": 953,
+      "number_of_establishments": 102413,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 97.16,
+      "percentage_of_hired_worker_establishments": 14.03,
+      "number_of_workers": 168871,
+      "percentage_of_female_workers": 33.49,
+      "percentage_of_establishments_registered_under_authority": 54.28,
+      "percentage_of_female_owned_proprietary_establishments": 34.95,
+      "emoluments_per_hired_worker": 119616,
+      "gva_per_establishment": 229750,
+      "gva_per_worker": 139333,
+      "_audit": {
+        "source_row": 15,
+        "source_values": {
+          "sample_size": "953",
+          "number_of_establishments": "102,413",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "97.16",
+          "percentage_of_hired_worker_establishments": "14.03",
+          "number_of_workers": "168,871",
+          "percentage_of_female_workers": "33.49",
+          "percentage_of_establishments_registered_under_authority": "54.28",
+          "percentage_of_female_owned_proprietary_establishments": "34.95",
+          "emoluments_per_hired_worker": "119,616",
+          "gva_per_establishment": "229,750",
+          "gva_per_worker": "139,333"
+        }
+      }
+    },
+    {
+      "district": "Gadchiroli",
+      "district_key": "gadchiroli",
+      "sample_size": 1188,
+      "number_of_establishments": 66120,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 80.45,
+      "percentage_of_hired_worker_establishments": 13.24,
+      "number_of_workers": 86738,
+      "percentage_of_female_workers": 28.06,
+      "percentage_of_establishments_registered_under_authority": 54.73,
+      "percentage_of_female_owned_proprietary_establishments": 20.62,
+      "emoluments_per_hired_worker": 90992,
+      "gva_per_establishment": 169435,
+      "gva_per_worker": 129159,
+      "_audit": {
+        "source_row": 16,
+        "source_values": {
+          "sample_size": "1,188",
+          "number_of_establishments": "66,120",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "80.45",
+          "percentage_of_hired_worker_establishments": "13.24",
+          "number_of_workers": "86,738",
+          "percentage_of_female_workers": "28.06",
+          "percentage_of_establishments_registered_under_authority": "54.73",
+          "percentage_of_female_owned_proprietary_establishments": "20.62",
+          "emoluments_per_hired_worker": "90,992",
+          "gva_per_establishment": "169,435",
+          "gva_per_worker": "129,159"
+        }
+      }
+    },
+    {
+      "district": "Gondia",
+      "district_key": "gondia",
+      "sample_size": 757,
+      "number_of_establishments": 88957,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 85.3,
+      "percentage_of_hired_worker_establishments": 13.22,
+      "number_of_workers": 134346,
+      "percentage_of_female_workers": 23.15,
+      "percentage_of_establishments_registered_under_authority": 51.3,
+      "percentage_of_female_owned_proprietary_establishments": 19.18,
+      "emoluments_per_hired_worker": 120594,
+      "gva_per_establishment": 265668,
+      "gva_per_worker": 175912,
+      "_audit": {
+        "source_row": 17,
+        "source_values": {
+          "sample_size": "757",
+          "number_of_establishments": "88,957",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "85.30",
+          "percentage_of_hired_worker_establishments": "13.22",
+          "number_of_workers": "134,346",
+          "percentage_of_female_workers": "23.15",
+          "percentage_of_establishments_registered_under_authority": "51.30",
+          "percentage_of_female_owned_proprietary_establishments": "19.18",
+          "emoluments_per_hired_worker": "120,594",
+          "gva_per_establishment": "265,668",
+          "gva_per_worker": "175,912"
+        }
+      }
+    },
+    {
+      "district": "Hingoli",
+      "district_key": "hingoli",
+      "sample_size": 1018,
+      "number_of_establishments": 72515,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 88.35,
+      "percentage_of_hired_worker_establishments": 9.76,
+      "number_of_workers": 105270,
+      "percentage_of_female_workers": 25.92,
+      "percentage_of_establishments_registered_under_authority": 45.91,
+      "percentage_of_female_owned_proprietary_establishments": 25.74,
+      "emoluments_per_hired_worker": 113115,
+      "gva_per_establishment": 205534,
+      "gva_per_worker": 141582,
+      "_audit": {
+        "source_row": 18,
+        "source_values": {
+          "sample_size": "1,018",
+          "number_of_establishments": "72,515",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "88.35",
+          "percentage_of_hired_worker_establishments": "9.76",
+          "number_of_workers": "105,270",
+          "percentage_of_female_workers": "25.92",
+          "percentage_of_establishments_registered_under_authority": "45.91",
+          "percentage_of_female_owned_proprietary_establishments": "25.74",
+          "emoluments_per_hired_worker": "113,115",
+          "gva_per_establishment": "205,534",
+          "gva_per_worker": "141,582"
+        }
+      }
+    },
+    {
+      "district": "Jalgaon",
+      "district_key": "jalgaon",
+      "sample_size": 833,
+      "number_of_establishments": 200025,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 95.7,
+      "percentage_of_hired_worker_establishments": 15.76,
+      "number_of_workers": 328479,
+      "percentage_of_female_workers": 25.99,
+      "percentage_of_establishments_registered_under_authority": 49.75,
+      "percentage_of_female_owned_proprietary_establishments": 29.54,
+      "emoluments_per_hired_worker": 93935,
+      "gva_per_establishment": 207878,
+      "gva_per_worker": 126586,
+      "_audit": {
+        "source_row": 19,
+        "source_values": {
+          "sample_size": "833",
+          "number_of_establishments": "200,025",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "95.70",
+          "percentage_of_hired_worker_establishments": "15.76",
+          "number_of_workers": "328,479",
+          "percentage_of_female_workers": "25.99",
+          "percentage_of_establishments_registered_under_authority": "49.75",
+          "percentage_of_female_owned_proprietary_establishments": "29.54",
+          "emoluments_per_hired_worker": "93,935",
+          "gva_per_establishment": "207,878",
+          "gva_per_worker": "126,586"
+        }
+      }
+    },
+    {
+      "district": "Jalna",
+      "district_key": "jalna",
+      "sample_size": 754,
+      "number_of_establishments": 90684,
+      "percentage_of_market_establishments": 99.96,
+      "percentage_of_proprietary_and_partnership_establishments": 96.96,
+      "percentage_of_hired_worker_establishments": 11.16,
+      "number_of_workers": 141357,
+      "percentage_of_female_workers": 27.95,
+      "percentage_of_establishments_registered_under_authority": 49.9,
+      "percentage_of_female_owned_proprietary_establishments": 28.64,
+      "emoluments_per_hired_worker": 127728,
+      "gva_per_establishment": 216392,
+      "gva_per_worker": 138913,
+      "_audit": {
+        "source_row": 20,
+        "source_values": {
+          "sample_size": "754",
+          "number_of_establishments": "90,684",
+          "percentage_of_market_establishments": "99.96",
+          "percentage_of_proprietary_and_partnership_establishments": "96.96",
+          "percentage_of_hired_worker_establishments": "11.16",
+          "number_of_workers": "141,357",
+          "percentage_of_female_workers": "27.95",
+          "percentage_of_establishments_registered_under_authority": "49.90",
+          "percentage_of_female_owned_proprietary_establishments": "28.64",
+          "emoluments_per_hired_worker": "127,728",
+          "gva_per_establishment": "216,392",
+          "gva_per_worker": "138,913"
+        }
+      }
+    },
+    {
+      "district": "Kolhapur",
+      "district_key": "kolhapur",
+      "sample_size": 1295,
+      "number_of_establishments": 413754,
+      "percentage_of_market_establishments": 99.97,
+      "percentage_of_proprietary_and_partnership_establishments": 93.38,
+      "percentage_of_hired_worker_establishments": 17.06,
+      "number_of_workers": 769001,
+      "percentage_of_female_workers": 36.28,
+      "percentage_of_establishments_registered_under_authority": 45.47,
+      "percentage_of_female_owned_proprietary_establishments": 39.99,
+      "emoluments_per_hired_worker": 138444,
+      "gva_per_establishment": 318665,
+      "gva_per_worker": 171459,
+      "_audit": {
+        "source_row": 21,
+        "source_values": {
+          "sample_size": "1,295",
+          "number_of_establishments": "413,754",
+          "percentage_of_market_establishments": "99.97",
+          "percentage_of_proprietary_and_partnership_establishments": "93.38",
+          "percentage_of_hired_worker_establishments": "17.06",
+          "number_of_workers": "769,001",
+          "percentage_of_female_workers": "36.28",
+          "percentage_of_establishments_registered_under_authority": "45.47",
+          "percentage_of_female_owned_proprietary_establishments": "39.99",
+          "emoluments_per_hired_worker": "138,444",
+          "gva_per_establishment": "318,665",
+          "gva_per_worker": "171,459"
+        }
+      }
+    },
+    {
+      "district": "Latur",
+      "district_key": "latur",
+      "sample_size": 636,
+      "number_of_establishments": 125898,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 92.02,
+      "percentage_of_hired_worker_establishments": 8.91,
+      "number_of_workers": 178704,
+      "percentage_of_female_workers": 36.92,
+      "percentage_of_establishments_registered_under_authority": 38.84,
+      "percentage_of_female_owned_proprietary_establishments": 34.68,
+      "emoluments_per_hired_worker": 131201,
+      "gva_per_establishment": 208055,
+      "gva_per_worker": 146576,
+      "_audit": {
+        "source_row": 22,
+        "source_values": {
+          "sample_size": "636",
+          "number_of_establishments": "125,898",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "92.02",
+          "percentage_of_hired_worker_establishments": "8.91",
+          "number_of_workers": "178,704",
+          "percentage_of_female_workers": "36.92",
+          "percentage_of_establishments_registered_under_authority": "38.84",
+          "percentage_of_female_owned_proprietary_establishments": "34.68",
+          "emoluments_per_hired_worker": "131,201",
+          "gva_per_establishment": "208,055",
+          "gva_per_worker": "146,576"
+        }
+      }
+    },
+    {
+      "district": "Mumbai Suburban",
+      "district_key": "mumbai_suburban",
+      "sample_size": 3999,
+      "number_of_establishments": 591294,
+      "percentage_of_market_establishments": 99.52,
+      "percentage_of_proprietary_and_partnership_establishments": 95.14,
+      "percentage_of_hired_worker_establishments": 32.86,
+      "number_of_workers": 1263435,
+      "percentage_of_female_workers": 23.6,
+      "percentage_of_establishments_registered_under_authority": 53.79,
+      "percentage_of_female_owned_proprietary_establishments": 26.55,
+      "emoluments_per_hired_worker": 181154,
+      "gva_per_establishment": 464903,
+      "gva_per_worker": 217903,
+      "_audit": {
+        "source_row": 23,
+        "source_values": {
+          "sample_size": "3,999",
+          "number_of_establishments": "591,294",
+          "percentage_of_market_establishments": "99.52",
+          "percentage_of_proprietary_and_partnership_establishments": "95.14",
+          "percentage_of_hired_worker_establishments": "32.86",
+          "number_of_workers": "1,263,435",
+          "percentage_of_female_workers": "23.60",
+          "percentage_of_establishments_registered_under_authority": "53.79",
+          "percentage_of_female_owned_proprietary_establishments": "26.55",
+          "emoluments_per_hired_worker": "181,154",
+          "gva_per_establishment": "464,903",
+          "gva_per_worker": "217,903"
+        }
+      }
+    },
+    {
+      "district": "Nagpur",
+      "district_key": "nagpur",
+      "sample_size": 2273,
+      "number_of_establishments": 360714,
+      "percentage_of_market_establishments": 99.84,
+      "percentage_of_proprietary_and_partnership_establishments": 95.01,
+      "percentage_of_hired_worker_establishments": 15.51,
+      "number_of_workers": 602773,
+      "percentage_of_female_workers": 34.77,
+      "percentage_of_establishments_registered_under_authority": 43.57,
+      "percentage_of_female_owned_proprietary_establishments": 35.33,
+      "emoluments_per_hired_worker": 142517,
+      "gva_per_establishment": 257164,
+      "gva_per_worker": 154148,
+      "_audit": {
+        "source_row": 24,
+        "source_values": {
+          "sample_size": "2,273",
+          "number_of_establishments": "360,714",
+          "percentage_of_market_establishments": "99.84",
+          "percentage_of_proprietary_and_partnership_establishments": "95.01",
+          "percentage_of_hired_worker_establishments": "15.51",
+          "number_of_workers": "602,773",
+          "percentage_of_female_workers": "34.77",
+          "percentage_of_establishments_registered_under_authority": "43.57",
+          "percentage_of_female_owned_proprietary_establishments": "35.33",
+          "emoluments_per_hired_worker": "142,517",
+          "gva_per_establishment": "257,164",
+          "gva_per_worker": "154,148"
+        }
+      }
+    },
+    {
+      "district": "Nanded",
+      "district_key": "nanded",
+      "sample_size": 928,
+      "number_of_establishments": 186543,
+      "percentage_of_market_establishments": 99.95,
+      "percentage_of_proprietary_and_partnership_establishments": 91.6,
+      "percentage_of_hired_worker_establishments": 12.5,
+      "number_of_workers": 300193,
+      "percentage_of_female_workers": 31.38,
+      "percentage_of_establishments_registered_under_authority": 40.9,
+      "percentage_of_female_owned_proprietary_establishments": 28.73,
+      "emoluments_per_hired_worker": 136061,
+      "gva_per_establishment": 255609,
+      "gva_per_worker": 160439,
+      "_audit": {
+        "source_row": 25,
+        "source_values": {
+          "sample_size": "928",
+          "number_of_establishments": "186,543",
+          "percentage_of_market_establishments": "99.95",
+          "percentage_of_proprietary_and_partnership_establishments": "91.60",
+          "percentage_of_hired_worker_establishments": "12.50",
+          "number_of_workers": "300,193",
+          "percentage_of_female_workers": "31.38",
+          "percentage_of_establishments_registered_under_authority": "40.90",
+          "percentage_of_female_owned_proprietary_establishments": "28.73",
+          "emoluments_per_hired_worker": "136,061",
+          "gva_per_establishment": "255,609",
+          "gva_per_worker": "160,439"
+        }
+      }
+    },
+    {
+      "district": "Nandurbar",
+      "district_key": "nandurbar",
+      "sample_size": 759,
+      "number_of_establishments": 62966,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 97.94,
+      "percentage_of_hired_worker_establishments": 6.38,
+      "number_of_workers": 88515,
+      "percentage_of_female_workers": 36.35,
+      "percentage_of_establishments_registered_under_authority": 61.79,
+      "percentage_of_female_owned_proprietary_establishments": 32.54,
+      "emoluments_per_hired_worker": 104485,
+      "gva_per_establishment": 172098,
+      "gva_per_worker": 122423,
+      "_audit": {
+        "source_row": 26,
+        "source_values": {
+          "sample_size": "759",
+          "number_of_establishments": "62,966",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "97.94",
+          "percentage_of_hired_worker_establishments": "6.38",
+          "number_of_workers": "88,515",
+          "percentage_of_female_workers": "36.35",
+          "percentage_of_establishments_registered_under_authority": "61.79",
+          "percentage_of_female_owned_proprietary_establishments": "32.54",
+          "emoluments_per_hired_worker": "104,485",
+          "gva_per_establishment": "172,098",
+          "gva_per_worker": "122,423"
+        }
+      }
+    },
+    {
+      "district": "Nashik",
+      "district_key": "nashik",
+      "sample_size": 2082,
+      "number_of_establishments": 377745,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 98.06,
+      "percentage_of_hired_worker_establishments": 15.79,
+      "number_of_workers": 732424,
+      "percentage_of_female_workers": 25.74,
+      "percentage_of_establishments_registered_under_authority": 51.99,
+      "percentage_of_female_owned_proprietary_establishments": 23.45,
+      "emoluments_per_hired_worker": 135938,
+      "gva_per_establishment": 307257,
+      "gva_per_worker": 158467,
+      "_audit": {
+        "source_row": 27,
+        "source_values": {
+          "sample_size": "2,082",
+          "number_of_establishments": "377,745",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "98.06",
+          "percentage_of_hired_worker_establishments": "15.79",
+          "number_of_workers": "732,424",
+          "percentage_of_female_workers": "25.74",
+          "percentage_of_establishments_registered_under_authority": "51.99",
+          "percentage_of_female_owned_proprietary_establishments": "23.45",
+          "emoluments_per_hired_worker": "135,938",
+          "gva_per_establishment": "307,257",
+          "gva_per_worker": "158,467"
+        }
+      }
+    },
+    {
+      "district": "Palghar",
+      "district_key": "palghar",
+      "sample_size": 1279,
+      "number_of_establishments": 168613,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 93.49,
+      "percentage_of_hired_worker_establishments": 22.97,
+      "number_of_workers": 354656,
+      "percentage_of_female_workers": 38.12,
+      "percentage_of_establishments_registered_under_authority": 51.82,
+      "percentage_of_female_owned_proprietary_establishments": 28.63,
+      "emoluments_per_hired_worker": 158911,
+      "gva_per_establishment": 443354,
+      "gva_per_worker": 210783,
+      "_audit": {
+        "source_row": 28,
+        "source_values": {
+          "sample_size": "1,279",
+          "number_of_establishments": "168,613",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "93.49",
+          "percentage_of_hired_worker_establishments": "22.97",
+          "number_of_workers": "354,656",
+          "percentage_of_female_workers": "38.12",
+          "percentage_of_establishments_registered_under_authority": "51.82",
+          "percentage_of_female_owned_proprietary_establishments": "28.63",
+          "emoluments_per_hired_worker": "158,911",
+          "gva_per_establishment": "443,354",
+          "gva_per_worker": "210,783"
+        }
+      }
+    },
+    {
+      "district": "Parbhani",
+      "district_key": "parbhani",
+      "sample_size": 610,
+      "number_of_establishments": 109198,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 94.77,
+      "percentage_of_hired_worker_establishments": 16.26,
+      "number_of_workers": 186501,
+      "percentage_of_female_workers": 19.12,
+      "percentage_of_establishments_registered_under_authority": 49.29,
+      "percentage_of_female_owned_proprietary_establishments": 22.8,
+      "emoluments_per_hired_worker": 133408,
+      "gva_per_establishment": 223011,
+      "gva_per_worker": 130575,
+      "_audit": {
+        "source_row": 29,
+        "source_values": {
+          "sample_size": "610",
+          "number_of_establishments": "109,198",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "94.77",
+          "percentage_of_hired_worker_establishments": "16.26",
+          "number_of_workers": "186,501",
+          "percentage_of_female_workers": "19.12",
+          "percentage_of_establishments_registered_under_authority": "49.29",
+          "percentage_of_female_owned_proprietary_establishments": "22.80",
+          "emoluments_per_hired_worker": "133,408",
+          "gva_per_establishment": "223,011",
+          "gva_per_worker": "130,575"
+        }
+      }
+    },
+    {
+      "district": "Pune",
+      "district_key": "pune",
+      "sample_size": 2719,
+      "number_of_establishments": 600643,
+      "percentage_of_market_establishments": 99.77,
+      "percentage_of_proprietary_and_partnership_establishments": 95.91,
+      "percentage_of_hired_worker_establishments": 25.6,
+      "number_of_workers": 1268617,
+      "percentage_of_female_workers": 32.09,
+      "percentage_of_establishments_registered_under_authority": 57.97,
+      "percentage_of_female_owned_proprietary_establishments": 36.9,
+      "emoluments_per_hired_worker": 174744,
+      "gva_per_establishment": 479066,
+      "gva_per_worker": 228230,
+      "_audit": {
+        "source_row": 30,
+        "source_values": {
+          "sample_size": "2,719",
+          "number_of_establishments": "600,643",
+          "percentage_of_market_establishments": "99.77",
+          "percentage_of_proprietary_and_partnership_establishments": "95.91",
+          "percentage_of_hired_worker_establishments": "25.60",
+          "number_of_workers": "1,268,617",
+          "percentage_of_female_workers": "32.09",
+          "percentage_of_establishments_registered_under_authority": "57.97",
+          "percentage_of_female_owned_proprietary_establishments": "36.90",
+          "emoluments_per_hired_worker": "174,744",
+          "gva_per_establishment": "479,066",
+          "gva_per_worker": "228,230"
+        }
+      }
+    },
+    {
+      "district": "Raigad",
+      "district_key": "raigad",
+      "sample_size": 1039,
+      "number_of_establishments": 149551,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 92.45,
+      "percentage_of_hired_worker_establishments": 22.12,
+      "number_of_workers": 261771,
+      "percentage_of_female_workers": 30.52,
+      "percentage_of_establishments_registered_under_authority": 52.44,
+      "percentage_of_female_owned_proprietary_establishments": 27.22,
+      "emoluments_per_hired_worker": 151997,
+      "gva_per_establishment": 324655,
+      "gva_per_worker": 185477,
+      "_audit": {
+        "source_row": 31,
+        "source_values": {
+          "sample_size": "1,039",
+          "number_of_establishments": "149,551",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "92.45",
+          "percentage_of_hired_worker_establishments": "22.12",
+          "number_of_workers": "261,771",
+          "percentage_of_female_workers": "30.52",
+          "percentage_of_establishments_registered_under_authority": "52.44",
+          "percentage_of_female_owned_proprietary_establishments": "27.22",
+          "emoluments_per_hired_worker": "151,997",
+          "gva_per_establishment": "324,655",
+          "gva_per_worker": "185,477"
+        }
+      }
+    },
+    {
+      "district": "Ratnagiri",
+      "district_key": "ratnagiri",
+      "sample_size": 769,
+      "number_of_establishments": 68899,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 91.32,
+      "percentage_of_hired_worker_establishments": 11.82,
+      "number_of_workers": 98895,
+      "percentage_of_female_workers": 31.52,
+      "percentage_of_establishments_registered_under_authority": 67.68,
+      "percentage_of_female_owned_proprietary_establishments": 20.27,
+      "emoluments_per_hired_worker": 110549,
+      "gva_per_establishment": 157028,
+      "gva_per_worker": 109400,
+      "_audit": {
+        "source_row": 32,
+        "source_values": {
+          "sample_size": "769",
+          "number_of_establishments": "68,899",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "91.32",
+          "percentage_of_hired_worker_establishments": "11.82",
+          "number_of_workers": "98,895",
+          "percentage_of_female_workers": "31.52",
+          "percentage_of_establishments_registered_under_authority": "67.68",
+          "percentage_of_female_owned_proprietary_establishments": "20.27",
+          "emoluments_per_hired_worker": "110,549",
+          "gva_per_establishment": "157,028",
+          "gva_per_worker": "109,400"
+        }
+      }
+    },
+    {
+      "district": "Sangli",
+      "district_key": "sangli",
+      "sample_size": 1205,
+      "number_of_establishments": 252940,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 94.12,
+      "percentage_of_hired_worker_establishments": 10.87,
+      "number_of_workers": 410747,
+      "percentage_of_female_workers": 32.45,
+      "percentage_of_establishments_registered_under_authority": 62.51,
+      "percentage_of_female_owned_proprietary_establishments": 30.89,
+      "emoluments_per_hired_worker": 147339,
+      "gva_per_establishment": 254093,
+      "gva_per_worker": 156472,
+      "_audit": {
+        "source_row": 33,
+        "source_values": {
+          "sample_size": "1,205",
+          "number_of_establishments": "252,940",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "94.12",
+          "percentage_of_hired_worker_establishments": "10.87",
+          "number_of_workers": "410,747",
+          "percentage_of_female_workers": "32.45",
+          "percentage_of_establishments_registered_under_authority": "62.51",
+          "percentage_of_female_owned_proprietary_establishments": "30.89",
+          "emoluments_per_hired_worker": "147,339",
+          "gva_per_establishment": "254,093",
+          "gva_per_worker": "156,472"
+        }
+      }
+    },
+    {
+      "district": "Satara",
+      "district_key": "satara",
+      "sample_size": 897,
+      "number_of_establishments": 133524,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 95.25,
+      "percentage_of_hired_worker_establishments": 14.58,
+      "number_of_workers": 242417,
+      "percentage_of_female_workers": 33.19,
+      "percentage_of_establishments_registered_under_authority": 49.97,
+      "percentage_of_female_owned_proprietary_establishments": 31.37,
+      "emoluments_per_hired_worker": 156387,
+      "gva_per_establishment": 1579954,
+      "gva_per_worker": 870244,
+      "_audit": {
+        "source_row": 34,
+        "source_values": {
+          "sample_size": "897",
+          "number_of_establishments": "133,524",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "95.25",
+          "percentage_of_hired_worker_establishments": "14.58",
+          "number_of_workers": "242,417",
+          "percentage_of_female_workers": "33.19",
+          "percentage_of_establishments_registered_under_authority": "49.97",
+          "percentage_of_female_owned_proprietary_establishments": "31.37",
+          "emoluments_per_hired_worker": "156,387",
+          "gva_per_establishment": "1,579,954",
+          "gva_per_worker": "870,244"
+        }
+      }
+    },
+    {
+      "district": "Sindhudurg",
+      "district_key": "sindhudurg",
+      "sample_size": 711,
+      "number_of_establishments": 41144,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 90.57,
+      "percentage_of_hired_worker_establishments": 15.57,
+      "number_of_workers": 75609,
+      "percentage_of_female_workers": 37.42,
+      "percentage_of_establishments_registered_under_authority": 58.75,
+      "percentage_of_female_owned_proprietary_establishments": 19.92,
+      "emoluments_per_hired_worker": 130593,
+      "gva_per_establishment": 258560,
+      "gva_per_worker": 140700,
+      "_audit": {
+        "source_row": 35,
+        "source_values": {
+          "sample_size": "711",
+          "number_of_establishments": "41,144",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "90.57",
+          "percentage_of_hired_worker_establishments": "15.57",
+          "number_of_workers": "75,609",
+          "percentage_of_female_workers": "37.42",
+          "percentage_of_establishments_registered_under_authority": "58.75",
+          "percentage_of_female_owned_proprietary_establishments": "19.92",
+          "emoluments_per_hired_worker": "130,593",
+          "gva_per_establishment": "258,560",
+          "gva_per_worker": "140,700"
+        }
+      }
+    },
+    {
+      "district": "Solapur",
+      "district_key": "solapur",
+      "sample_size": 1085,
+      "number_of_establishments": 215303,
+      "percentage_of_market_establishments": 99.93,
+      "percentage_of_proprietary_and_partnership_establishments": 98.73,
+      "percentage_of_hired_worker_establishments": 18.81,
+      "number_of_workers": 432296,
+      "percentage_of_female_workers": 32.22,
+      "percentage_of_establishments_registered_under_authority": 56.25,
+      "percentage_of_female_owned_proprietary_establishments": 34.94,
+      "emoluments_per_hired_worker": 128267,
+      "gva_per_establishment": 306109,
+      "gva_per_worker": 152456,
+      "_audit": {
+        "source_row": 36,
+        "source_values": {
+          "sample_size": "1,085",
+          "number_of_establishments": "215,303",
+          "percentage_of_market_establishments": "99.93",
+          "percentage_of_proprietary_and_partnership_establishments": "98.73",
+          "percentage_of_hired_worker_establishments": "18.81",
+          "number_of_workers": "432,296",
+          "percentage_of_female_workers": "32.22",
+          "percentage_of_establishments_registered_under_authority": "56.25",
+          "percentage_of_female_owned_proprietary_establishments": "34.94",
+          "emoluments_per_hired_worker": "128,267",
+          "gva_per_establishment": "306,109",
+          "gva_per_worker": "152,456"
+        }
+      }
+    },
+    {
+      "district": "Thane",
+      "district_key": "thane",
+      "sample_size": 2410,
+      "number_of_establishments": 590914,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 97.17,
+      "percentage_of_hired_worker_establishments": 23.13,
+      "number_of_workers": 1044012,
+      "percentage_of_female_workers": 30.32,
+      "percentage_of_establishments_registered_under_authority": 49.38,
+      "percentage_of_female_owned_proprietary_establishments": 28.38,
+      "emoluments_per_hired_worker": 160769,
+      "gva_per_establishment": 377780,
+      "gva_per_worker": 213825,
+      "_audit": {
+        "source_row": 37,
+        "source_values": {
+          "sample_size": "2,410",
+          "number_of_establishments": "590,914",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "97.17",
+          "percentage_of_hired_worker_establishments": "23.13",
+          "number_of_workers": "1,044,012",
+          "percentage_of_female_workers": "30.32",
+          "percentage_of_establishments_registered_under_authority": "49.38",
+          "percentage_of_female_owned_proprietary_establishments": "28.38",
+          "emoluments_per_hired_worker": "160,769",
+          "gva_per_establishment": "377,780",
+          "gva_per_worker": "213,825"
+        }
+      }
+    },
+    {
+      "district": "Wardha",
+      "district_key": "wardha",
+      "sample_size": 1314,
+      "number_of_establishments": 103993,
+      "percentage_of_market_establishments": 99.93,
+      "percentage_of_proprietary_and_partnership_establishments": 88.41,
+      "percentage_of_hired_worker_establishments": 12.01,
+      "number_of_workers": 167425,
+      "percentage_of_female_workers": 25.1,
+      "percentage_of_establishments_registered_under_authority": 50.1,
+      "percentage_of_female_owned_proprietary_establishments": 24.75,
+      "emoluments_per_hired_worker": 93819,
+      "gva_per_establishment": 187454,
+      "gva_per_worker": 116403,
+      "_audit": {
+        "source_row": 38,
+        "source_values": {
+          "sample_size": "1,314",
+          "number_of_establishments": "103,993",
+          "percentage_of_market_establishments": "99.93",
+          "percentage_of_proprietary_and_partnership_establishments": "88.41",
+          "percentage_of_hired_worker_establishments": "12.01",
+          "number_of_workers": "167,425",
+          "percentage_of_female_workers": "25.10",
+          "percentage_of_establishments_registered_under_authority": "50.10",
+          "percentage_of_female_owned_proprietary_establishments": "24.75",
+          "emoluments_per_hired_worker": "93,819",
+          "gva_per_establishment": "187,454",
+          "gva_per_worker": "116,403"
+        }
+      }
+    },
+    {
+      "district": "Washim",
+      "district_key": "washim",
+      "sample_size": 977,
+      "number_of_establishments": 60518,
+      "percentage_of_market_establishments": 99.37,
+      "percentage_of_proprietary_and_partnership_establishments": 93.7,
+      "percentage_of_hired_worker_establishments": 16.35,
+      "number_of_workers": 97461,
+      "percentage_of_female_workers": 18.84,
+      "percentage_of_establishments_registered_under_authority": 47.88,
+      "percentage_of_female_owned_proprietary_establishments": 15.66,
+      "emoluments_per_hired_worker": 140289,
+      "gva_per_establishment": 289525,
+      "gva_per_worker": 178905,
+      "_audit": {
+        "source_row": 39,
+        "source_values": {
+          "sample_size": "977",
+          "number_of_establishments": "60,518",
+          "percentage_of_market_establishments": "99.37",
+          "percentage_of_proprietary_and_partnership_establishments": "93.70",
+          "percentage_of_hired_worker_establishments": "16.35",
+          "number_of_workers": "97,461",
+          "percentage_of_female_workers": "18.84",
+          "percentage_of_establishments_registered_under_authority": "47.88",
+          "percentage_of_female_owned_proprietary_establishments": "15.66",
+          "emoluments_per_hired_worker": "140,289",
+          "gva_per_establishment": "289,525",
+          "gva_per_worker": "178,905"
+        }
+      }
+    },
+    {
+      "district": "Yavatmal",
+      "district_key": "yavatmal",
+      "sample_size": 962,
+      "number_of_establishments": 93590,
+      "percentage_of_market_establishments": 100,
+      "percentage_of_proprietary_and_partnership_establishments": 97.17,
+      "percentage_of_hired_worker_establishments": 7.58,
+      "number_of_workers": 136437,
+      "percentage_of_female_workers": 32.3,
+      "percentage_of_establishments_registered_under_authority": 44.97,
+      "percentage_of_female_owned_proprietary_establishments": 30.7,
+      "emoluments_per_hired_worker": 110303,
+      "gva_per_establishment": 175587,
+      "gva_per_worker": 120446,
+      "_audit": {
+        "source_row": 40,
+        "source_values": {
+          "sample_size": "962",
+          "number_of_establishments": "93,590",
+          "percentage_of_market_establishments": "100.00",
+          "percentage_of_proprietary_and_partnership_establishments": "97.17",
+          "percentage_of_hired_worker_establishments": "7.58",
+          "number_of_workers": "136,437",
+          "percentage_of_female_workers": "32.30",
+          "percentage_of_establishments_registered_under_authority": "44.97",
+          "percentage_of_female_owned_proprietary_establishments": "30.70",
+          "emoluments_per_hired_worker": "110,303",
+          "gva_per_establishment": "175,587",
+          "gva_per_worker": "120,446"
+        }
+      }
+    }
+  ],
+  "relative_standard_error": [
+    {
+      "district": "Ahilyanagar",
+      "district_key": "ahilyanagar",
+      "number_of_establishments": 17.5,
+      "number_of_workers": 14.98,
+      "emoluments_per_hired_worker": 9.97,
+      "gva_per_establishment": 16.32,
+      "gva_per_worker": 9.41,
+      "_audit": {
+        "source_row": 47,
+        "source_values": {
+          "number_of_establishments": "17.50",
+          "number_of_workers": "14.98",
+          "emoluments_per_hired_worker": "9.97",
+          "gva_per_establishment": "16.32",
+          "gva_per_worker": "9.41"
+        }
+      }
+    },
+    {
+      "district": "Akola",
+      "district_key": "akola",
+      "number_of_establishments": 11.99,
+      "number_of_workers": 15.59,
+      "emoluments_per_hired_worker": 7.09,
+      "gva_per_establishment": 20.94,
+      "gva_per_worker": 8.6,
+      "_audit": {
+        "source_row": 48,
+        "source_values": {
+          "number_of_establishments": "11.99",
+          "number_of_workers": "15.59",
+          "emoluments_per_hired_worker": "7.09",
+          "gva_per_establishment": "20.94",
+          "gva_per_worker": "8.60"
+        }
+      }
+    },
+    {
+      "district": "Amravati",
+      "district_key": "amravati",
+      "number_of_establishments": 17.01,
+      "number_of_workers": 19.28,
+      "emoluments_per_hired_worker": 6.65,
+      "gva_per_establishment": 15.66,
+      "gva_per_worker": 9.28,
+      "_audit": {
+        "source_row": 49,
+        "source_values": {
+          "number_of_establishments": "17.01",
+          "number_of_workers": "19.28",
+          "emoluments_per_hired_worker": "6.65",
+          "gva_per_establishment": "15.66",
+          "gva_per_worker": "9.28"
+        }
+      }
+    },
+    {
+      "district": "Beed",
+      "district_key": "beed",
+      "number_of_establishments": 11.86,
+      "number_of_workers": 14.02,
+      "emoluments_per_hired_worker": 3.45,
+      "gva_per_establishment": 11.09,
+      "gva_per_worker": 8.72,
+      "_audit": {
+        "source_row": 50,
+        "source_values": {
+          "number_of_establishments": "11.86",
+          "number_of_workers": "14.02",
+          "emoluments_per_hired_worker": "3.45",
+          "gva_per_establishment": "11.09",
+          "gva_per_worker": "8.72"
+        }
+      }
+    },
+    {
+      "district": "Bhandara",
+      "district_key": "bhandara",
+      "number_of_establishments": 31.57,
+      "number_of_workers": 41.57,
+      "emoluments_per_hired_worker": 3.49,
+      "gva_per_establishment": 25.76,
+      "gva_per_worker": 14.47,
+      "_audit": {
+        "source_row": 51,
+        "source_values": {
+          "number_of_establishments": "31.57",
+          "number_of_workers": "41.57",
+          "emoluments_per_hired_worker": "3.49",
+          "gva_per_establishment": "25.76",
+          "gva_per_worker": "14.47"
+        }
+      }
+    },
+    {
+      "district": "Buldhana",
+      "district_key": "buldhana",
+      "number_of_establishments": 6.53,
+      "number_of_workers": 6.26,
+      "emoluments_per_hired_worker": 15.52,
+      "gva_per_establishment": 15.61,
+      "gva_per_worker": 11.98,
+      "_audit": {
+        "source_row": 52,
+        "source_values": {
+          "number_of_establishments": "6.53",
+          "number_of_workers": "6.26",
+          "emoluments_per_hired_worker": "15.52",
+          "gva_per_establishment": "15.61",
+          "gva_per_worker": "11.98"
+        }
+      }
+    },
+    {
+      "district": "Chandrapur",
+      "district_key": "chandrapur",
+      "number_of_establishments": 10.2,
+      "number_of_workers": 10.37,
+      "emoluments_per_hired_worker": 8.84,
+      "gva_per_establishment": 10.32,
+      "gva_per_worker": 8.13,
+      "_audit": {
+        "source_row": 53,
+        "source_values": {
+          "number_of_establishments": "10.20",
+          "number_of_workers": "10.37",
+          "emoluments_per_hired_worker": "8.84",
+          "gva_per_establishment": "10.32",
+          "gva_per_worker": "8.13"
+        }
+      }
+    },
+    {
+      "district": "Chhatrapati Sambhajinagar",
+      "district_key": "chhatrapati_sambhajinagar",
+      "number_of_establishments": 13.45,
+      "number_of_workers": 13.64,
+      "emoluments_per_hired_worker": 4.48,
+      "gva_per_establishment": 9.47,
+      "gva_per_worker": 8.07,
+      "_audit": {
+        "source_row": 54,
+        "source_values": {
+          "number_of_establishments": "13.45",
+          "number_of_workers": "13.64",
+          "emoluments_per_hired_worker": "4.48",
+          "gva_per_establishment": "9.47",
+          "gva_per_worker": "8.07"
+        }
+      }
+    },
+    {
+      "district": "Dharashiv",
+      "district_key": "dharashiv",
+      "number_of_establishments": 11.21,
+      "number_of_workers": 13.74,
+      "emoluments_per_hired_worker": 4.52,
+      "gva_per_establishment": 11.61,
+      "gva_per_worker": 4.89,
+      "_audit": {
+        "source_row": 55,
+        "source_values": {
+          "number_of_establishments": "11.21",
+          "number_of_workers": "13.74",
+          "emoluments_per_hired_worker": "4.52",
+          "gva_per_establishment": "11.61",
+          "gva_per_worker": "4.89"
+        }
+      }
+    },
+    {
+      "district": "Dhule",
+      "district_key": "dhule",
+      "number_of_establishments": 11.75,
+      "number_of_workers": 11.52,
+      "emoluments_per_hired_worker": 14.64,
+      "gva_per_establishment": 8.38,
+      "gva_per_worker": 6.54,
+      "_audit": {
+        "source_row": 56,
+        "source_values": {
+          "number_of_establishments": "11.75",
+          "number_of_workers": "11.52",
+          "emoluments_per_hired_worker": "14.64",
+          "gva_per_establishment": "8.38",
+          "gva_per_worker": "6.54"
+        }
+      }
+    },
+    {
+      "district": "Gadchiroli",
+      "district_key": "gadchiroli",
+      "number_of_establishments": 15.8,
+      "number_of_workers": 20.09,
+      "emoluments_per_hired_worker": 4.95,
+      "gva_per_establishment": 20.31,
+      "gva_per_worker": 13.2,
+      "_audit": {
+        "source_row": 57,
+        "source_values": {
+          "number_of_establishments": "15.80",
+          "number_of_workers": "20.09",
+          "emoluments_per_hired_worker": "4.95",
+          "gva_per_establishment": "20.31",
+          "gva_per_worker": "13.20"
+        }
+      }
+    },
+    {
+      "district": "Gondia",
+      "district_key": "gondia",
+      "number_of_establishments": 29.23,
+      "number_of_workers": 25.71,
+      "emoluments_per_hired_worker": 6.88,
+      "gva_per_establishment": 22.8,
+      "gva_per_worker": 15.42,
+      "_audit": {
+        "source_row": 58,
+        "source_values": {
+          "number_of_establishments": "29.23",
+          "number_of_workers": "25.71",
+          "emoluments_per_hired_worker": "6.88",
+          "gva_per_establishment": "22.80",
+          "gva_per_worker": "15.42"
+        }
+      }
+    },
+    {
+      "district": "Hingoli",
+      "district_key": "hingoli",
+      "number_of_establishments": 14.93,
+      "number_of_workers": 16.78,
+      "emoluments_per_hired_worker": 11.75,
+      "gva_per_establishment": 13.14,
+      "gva_per_worker": 6.69,
+      "_audit": {
+        "source_row": 59,
+        "source_values": {
+          "number_of_establishments": "14.93",
+          "number_of_workers": "16.78",
+          "emoluments_per_hired_worker": "11.75",
+          "gva_per_establishment": "13.14",
+          "gva_per_worker": "6.69"
+        }
+      }
+    },
+    {
+      "district": "Jalgaon",
+      "district_key": "jalgaon",
+      "number_of_establishments": 10.24,
+      "number_of_workers": 12.74,
+      "emoluments_per_hired_worker": 8,
+      "gva_per_establishment": 11.01,
+      "gva_per_worker": 7.34,
+      "_audit": {
+        "source_row": 60,
+        "source_values": {
+          "number_of_establishments": "10.24",
+          "number_of_workers": "12.74",
+          "emoluments_per_hired_worker": "8.00",
+          "gva_per_establishment": "11.01",
+          "gva_per_worker": "7.34"
+        }
+      }
+    },
+    {
+      "district": "Jalna",
+      "district_key": "jalna",
+      "number_of_establishments": 15.63,
+      "number_of_workers": 17.56,
+      "emoluments_per_hired_worker": 6.47,
+      "gva_per_establishment": 10.16,
+      "gva_per_worker": 7.29,
+      "_audit": {
+        "source_row": 61,
+        "source_values": {
+          "number_of_establishments": "15.63",
+          "number_of_workers": "17.56",
+          "emoluments_per_hired_worker": "6.47",
+          "gva_per_establishment": "10.16",
+          "gva_per_worker": "7.29"
+        }
+      }
+    },
+    {
+      "district": "Kolhapur",
+      "district_key": "kolhapur",
+      "number_of_establishments": 18.44,
+      "number_of_workers": 14.52,
+      "emoluments_per_hired_worker": 8.08,
+      "gva_per_establishment": 14.45,
+      "gva_per_worker": 8.17,
+      "_audit": {
+        "source_row": 62,
+        "source_values": {
+          "number_of_establishments": "18.44",
+          "number_of_workers": "14.52",
+          "emoluments_per_hired_worker": "8.08",
+          "gva_per_establishment": "14.45",
+          "gva_per_worker": "8.17"
+        }
+      }
+    },
+    {
+      "district": "Latur",
+      "district_key": "latur",
+      "number_of_establishments": 17.38,
+      "number_of_workers": 21.27,
+      "emoluments_per_hired_worker": 16.93,
+      "gva_per_establishment": 22.27,
+      "gva_per_worker": 18.15,
+      "_audit": {
+        "source_row": 63,
+        "source_values": {
+          "number_of_establishments": "17.38",
+          "number_of_workers": "21.27",
+          "emoluments_per_hired_worker": "16.93",
+          "gva_per_establishment": "22.27",
+          "gva_per_worker": "18.15"
+        }
+      }
+    },
+    {
+      "district": "Mumbai Suburban",
+      "district_key": "mumbai_suburban",
+      "number_of_establishments": 6.08,
+      "number_of_workers": 7.78,
+      "emoluments_per_hired_worker": 2.87,
+      "gva_per_establishment": 7.47,
+      "gva_per_worker": 4.49,
+      "_audit": {
+        "source_row": 64,
+        "source_values": {
+          "number_of_establishments": "6.08",
+          "number_of_workers": "7.78",
+          "emoluments_per_hired_worker": "2.87",
+          "gva_per_establishment": "7.47",
+          "gva_per_worker": "4.49"
+        }
+      }
+    },
+    {
+      "district": "Nagpur",
+      "district_key": "nagpur",
+      "number_of_establishments": 8.39,
+      "number_of_workers": 8.76,
+      "emoluments_per_hired_worker": 14.74,
+      "gva_per_establishment": 13.72,
+      "gva_per_worker": 8.31,
+      "_audit": {
+        "source_row": 65,
+        "source_values": {
+          "number_of_establishments": "8.39",
+          "number_of_workers": "8.76",
+          "emoluments_per_hired_worker": "14.74",
+          "gva_per_establishment": "13.72",
+          "gva_per_worker": "8.31"
+        }
+      }
+    },
+    {
+      "district": "Nanded",
+      "district_key": "nanded",
+      "number_of_establishments": 13.62,
+      "number_of_workers": 14.68,
+      "emoluments_per_hired_worker": 15.52,
+      "gva_per_establishment": 9.43,
+      "gva_per_worker": 6.65,
+      "_audit": {
+        "source_row": 66,
+        "source_values": {
+          "number_of_establishments": "13.62",
+          "number_of_workers": "14.68",
+          "emoluments_per_hired_worker": "15.52",
+          "gva_per_establishment": "9.43",
+          "gva_per_worker": "6.65"
+        }
+      }
+    },
+    {
+      "district": "Nandurbar",
+      "district_key": "nandurbar",
+      "number_of_establishments": 15.07,
+      "number_of_workers": 14.71,
+      "emoluments_per_hired_worker": 9.95,
+      "gva_per_establishment": 15,
+      "gva_per_worker": 12.03,
+      "_audit": {
+        "source_row": 67,
+        "source_values": {
+          "number_of_establishments": "15.07",
+          "number_of_workers": "14.71",
+          "emoluments_per_hired_worker": "9.95",
+          "gva_per_establishment": "15.00",
+          "gva_per_worker": "12.03"
+        }
+      }
+    },
+    {
+      "district": "Nashik",
+      "district_key": "nashik",
+      "number_of_establishments": 10.49,
+      "number_of_workers": 13.38,
+      "emoluments_per_hired_worker": 5.83,
+      "gva_per_establishment": 6.41,
+      "gva_per_worker": 6.05,
+      "_audit": {
+        "source_row": 68,
+        "source_values": {
+          "number_of_establishments": "10.49",
+          "number_of_workers": "13.38",
+          "emoluments_per_hired_worker": "5.83",
+          "gva_per_establishment": "6.41",
+          "gva_per_worker": "6.05"
+        }
+      }
+    },
+    {
+      "district": "Palghar",
+      "district_key": "palghar",
+      "number_of_establishments": 9.69,
+      "number_of_workers": 14.6,
+      "emoluments_per_hired_worker": 7.29,
+      "gva_per_establishment": 17.53,
+      "gva_per_worker": 7.34,
+      "_audit": {
+        "source_row": 69,
+        "source_values": {
+          "number_of_establishments": "9.69",
+          "number_of_workers": "14.60",
+          "emoluments_per_hired_worker": "7.29",
+          "gva_per_establishment": "17.53",
+          "gva_per_worker": "7.34"
+        }
+      }
+    },
+    {
+      "district": "Parbhani",
+      "district_key": "parbhani",
+      "number_of_establishments": 26.68,
+      "number_of_workers": 37.52,
+      "emoluments_per_hired_worker": 10.26,
+      "gva_per_establishment": 21.26,
+      "gva_per_worker": 9.81,
+      "_audit": {
+        "source_row": 70,
+        "source_values": {
+          "number_of_establishments": "26.68",
+          "number_of_workers": "37.52",
+          "emoluments_per_hired_worker": "10.26",
+          "gva_per_establishment": "21.26",
+          "gva_per_worker": "9.81"
+        }
+      }
+    },
+    {
+      "district": "Pune",
+      "district_key": "pune",
+      "number_of_establishments": 7.38,
+      "number_of_workers": 7.97,
+      "emoluments_per_hired_worker": 3.25,
+      "gva_per_establishment": 8.49,
+      "gva_per_worker": 5.55,
+      "_audit": {
+        "source_row": 71,
+        "source_values": {
+          "number_of_establishments": "7.38",
+          "number_of_workers": "7.97",
+          "emoluments_per_hired_worker": "3.25",
+          "gva_per_establishment": "8.49",
+          "gva_per_worker": "5.55"
+        }
+      }
+    },
+    {
+      "district": "Raigad",
+      "district_key": "raigad",
+      "number_of_establishments": 10.85,
+      "number_of_workers": 13.68,
+      "emoluments_per_hired_worker": 5.93,
+      "gva_per_establishment": 9.29,
+      "gva_per_worker": 4.27,
+      "_audit": {
+        "source_row": 72,
+        "source_values": {
+          "number_of_establishments": "10.85",
+          "number_of_workers": "13.68",
+          "emoluments_per_hired_worker": "5.93",
+          "gva_per_establishment": "9.29",
+          "gva_per_worker": "4.27"
+        }
+      }
+    },
+    {
+      "district": "Ratnagiri",
+      "district_key": "ratnagiri",
+      "number_of_establishments": 16.98,
+      "number_of_workers": 16.61,
+      "emoluments_per_hired_worker": 7.29,
+      "gva_per_establishment": 7.49,
+      "gva_per_worker": 5.98,
+      "_audit": {
+        "source_row": 73,
+        "source_values": {
+          "number_of_establishments": "16.98",
+          "number_of_workers": "16.61",
+          "emoluments_per_hired_worker": "7.29",
+          "gva_per_establishment": "7.49",
+          "gva_per_worker": "5.98"
+        }
+      }
+    },
+    {
+      "district": "Sangli",
+      "district_key": "sangli",
+      "number_of_establishments": 30.19,
+      "number_of_workers": 25.18,
+      "emoluments_per_hired_worker": 18.68,
+      "gva_per_establishment": 18.4,
+      "gva_per_worker": 12.17,
+      "_audit": {
+        "source_row": 74,
+        "source_values": {
+          "number_of_establishments": "30.19",
+          "number_of_workers": "25.18",
+          "emoluments_per_hired_worker": "18.68",
+          "gva_per_establishment": "18.40",
+          "gva_per_worker": "12.17"
+        }
+      }
+    },
+    {
+      "district": "Satara",
+      "district_key": "satara",
+      "number_of_establishments": 8.54,
+      "number_of_workers": 11.94,
+      "emoluments_per_hired_worker": 16.11,
+      "gva_per_establishment": 67.6,
+      "gva_per_worker": 70.05,
+      "_audit": {
+        "source_row": 75,
+        "source_values": {
+          "number_of_establishments": "8.54",
+          "number_of_workers": "11.94",
+          "emoluments_per_hired_worker": "16.11",
+          "gva_per_establishment": "67.60",
+          "gva_per_worker": "70.05"
+        }
+      }
+    },
+    {
+      "district": "Sindhudurg",
+      "district_key": "sindhudurg",
+      "number_of_establishments": 19.98,
+      "number_of_workers": 23.69,
+      "emoluments_per_hired_worker": 2.86,
+      "gva_per_establishment": 12.92,
+      "gva_per_worker": 4.98,
+      "_audit": {
+        "source_row": 76,
+        "source_values": {
+          "number_of_establishments": "19.98",
+          "number_of_workers": "23.69",
+          "emoluments_per_hired_worker": "2.86",
+          "gva_per_establishment": "12.92",
+          "gva_per_worker": "4.98"
+        }
+      }
+    },
+    {
+      "district": "Solapur",
+      "district_key": "solapur",
+      "number_of_establishments": 12.47,
+      "number_of_workers": 17.26,
+      "emoluments_per_hired_worker": 3.98,
+      "gva_per_establishment": 13.52,
+      "gva_per_worker": 7.45,
+      "_audit": {
+        "source_row": 77,
+        "source_values": {
+          "number_of_establishments": "12.47",
+          "number_of_workers": "17.26",
+          "emoluments_per_hired_worker": "3.98",
+          "gva_per_establishment": "13.52",
+          "gva_per_worker": "7.45"
+        }
+      }
+    },
+    {
+      "district": "Thane",
+      "district_key": "thane",
+      "number_of_establishments": 13.21,
+      "number_of_workers": 12.44,
+      "emoluments_per_hired_worker": 6.28,
+      "gva_per_establishment": 9.22,
+      "gva_per_worker": 5.78,
+      "_audit": {
+        "source_row": 78,
+        "source_values": {
+          "number_of_establishments": "13.21",
+          "number_of_workers": "12.44",
+          "emoluments_per_hired_worker": "6.28",
+          "gva_per_establishment": "9.22",
+          "gva_per_worker": "5.78"
+        }
+      }
+    },
+    {
+      "district": "Wardha",
+      "district_key": "wardha",
+      "number_of_establishments": 16.72,
+      "number_of_workers": 28.62,
+      "emoluments_per_hired_worker": 6.15,
+      "gva_per_establishment": 28.34,
+      "gva_per_worker": 14.33,
+      "_audit": {
+        "source_row": 79,
+        "source_values": {
+          "number_of_establishments": "16.72",
+          "number_of_workers": "28.62",
+          "emoluments_per_hired_worker": "6.15",
+          "gva_per_establishment": "28.34",
+          "gva_per_worker": "14.33"
+        }
+      }
+    },
+    {
+      "district": "Washim",
+      "district_key": "washim",
+      "number_of_establishments": 17.78,
+      "number_of_workers": 18.63,
+      "emoluments_per_hired_worker": 10.5,
+      "gva_per_establishment": 17.68,
+      "gva_per_worker": 11.59,
+      "_audit": {
+        "source_row": 80,
+        "source_values": {
+          "number_of_establishments": "17.78",
+          "number_of_workers": "18.63",
+          "emoluments_per_hired_worker": "10.50",
+          "gva_per_establishment": "17.68",
+          "gva_per_worker": "11.59"
+        }
+      }
+    },
+    {
+      "district": "Yavatmal",
+      "district_key": "yavatmal",
+      "number_of_establishments": 11.67,
+      "number_of_workers": 13.53,
+      "emoluments_per_hired_worker": 9.67,
+      "gva_per_establishment": 11.55,
+      "gva_per_worker": 7.25,
+      "_audit": {
+        "source_row": 81,
+        "source_values": {
+          "number_of_establishments": "11.67",
+          "number_of_workers": "13.53",
+          "emoluments_per_hired_worker": "9.67",
+          "gva_per_establishment": "11.55",
+          "gva_per_worker": "7.25"
+        }
+      }
+    }
+  ],
+  "review_required": {
+    "important_indicators": [],
+    "relative_standard_error": []
+  }
+}

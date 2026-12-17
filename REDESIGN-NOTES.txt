@@ -1,0 +1,39 @@
+VIA × Bharatnomy — District Intelligence redesign
+
+Product direction
+- Reframed the dashboard as a map-first district intelligence experience: Discover → Compare → Understand → Explore.
+- Retained the 11-district Vidarbha geography and the existing 10 topic routes.
+- Replaced repeated generic analytics cards with dataset-specific visual stories and plain-language interpretation.
+- Added district-linked map/profile/ranking interactions, shared metric filters, side-by-side district comparison and source/methodology disclosures.
+
+Dataset-specific visuals
+- Establishments: women-at-work vs women-owned-establishment dumbbell, GVA/pay scatter plot with worker-count bubble size, and RSE table.
+- Annual credit: district concentration/Pareto-style ranking and additive plan composition. Crop loan is treated as a subset of total credit.
+- Ration cards: 100% category composition and absolute card-count ranking.
+- Health: independent small-multiple rankings for eight facility types; nulls remain unavailable.
+- HDI: historical HDI ranking and literacy-vs-HDI scatter.
+- Multidimensional poverty: NFHS-4 vs NFHS-5 district dumbbell comparison with matched-record averages.
+- Jan Dhan: separate RuPay and zero-balance ratios plus deposit ranking; no misleading funnel.
+- Roads: road-breadth composition and reported total road-length ranking, with source reconciliation notes.
+- UAM MSME: micro/small/medium composition and application ranking, filtered to Maharashtra.
+- Manufacturing/services: paired counts and derived service-unit share.
+
+Data safeguards
+- Original uploaded JSON files are retained under public/data/via without editing source values.
+- The map view and all topic pages focus on the 11 districts in the supplied Vidarbha map.
+- District aliases are normalised for matching; Maharashtra-wide UAM exports are filtered by StateName before district matching.
+- Null/missing values are never silently converted to zero.
+- Different reporting periods are labelled; snapshots are not presented as annual trends.
+- Statewide health and HDI validation caveats remain visible in the source metadata; road component/total differences are disclosed.
+
+Quality checks
+- Run `npm run validate:data` to verify district coverage and selected source arithmetic.
+- `npm run build` is the production build command.
+- In the authoring environment the dataset validation and a TypeScript/TSX semantic check passed. The Vite production build could not be run there because the npm registry was unreachable and required dependencies were not installed.
+
+
+Single-file dashboard architecture
+- Each file in src/pages contains the full dashboard page implementation: layout, filters, state, map/profile UI, chart primitives, tooltips, storytelling and CSS.
+- No dashboard page imports another local source file. Shared Shell/Visuals/Map/core modules and the shared CSS file have been removed.
+- src/main.tsx is only the application bootstrap, hash router, global top bar and package font loader.
+- The original source JSON and GeoJSON files remain under public/data as source data assets, not shared UI code.

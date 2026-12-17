@@ -1,0 +1,739 @@
+{
+  "metadata": {
+    "source_file": "District wise road length.pdf",
+    "file_type": "PDF",
+    "sha256": "bd58769f231574717dee8b3dc1c25298c9fea74efc307679aa339d938eeee9ef",
+    "converted_at": "2026-12-14T06:28:52.484863+00:00",
+    "dataset_id": "road_length",
+    "title": "Classification of District-wise Road Length According to Breadth",
+    "annexure": "9.3",
+    "reporting_period": "2024-25",
+    "unit": "Kilometres (km)",
+    "column_labels": [
+      "Road Length (7.0 m Breadth) (km)",
+      "Road Length (5.5 m Breadth) (km)",
+      "Road Length (3.75 m Breadth) (km)",
+      "Other Road Length (km)",
+      "Total Road Length (km)"
+    ],
+    "column_order": [
+      "road_length_7_0m_km",
+      "road_length_5_5m_km",
+      "road_length_3_75m_km",
+      "other_road_length_km",
+      "total_road_length_km"
+    ],
+    "extraction_method": "dataset_specific_mapping"
+  },
+  "validation": {
+    "expected_district_rows": 35,
+    "extracted_district_rows": 35,
+    "row_count_match": true,
+    "duplicate_district_keys": [],
+    "review_required_rows": 0,
+    "ready_for_dashboard": true
+  },
+  "data": [
+    {
+      "district": "Brihan Mumbai",
+      "district_key": "brihan_mumbai",
+      "road_length_7_0m_km": 25,
+      "road_length_5_5m_km": 0,
+      "road_length_3_75m_km": 0,
+      "other_road_length_km": 0,
+      "total_road_length_km": 25,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 17,
+        "source_values": {
+          "road_length_7_0m_km": "25",
+          "road_length_5_5m_km": "0",
+          "road_length_3_75m_km": "0",
+          "other_road_length_km": "0",
+          "total_road_length_km": "25"
+        }
+      }
+    },
+    {
+      "district": "Thane",
+      "district_key": "thane",
+      "road_length_7_0m_km": 591,
+      "road_length_5_5m_km": 265,
+      "road_length_3_75m_km": 644,
+      "other_road_length_km": 2552,
+      "total_road_length_km": 4052,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 18,
+        "source_values": {
+          "road_length_7_0m_km": "591",
+          "road_length_5_5m_km": "265",
+          "road_length_3_75m_km": "644",
+          "other_road_length_km": "2,552",
+          "total_road_length_km": "4,052"
+        }
+      }
+    },
+    {
+      "district": "Palghar",
+      "district_key": "palghar",
+      "road_length_7_0m_km": 821,
+      "road_length_5_5m_km": 791,
+      "road_length_3_75m_km": 348,
+      "other_road_length_km": 5139,
+      "total_road_length_km": 7098,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 19,
+        "source_values": {
+          "road_length_7_0m_km": "821",
+          "road_length_5_5m_km": "791",
+          "road_length_3_75m_km": "348",
+          "other_road_length_km": "5,139",
+          "total_road_length_km": "7,098"
+        }
+      }
+    },
+    {
+      "district": "Raigad",
+      "district_key": "raigad",
+      "road_length_7_0m_km": 1170,
+      "road_length_5_5m_km": 562,
+      "road_length_3_75m_km": 852,
+      "other_road_length_km": 5493,
+      "total_road_length_km": 8077,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 20,
+        "source_values": {
+          "road_length_7_0m_km": "1,170",
+          "road_length_5_5m_km": "562",
+          "road_length_3_75m_km": "852",
+          "other_road_length_km": "5,493",
+          "total_road_length_km": "8,077"
+        }
+      }
+    },
+    {
+      "district": "Ratnagiri",
+      "district_key": "ratnagiri",
+      "road_length_7_0m_km": 868,
+      "road_length_5_5m_km": 768,
+      "road_length_3_75m_km": 1871,
+      "other_road_length_km": 6620,
+      "total_road_length_km": 10128,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 21,
+        "source_values": {
+          "road_length_7_0m_km": "868",
+          "road_length_5_5m_km": "768",
+          "road_length_3_75m_km": "1,871",
+          "other_road_length_km": "6,620",
+          "total_road_length_km": "10,128"
+        }
+      }
+    },
+    {
+      "district": "Sindhudurg",
+      "district_key": "sindhudurg",
+      "road_length_7_0m_km": 392,
+      "road_length_5_5m_km": 813,
+      "road_length_3_75m_km": 1021,
+      "other_road_length_km": 5884,
+      "total_road_length_km": 8110,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 22,
+        "source_values": {
+          "road_length_7_0m_km": "392",
+          "road_length_5_5m_km": "813",
+          "road_length_3_75m_km": "1,021",
+          "other_road_length_km": "5,884",
+          "total_road_length_km": "8,110"
+        }
+      }
+    },
+    {
+      "district": "Ahilyanagar",
+      "district_key": "ahilyanagar",
+      "road_length_7_0m_km": 1657,
+      "road_length_5_5m_km": 1490,
+      "road_length_3_75m_km": 3771,
+      "other_road_length_km": 13892,
+      "total_road_length_km": 20810,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 24,
+        "source_values": {
+          "road_length_7_0m_km": "1,657",
+          "road_length_5_5m_km": "1,490",
+          "road_length_3_75m_km": "3,771",
+          "other_road_length_km": "13,892",
+          "total_road_length_km": "20,810"
+        }
+      }
+    },
+    {
+      "district": "Nashik",
+      "district_key": "nashik",
+      "road_length_7_0m_km": 1909,
+      "road_length_5_5m_km": 1878,
+      "road_length_3_75m_km": 2729,
+      "other_road_length_km": 13963,
+      "total_road_length_km": 20479,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 25,
+        "source_values": {
+          "road_length_7_0m_km": "1,909",
+          "road_length_5_5m_km": "1,878",
+          "road_length_3_75m_km": "2,729",
+          "other_road_length_km": "13,963",
+          "total_road_length_km": "20,479"
+        }
+      }
+    },
+    {
+      "district": "Dhule",
+      "district_key": "dhule",
+      "road_length_7_0m_km": 1030,
+      "road_length_5_5m_km": 694,
+      "road_length_3_75m_km": 1056,
+      "other_road_length_km": 4047,
+      "total_road_length_km": 6828,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 26,
+        "source_values": {
+          "road_length_7_0m_km": "1,030",
+          "road_length_5_5m_km": "694",
+          "road_length_3_75m_km": "1,056",
+          "other_road_length_km": "4,047",
+          "total_road_length_km": "6,828"
+        }
+      }
+    },
+    {
+      "district": "Nandurbar",
+      "district_key": "nandurbar",
+      "road_length_7_0m_km": 613,
+      "road_length_5_5m_km": 531,
+      "road_length_3_75m_km": 991,
+      "other_road_length_km": 5267,
+      "total_road_length_km": 7402,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 27,
+        "source_values": {
+          "road_length_7_0m_km": "613",
+          "road_length_5_5m_km": "531",
+          "road_length_3_75m_km": "991",
+          "other_road_length_km": "5,267",
+          "total_road_length_km": "7,402"
+        }
+      }
+    },
+    {
+      "district": "Jalgaon",
+      "district_key": "jalgaon",
+      "road_length_7_0m_km": 1140,
+      "road_length_5_5m_km": 1513,
+      "road_length_3_75m_km": 2417,
+      "other_road_length_km": 9740,
+      "total_road_length_km": 14810,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 28,
+        "source_values": {
+          "road_length_7_0m_km": "1,140",
+          "road_length_5_5m_km": "1,513",
+          "road_length_3_75m_km": "2,417",
+          "other_road_length_km": "9,740",
+          "total_road_length_km": "14,810"
+        }
+      }
+    },
+    {
+      "district": "Pune",
+      "district_key": "pune",
+      "road_length_7_0m_km": 2245,
+      "road_length_5_5m_km": 1640,
+      "road_length_3_75m_km": 4164,
+      "other_road_length_km": 12163,
+      "total_road_length_km": 20212,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 30,
+        "source_values": {
+          "road_length_7_0m_km": "2,245",
+          "road_length_5_5m_km": "1,640",
+          "road_length_3_75m_km": "4,164",
+          "other_road_length_km": "12,163",
+          "total_road_length_km": "20,212"
+        }
+      }
+    },
+    {
+      "district": "Satara",
+      "district_key": "satara",
+      "road_length_7_0m_km": 1049,
+      "road_length_5_5m_km": 1088,
+      "road_length_3_75m_km": 2766,
+      "other_road_length_km": 8112,
+      "total_road_length_km": 13015,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 31,
+        "source_values": {
+          "road_length_7_0m_km": "1,049",
+          "road_length_5_5m_km": "1,088",
+          "road_length_3_75m_km": "2,766",
+          "other_road_length_km": "8,112",
+          "total_road_length_km": "13,015"
+        }
+      }
+    },
+    {
+      "district": "Sangli",
+      "district_key": "sangli",
+      "road_length_7_0m_km": 1055,
+      "road_length_5_5m_km": 1121,
+      "road_length_3_75m_km": 2506,
+      "other_road_length_km": 7922,
+      "total_road_length_km": 12603,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 32,
+        "source_values": {
+          "road_length_7_0m_km": "1,055",
+          "road_length_5_5m_km": "1,121",
+          "road_length_3_75m_km": "2,506",
+          "other_road_length_km": "7,922",
+          "total_road_length_km": "12,603"
+        }
+      }
+    },
+    {
+      "district": "Kolhapur",
+      "district_key": "kolhapur",
+      "road_length_7_0m_km": 1213,
+      "road_length_5_5m_km": 1340,
+      "road_length_3_75m_km": 1456,
+      "other_road_length_km": 5510,
+      "total_road_length_km": 9519,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 33,
+        "source_values": {
+          "road_length_7_0m_km": "1,213",
+          "road_length_5_5m_km": "1,340",
+          "road_length_3_75m_km": "1,456",
+          "other_road_length_km": "5,510",
+          "total_road_length_km": "9,519"
+        }
+      }
+    },
+    {
+      "district": "Solapur",
+      "district_key": "solapur",
+      "road_length_7_0m_km": 1668,
+      "road_length_5_5m_km": 877,
+      "road_length_3_75m_km": 3773,
+      "other_road_length_km": 10695,
+      "total_road_length_km": 17014,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 34,
+        "source_values": {
+          "road_length_7_0m_km": "1,668",
+          "road_length_5_5m_km": "877",
+          "road_length_3_75m_km": "3,773",
+          "other_road_length_km": "10,695",
+          "total_road_length_km": "17,014"
+        }
+      }
+    },
+    {
+      "district": "Chhatrapati Sambhajinagar",
+      "district_key": "chhatrapati_sambhajinagar",
+      "road_length_7_0m_km": 1128,
+      "road_length_5_5m_km": 559,
+      "road_length_3_75m_km": 1956,
+      "other_road_length_km": 6999,
+      "total_road_length_km": 10642,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 36,
+        "source_values": {
+          "road_length_7_0m_km": "1,128",
+          "road_length_5_5m_km": "559",
+          "road_length_3_75m_km": "1,956",
+          "other_road_length_km": "6,999",
+          "total_road_length_km": "10,642"
+        }
+      }
+    },
+    {
+      "district": "Jalna",
+      "district_key": "jalna",
+      "road_length_7_0m_km": 902,
+      "road_length_5_5m_km": 455,
+      "road_length_3_75m_km": 1428,
+      "other_road_length_km": 5208,
+      "total_road_length_km": 7993,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 37,
+        "source_values": {
+          "road_length_7_0m_km": "902",
+          "road_length_5_5m_km": "455",
+          "road_length_3_75m_km": "1,428",
+          "other_road_length_km": "5,208",
+          "total_road_length_km": "7,993"
+        }
+      }
+    },
+    {
+      "district": "Parbhani",
+      "district_key": "parbhani",
+      "road_length_7_0m_km": 616,
+      "road_length_5_5m_km": 176,
+      "road_length_3_75m_km": 775,
+      "other_road_length_km": 3476,
+      "total_road_length_km": 5042,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 38,
+        "source_values": {
+          "road_length_7_0m_km": "616",
+          "road_length_5_5m_km": "176",
+          "road_length_3_75m_km": "775",
+          "other_road_length_km": "3,476",
+          "total_road_length_km": "5,042"
+        }
+      }
+    },
+    {
+      "district": "Hingoli",
+      "district_key": "hingoli",
+      "road_length_7_0m_km": 492,
+      "road_length_5_5m_km": 154,
+      "road_length_3_75m_km": 932,
+      "other_road_length_km": 2443,
+      "total_road_length_km": 4021,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 39,
+        "source_values": {
+          "road_length_7_0m_km": "492",
+          "road_length_5_5m_km": "154",
+          "road_length_3_75m_km": "932",
+          "other_road_length_km": "2,443",
+          "total_road_length_km": "4,021"
+        }
+      }
+    },
+    {
+      "district": "Nanded",
+      "district_key": "nanded",
+      "road_length_7_0m_km": 1912,
+      "road_length_5_5m_km": 718,
+      "road_length_3_75m_km": 3369,
+      "other_road_length_km": 6827,
+      "total_road_length_km": 12826,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 40,
+        "source_values": {
+          "road_length_7_0m_km": "1,912",
+          "road_length_5_5m_km": "718",
+          "road_length_3_75m_km": "3,369",
+          "other_road_length_km": "6,827",
+          "total_road_length_km": "12,826"
+        }
+      }
+    },
+    {
+      "district": "Beed",
+      "district_key": "beed",
+      "road_length_7_0m_km": 1489,
+      "road_length_5_5m_km": 643,
+      "road_length_3_75m_km": 2473,
+      "other_road_length_km": 8556,
+      "total_road_length_km": 13161,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 41,
+        "source_values": {
+          "road_length_7_0m_km": "1,489",
+          "road_length_5_5m_km": "643",
+          "road_length_3_75m_km": "2,473",
+          "other_road_length_km": "8,556",
+          "total_road_length_km": "13,161"
+        }
+      }
+    },
+    {
+      "district": "Dharashiv",
+      "district_key": "dharashiv",
+      "road_length_7_0m_km": 791,
+      "road_length_5_5m_km": 950,
+      "road_length_3_75m_km": 1308,
+      "other_road_length_km": 4885,
+      "total_road_length_km": 7934,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 42,
+        "source_values": {
+          "road_length_7_0m_km": "791",
+          "road_length_5_5m_km": "950",
+          "road_length_3_75m_km": "1,308",
+          "other_road_length_km": "4,885",
+          "total_road_length_km": "7,934"
+        }
+      }
+    },
+    {
+      "district": "Latur",
+      "district_key": "latur",
+      "road_length_7_0m_km": 993,
+      "road_length_5_5m_km": 1356,
+      "road_length_3_75m_km": 1975,
+      "other_road_length_km": 4391,
+      "total_road_length_km": 8716,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 43,
+        "source_values": {
+          "road_length_7_0m_km": "993",
+          "road_length_5_5m_km": "1,356",
+          "road_length_3_75m_km": "1,975",
+          "other_road_length_km": "4,391",
+          "total_road_length_km": "8,716"
+        }
+      }
+    },
+    {
+      "district": "Buldhana",
+      "district_key": "buldhana",
+      "road_length_7_0m_km": 1142,
+      "road_length_5_5m_km": 845,
+      "road_length_3_75m_km": 2431,
+      "other_road_length_km": 5167,
+      "total_road_length_km": 9585,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 45,
+        "source_values": {
+          "road_length_7_0m_km": "1,142",
+          "road_length_5_5m_km": "845",
+          "road_length_3_75m_km": "2,431",
+          "other_road_length_km": "5,167",
+          "total_road_length_km": "9,585"
+        }
+      }
+    },
+    {
+      "district": "Akola",
+      "district_key": "akola",
+      "road_length_7_0m_km": 534,
+      "road_length_5_5m_km": 203,
+      "road_length_3_75m_km": 768,
+      "other_road_length_km": 2495,
+      "total_road_length_km": 4000,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 46,
+        "source_values": {
+          "road_length_7_0m_km": "534",
+          "road_length_5_5m_km": "203",
+          "road_length_3_75m_km": "768",
+          "other_road_length_km": "2,495",
+          "total_road_length_km": "4,000"
+        }
+      }
+    },
+    {
+      "district": "Washim",
+      "district_key": "washim",
+      "road_length_7_0m_km": 550,
+      "road_length_5_5m_km": 170,
+      "road_length_3_75m_km": 1027,
+      "other_road_length_km": 3303,
+      "total_road_length_km": 5050,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 47,
+        "source_values": {
+          "road_length_7_0m_km": "550",
+          "road_length_5_5m_km": "170",
+          "road_length_3_75m_km": "1,027",
+          "other_road_length_km": "3,303",
+          "total_road_length_km": "5,050"
+        }
+      }
+    },
+    {
+      "district": "Amravati",
+      "district_key": "amravati",
+      "road_length_7_0m_km": 1286,
+      "road_length_5_5m_km": 538,
+      "road_length_3_75m_km": 1751,
+      "other_road_length_km": 7227,
+      "total_road_length_km": 10802,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 48,
+        "source_values": {
+          "road_length_7_0m_km": "1,286",
+          "road_length_5_5m_km": "538",
+          "road_length_3_75m_km": "1,751",
+          "other_road_length_km": "7,227",
+          "total_road_length_km": "10,802"
+        }
+      }
+    },
+    {
+      "district": "Yavatmal",
+      "district_key": "yavatmal",
+      "road_length_7_0m_km": 1424,
+      "road_length_5_5m_km": 775,
+      "road_length_3_75m_km": 1039,
+      "other_road_length_km": 10030,
+      "total_road_length_km": 13268,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 49,
+        "source_values": {
+          "road_length_7_0m_km": "1,424",
+          "road_length_5_5m_km": "775",
+          "road_length_3_75m_km": "1,039",
+          "other_road_length_km": "10,030",
+          "total_road_length_km": "13,268"
+        }
+      }
+    },
+    {
+      "district": "Wardha",
+      "district_key": "wardha",
+      "road_length_7_0m_km": 781,
+      "road_length_5_5m_km": 287,
+      "road_length_3_75m_km": 867,
+      "other_road_length_km": 3468,
+      "total_road_length_km": 5402,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 51,
+        "source_values": {
+          "road_length_7_0m_km": "781",
+          "road_length_5_5m_km": "287",
+          "road_length_3_75m_km": "867",
+          "other_road_length_km": "3,468",
+          "total_road_length_km": "5,402"
+        }
+      }
+    },
+    {
+      "district": "Nagpur",
+      "district_key": "nagpur",
+      "road_length_7_0m_km": 1327,
+      "road_length_5_5m_km": 877,
+      "road_length_3_75m_km": 1729,
+      "other_road_length_km": 10693,
+      "total_road_length_km": 14626,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 52,
+        "source_values": {
+          "road_length_7_0m_km": "1,327",
+          "road_length_5_5m_km": "877",
+          "road_length_3_75m_km": "1,729",
+          "other_road_length_km": "10,693",
+          "total_road_length_km": "14,626"
+        }
+      }
+    },
+    {
+      "district": "Bhandara",
+      "district_key": "bhandara",
+      "road_length_7_0m_km": 431,
+      "road_length_5_5m_km": 257,
+      "road_length_3_75m_km": 656,
+      "other_road_length_km": 4898,
+      "total_road_length_km": 6243,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 53,
+        "source_values": {
+          "road_length_7_0m_km": "431",
+          "road_length_5_5m_km": "257",
+          "road_length_3_75m_km": "656",
+          "other_road_length_km": "4,898",
+          "total_road_length_km": "6,243"
+        }
+      }
+    },
+    {
+      "district": "Gondia",
+      "district_key": "gondia",
+      "road_length_7_0m_km": 481,
+      "road_length_5_5m_km": 384,
+      "road_length_3_75m_km": 898,
+      "other_road_length_km": 5779,
+      "total_road_length_km": 7541,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 54,
+        "source_values": {
+          "road_length_7_0m_km": "481",
+          "road_length_5_5m_km": "384",
+          "road_length_3_75m_km": "898",
+          "other_road_length_km": "5,779",
+          "total_road_length_km": "7,541"
+        }
+      }
+    },
+    {
+      "district": "Chandrapur",
+      "district_key": "chandrapur",
+      "road_length_7_0m_km": 1178,
+      "road_length_5_5m_km": 704,
+      "road_length_3_75m_km": 1717,
+      "other_road_length_km": 6165,
+      "total_road_length_km": 9765,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 55,
+        "source_values": {
+          "road_length_7_0m_km": "1,178",
+          "road_length_5_5m_km": "704",
+          "road_length_3_75m_km": "1,717",
+          "other_road_length_km": "6,165",
+          "total_road_length_km": "9,765"
+        }
+      }
+    },
+    {
+      "district": "Gadchiroli",
+      "district_key": "gadchiroli",
+      "road_length_7_0m_km": 832,
+      "road_length_5_5m_km": 554,
+      "road_length_3_75m_km": 1207,
+      "other_road_length_km": 6433,
+      "total_road_length_km": 9026,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 56,
+        "source_values": {
+          "road_length_7_0m_km": "832",
+          "road_length_5_5m_km": "554",
+          "road_length_3_75m_km": "1,207",
+          "other_road_length_km": "6,433",
+          "total_road_length_km": "9,026"
+        }
+      }
+    }
+  ],
+  "review_required": []
+}

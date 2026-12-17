@@ -1,0 +1,833 @@
+{
+  "metadata": {
+    "source_file": "District wise multi dimensional pverty index.pdf",
+    "file_type": "PDF",
+    "sha256": "9973ea358e5e7c2bfe582af731c640ed2ae7cb9e3c36f7c95e4150b8ac3eb97c",
+    "converted_at": "2026-12-14T06:28:52.484863+00:00",
+    "dataset_id": "multi_dimensional",
+    "title": "District-wise Multidimensional Poverty Index",
+    "annexure": "10.17",
+    "reporting_period": "NFHS-4 and NFHS-5",
+    "unit": "Percent and MPI",
+    "column_labels": [
+      "NFHS-4 Headcount Ratio (Percent)",
+      "NFHS-4 Poverty Intensity (Percent)",
+      "NFHS-4 MPI",
+      "NFHS-5 Headcount Ratio (Percent)",
+      "NFHS-5 Poverty Intensity (Percent)",
+      "NFHS-5 MPI"
+    ],
+    "column_order": [
+      "nfhs4_headcount_ratio_percent",
+      "nfhs4_poverty_intensity_percent",
+      "nfhs4_mpi",
+      "nfhs5_headcount_ratio_percent",
+      "nfhs5_poverty_intensity_percent",
+      "nfhs5_mpi"
+    ],
+    "extraction_method": "dataset_specific_mapping"
+  },
+  "validation": {
+    "expected_district_rows": 36,
+    "extracted_district_rows": 36,
+    "row_count_match": true,
+    "duplicate_district_keys": [],
+    "review_required_rows": 0,
+    "ready_for_dashboard": true
+  },
+  "data": [
+    {
+      "district": "Mumbai City",
+      "district_key": "mumbai_city",
+      "nfhs4_headcount_ratio_percent": 3.6,
+      "nfhs4_poverty_intensity_percent": 39.7,
+      "nfhs4_mpi": 0.014,
+      "nfhs5_headcount_ratio_percent": 1.2,
+      "nfhs5_poverty_intensity_percent": 37.8,
+      "nfhs5_mpi": 0.005,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 15,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "3.6",
+          "nfhs4_poverty_intensity_percent": "39.7",
+          "nfhs4_mpi": "0.014",
+          "nfhs5_headcount_ratio_percent": "1.2",
+          "nfhs5_poverty_intensity_percent": "37.8",
+          "nfhs5_mpi": "0.005"
+        }
+      }
+    },
+    {
+      "district": "Mumbai Suburban",
+      "district_key": "mumbai_suburban",
+      "nfhs4_headcount_ratio_percent": 4.7,
+      "nfhs4_poverty_intensity_percent": 43.0,
+      "nfhs4_mpi": 0.02,
+      "nfhs5_headcount_ratio_percent": 1.2,
+      "nfhs5_poverty_intensity_percent": 35.7,
+      "nfhs5_mpi": 0.004,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 16,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "4.7",
+          "nfhs4_poverty_intensity_percent": "43.0",
+          "nfhs4_mpi": "0.020",
+          "nfhs5_headcount_ratio_percent": "1.2",
+          "nfhs5_poverty_intensity_percent": "35.7",
+          "nfhs5_mpi": "0.004"
+        }
+      }
+    },
+    {
+      "district": "Thane",
+      "district_key": "thane",
+      "nfhs4_headcount_ratio_percent": 15.2,
+      "nfhs4_poverty_intensity_percent": 46.9,
+      "nfhs4_mpi": 0.071,
+      "nfhs5_headcount_ratio_percent": 5.6,
+      "nfhs5_poverty_intensity_percent": 42.5,
+      "nfhs5_mpi": 0.024,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 17,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "15.2",
+          "nfhs4_poverty_intensity_percent": "46.9",
+          "nfhs4_mpi": "0.071",
+          "nfhs5_headcount_ratio_percent": "5.6",
+          "nfhs5_poverty_intensity_percent": "42.5",
+          "nfhs5_mpi": "0.024"
+        }
+      }
+    },
+    {
+      "district": "Palghar",
+      "district_key": "palghar",
+      "nfhs4_headcount_ratio_percent": null,
+      "nfhs4_poverty_intensity_percent": null,
+      "nfhs4_mpi": null,
+      "nfhs5_headcount_ratio_percent": 13.3,
+      "nfhs5_poverty_intensity_percent": 46.9,
+      "nfhs5_mpi": 0.062,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 18,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "-",
+          "nfhs4_poverty_intensity_percent": "-",
+          "nfhs4_mpi": "-",
+          "nfhs5_headcount_ratio_percent": "13.3",
+          "nfhs5_poverty_intensity_percent": "46.9",
+          "nfhs5_mpi": "0.062"
+        }
+      }
+    },
+    {
+      "district": "Raigad",
+      "district_key": "raigad",
+      "nfhs4_headcount_ratio_percent": 10.0,
+      "nfhs4_poverty_intensity_percent": 45.6,
+      "nfhs4_mpi": 0.046,
+      "nfhs5_headcount_ratio_percent": 8.4,
+      "nfhs5_poverty_intensity_percent": 45.2,
+      "nfhs5_mpi": 0.038,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 19,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "10.0",
+          "nfhs4_poverty_intensity_percent": "45.6",
+          "nfhs4_mpi": "0.046",
+          "nfhs5_headcount_ratio_percent": "8.4",
+          "nfhs5_poverty_intensity_percent": "45.2",
+          "nfhs5_mpi": "0.038"
+        }
+      }
+    },
+    {
+      "district": "Ratnagiri",
+      "district_key": "ratnagiri",
+      "nfhs4_headcount_ratio_percent": 18.5,
+      "nfhs4_poverty_intensity_percent": 40.8,
+      "nfhs4_mpi": 0.075,
+      "nfhs5_headcount_ratio_percent": 7.6,
+      "nfhs5_poverty_intensity_percent": 37.9,
+      "nfhs5_mpi": 0.029,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 20,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "18.5",
+          "nfhs4_poverty_intensity_percent": "40.8",
+          "nfhs4_mpi": "0.075",
+          "nfhs5_headcount_ratio_percent": "7.6",
+          "nfhs5_poverty_intensity_percent": "37.9",
+          "nfhs5_mpi": "0.029"
+        }
+      }
+    },
+    {
+      "district": "Sindhudurg",
+      "district_key": "sindhudurg",
+      "nfhs4_headcount_ratio_percent": 15.4,
+      "nfhs4_poverty_intensity_percent": 39.9,
+      "nfhs4_mpi": 0.061,
+      "nfhs5_headcount_ratio_percent": 5.6,
+      "nfhs5_poverty_intensity_percent": 37.6,
+      "nfhs5_mpi": 0.021,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 21,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "15.4",
+          "nfhs4_poverty_intensity_percent": "39.9",
+          "nfhs4_mpi": "0.061",
+          "nfhs5_headcount_ratio_percent": "5.6",
+          "nfhs5_poverty_intensity_percent": "37.6",
+          "nfhs5_mpi": "0.021"
+        }
+      }
+    },
+    {
+      "district": "Nashik",
+      "district_key": "nashik",
+      "nfhs4_headcount_ratio_percent": 18.3,
+      "nfhs4_poverty_intensity_percent": 45.4,
+      "nfhs4_mpi": 0.083,
+      "nfhs5_headcount_ratio_percent": 13.5,
+      "nfhs5_poverty_intensity_percent": 42.1,
+      "nfhs5_mpi": 0.057,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 22,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "18.3",
+          "nfhs4_poverty_intensity_percent": "45.4",
+          "nfhs4_mpi": "0.083",
+          "nfhs5_headcount_ratio_percent": "13.5",
+          "nfhs5_poverty_intensity_percent": "42.1",
+          "nfhs5_mpi": "0.057"
+        }
+      }
+    },
+    {
+      "district": "Dhule",
+      "district_key": "dhule",
+      "nfhs4_headcount_ratio_percent": 33.2,
+      "nfhs4_poverty_intensity_percent": 50.1,
+      "nfhs4_mpi": 0.167,
+      "nfhs5_headcount_ratio_percent": 21.4,
+      "nfhs5_poverty_intensity_percent": 46.3,
+      "nfhs5_mpi": 0.099,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 23,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "33.2",
+          "nfhs4_poverty_intensity_percent": "50.1",
+          "nfhs4_mpi": "0.167",
+          "nfhs5_headcount_ratio_percent": "21.4",
+          "nfhs5_poverty_intensity_percent": "46.3",
+          "nfhs5_mpi": "0.099"
+        }
+      }
+    },
+    {
+      "district": "Nandurbar",
+      "district_key": "nandurbar",
+      "nfhs4_headcount_ratio_percent": 52.1,
+      "nfhs4_poverty_intensity_percent": 53.8,
+      "nfhs4_mpi": 0.28,
+      "nfhs5_headcount_ratio_percent": 33.2,
+      "nfhs5_poverty_intensity_percent": 46.2,
+      "nfhs5_mpi": 0.153,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 24,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "52.1",
+          "nfhs4_poverty_intensity_percent": "53.8",
+          "nfhs4_mpi": "0.280",
+          "nfhs5_headcount_ratio_percent": "33.2",
+          "nfhs5_poverty_intensity_percent": "46.2",
+          "nfhs5_mpi": "0.153"
+        }
+      }
+    },
+    {
+      "district": "Jalgaon",
+      "district_key": "jalgaon",
+      "nfhs4_headcount_ratio_percent": 18.6,
+      "nfhs4_poverty_intensity_percent": 45.6,
+      "nfhs4_mpi": 0.085,
+      "nfhs5_headcount_ratio_percent": 13.4,
+      "nfhs5_poverty_intensity_percent": 43.2,
+      "nfhs5_mpi": 0.058,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 25,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "18.6",
+          "nfhs4_poverty_intensity_percent": "45.6",
+          "nfhs4_mpi": "0.085",
+          "nfhs5_headcount_ratio_percent": "13.4",
+          "nfhs5_poverty_intensity_percent": "43.2",
+          "nfhs5_mpi": "0.058"
+        }
+      }
+    },
+    {
+      "district": "Ahilyanagar",
+      "district_key": "ahilyanagar",
+      "nfhs4_headcount_ratio_percent": 15.4,
+      "nfhs4_poverty_intensity_percent": 43.6,
+      "nfhs4_mpi": 0.067,
+      "nfhs5_headcount_ratio_percent": 7.2,
+      "nfhs5_poverty_intensity_percent": 37.2,
+      "nfhs5_mpi": 0.027,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 26,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "15.4",
+          "nfhs4_poverty_intensity_percent": "43.6",
+          "nfhs4_mpi": "0.067",
+          "nfhs5_headcount_ratio_percent": "7.2",
+          "nfhs5_poverty_intensity_percent": "37.2",
+          "nfhs5_mpi": "0.027"
+        }
+      }
+    },
+    {
+      "district": "Pune",
+      "district_key": "pune",
+      "nfhs4_headcount_ratio_percent": 5.3,
+      "nfhs4_poverty_intensity_percent": 39.5,
+      "nfhs4_mpi": 0.021,
+      "nfhs5_headcount_ratio_percent": 2.9,
+      "nfhs5_poverty_intensity_percent": 40.1,
+      "nfhs5_mpi": 0.012,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 27,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "5.3",
+          "nfhs4_poverty_intensity_percent": "39.5",
+          "nfhs4_mpi": "0.021",
+          "nfhs5_headcount_ratio_percent": "2.9",
+          "nfhs5_poverty_intensity_percent": "40.1",
+          "nfhs5_mpi": "0.012"
+        }
+      }
+    },
+    {
+      "district": "Satara",
+      "district_key": "satara",
+      "nfhs4_headcount_ratio_percent": 11.0,
+      "nfhs4_poverty_intensity_percent": 40.3,
+      "nfhs4_mpi": 0.044,
+      "nfhs5_headcount_ratio_percent": 4.7,
+      "nfhs5_poverty_intensity_percent": 40.8,
+      "nfhs5_mpi": 0.019,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 28,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "11.0",
+          "nfhs4_poverty_intensity_percent": "40.3",
+          "nfhs4_mpi": "0.044",
+          "nfhs5_headcount_ratio_percent": "4.7",
+          "nfhs5_poverty_intensity_percent": "40.8",
+          "nfhs5_mpi": "0.019"
+        }
+      }
+    },
+    {
+      "district": "Sangli",
+      "district_key": "sangli",
+      "nfhs4_headcount_ratio_percent": 10.2,
+      "nfhs4_poverty_intensity_percent": 40.7,
+      "nfhs4_mpi": 0.041,
+      "nfhs5_headcount_ratio_percent": 2.1,
+      "nfhs5_poverty_intensity_percent": 38.4,
+      "nfhs5_mpi": 0.008,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 29,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "10.2",
+          "nfhs4_poverty_intensity_percent": "40.7",
+          "nfhs4_mpi": "0.041",
+          "nfhs5_headcount_ratio_percent": "2.1",
+          "nfhs5_poverty_intensity_percent": "38.4",
+          "nfhs5_mpi": "0.008"
+        }
+      }
+    },
+    {
+      "district": "Solapur",
+      "district_key": "solapur",
+      "nfhs4_headcount_ratio_percent": 12.6,
+      "nfhs4_poverty_intensity_percent": 42.6,
+      "nfhs4_mpi": 0.054,
+      "nfhs5_headcount_ratio_percent": 7.2,
+      "nfhs5_poverty_intensity_percent": 42.1,
+      "nfhs5_mpi": 0.03,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 30,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "12.6",
+          "nfhs4_poverty_intensity_percent": "42.6",
+          "nfhs4_mpi": "0.054",
+          "nfhs5_headcount_ratio_percent": "7.2",
+          "nfhs5_poverty_intensity_percent": "42.1",
+          "nfhs5_mpi": "0.030"
+        }
+      }
+    },
+    {
+      "district": "Kolhapur",
+      "district_key": "kolhapur",
+      "nfhs4_headcount_ratio_percent": 10.2,
+      "nfhs4_poverty_intensity_percent": 40.4,
+      "nfhs4_mpi": 0.041,
+      "nfhs5_headcount_ratio_percent": 4.5,
+      "nfhs5_poverty_intensity_percent": 36.9,
+      "nfhs5_mpi": 0.017,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 31,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "10.2",
+          "nfhs4_poverty_intensity_percent": "40.4",
+          "nfhs4_mpi": "0.041",
+          "nfhs5_headcount_ratio_percent": "4.5",
+          "nfhs5_poverty_intensity_percent": "36.9",
+          "nfhs5_mpi": "0.017"
+        }
+      }
+    },
+    {
+      "district": "Chhatrapati Sambhajinagar",
+      "district_key": "chhatrapati_sambhajinagar",
+      "nfhs4_headcount_ratio_percent": 14.2,
+      "nfhs4_poverty_intensity_percent": 42.7,
+      "nfhs4_mpi": 0.061,
+      "nfhs5_headcount_ratio_percent": 9.5,
+      "nfhs5_poverty_intensity_percent": 41.8,
+      "nfhs5_mpi": 0.039,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 32,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "14.2",
+          "nfhs4_poverty_intensity_percent": "42.7",
+          "nfhs4_mpi": "0.061",
+          "nfhs5_headcount_ratio_percent": "9.5",
+          "nfhs5_poverty_intensity_percent": "41.8",
+          "nfhs5_mpi": "0.039"
+        }
+      }
+    },
+    {
+      "district": "Jalna",
+      "district_key": "jalna",
+      "nfhs4_headcount_ratio_percent": 28.7,
+      "nfhs4_poverty_intensity_percent": 42.6,
+      "nfhs4_mpi": 0.122,
+      "nfhs5_headcount_ratio_percent": 14.1,
+      "nfhs5_poverty_intensity_percent": 41.9,
+      "nfhs5_mpi": 0.059,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 33,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "28.7",
+          "nfhs4_poverty_intensity_percent": "42.6",
+          "nfhs4_mpi": "0.122",
+          "nfhs5_headcount_ratio_percent": "14.1",
+          "nfhs5_poverty_intensity_percent": "41.9",
+          "nfhs5_mpi": "0.059"
+        }
+      }
+    },
+    {
+      "district": "Parbhani",
+      "district_key": "parbhani",
+      "nfhs4_headcount_ratio_percent": 23.3,
+      "nfhs4_poverty_intensity_percent": 40.4,
+      "nfhs4_mpi": 0.094,
+      "nfhs5_headcount_ratio_percent": 14.9,
+      "nfhs5_poverty_intensity_percent": 41.1,
+      "nfhs5_mpi": 0.061,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 34,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "23.3",
+          "nfhs4_poverty_intensity_percent": "40.4",
+          "nfhs4_mpi": "0.094",
+          "nfhs5_headcount_ratio_percent": "14.9",
+          "nfhs5_poverty_intensity_percent": "41.1",
+          "nfhs5_mpi": "0.061"
+        }
+      }
+    },
+    {
+      "district": "Hingoli",
+      "district_key": "hingoli",
+      "nfhs4_headcount_ratio_percent": 28.1,
+      "nfhs4_poverty_intensity_percent": 42.3,
+      "nfhs4_mpi": 0.119,
+      "nfhs5_headcount_ratio_percent": 12.3,
+      "nfhs5_poverty_intensity_percent": 39.3,
+      "nfhs5_mpi": 0.048,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 35,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "28.1",
+          "nfhs4_poverty_intensity_percent": "42.3",
+          "nfhs4_mpi": "0.119",
+          "nfhs5_headcount_ratio_percent": "12.3",
+          "nfhs5_poverty_intensity_percent": "39.3",
+          "nfhs5_mpi": "0.048"
+        }
+      }
+    },
+    {
+      "district": "Beed",
+      "district_key": "beed",
+      "nfhs4_headcount_ratio_percent": 22.5,
+      "nfhs4_poverty_intensity_percent": 43.1,
+      "nfhs4_mpi": 0.097,
+      "nfhs5_headcount_ratio_percent": 13.1,
+      "nfhs5_poverty_intensity_percent": 39.4,
+      "nfhs5_mpi": 0.051,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 36,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "22.5",
+          "nfhs4_poverty_intensity_percent": "43.1",
+          "nfhs4_mpi": "0.097",
+          "nfhs5_headcount_ratio_percent": "13.1",
+          "nfhs5_poverty_intensity_percent": "39.4",
+          "nfhs5_mpi": "0.051"
+        }
+      }
+    },
+    {
+      "district": "Nanded",
+      "district_key": "nanded",
+      "nfhs4_headcount_ratio_percent": 27.4,
+      "nfhs4_poverty_intensity_percent": 41.5,
+      "nfhs4_mpi": 0.113,
+      "nfhs5_headcount_ratio_percent": 12.3,
+      "nfhs5_poverty_intensity_percent": 41.2,
+      "nfhs5_mpi": 0.051,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 37,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "27.4",
+          "nfhs4_poverty_intensity_percent": "41.5",
+          "nfhs4_mpi": "0.113",
+          "nfhs5_headcount_ratio_percent": "12.3",
+          "nfhs5_poverty_intensity_percent": "41.2",
+          "nfhs5_mpi": "0.051"
+        }
+      }
+    },
+    {
+      "district": "Dharashiv",
+      "district_key": "dharashiv",
+      "nfhs4_headcount_ratio_percent": 17.8,
+      "nfhs4_poverty_intensity_percent": 41.7,
+      "nfhs4_mpi": 0.074,
+      "nfhs5_headcount_ratio_percent": 5.3,
+      "nfhs5_poverty_intensity_percent": 39.5,
+      "nfhs5_mpi": 0.021,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 38,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "17.8",
+          "nfhs4_poverty_intensity_percent": "41.7",
+          "nfhs4_mpi": "0.074",
+          "nfhs5_headcount_ratio_percent": "5.3",
+          "nfhs5_poverty_intensity_percent": "39.5",
+          "nfhs5_mpi": "0.021"
+        }
+      }
+    },
+    {
+      "district": "Latur",
+      "district_key": "latur",
+      "nfhs4_headcount_ratio_percent": 17.8,
+      "nfhs4_poverty_intensity_percent": 41.3,
+      "nfhs4_mpi": 0.073,
+      "nfhs5_headcount_ratio_percent": 6.3,
+      "nfhs5_poverty_intensity_percent": 39.4,
+      "nfhs5_mpi": 0.025,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 39,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "17.8",
+          "nfhs4_poverty_intensity_percent": "41.3",
+          "nfhs4_mpi": "0.073",
+          "nfhs5_headcount_ratio_percent": "6.3",
+          "nfhs5_poverty_intensity_percent": "39.4",
+          "nfhs5_mpi": "0.025"
+        }
+      }
+    },
+    {
+      "district": "Buldhana",
+      "district_key": "buldhana",
+      "nfhs4_headcount_ratio_percent": 18.2,
+      "nfhs4_poverty_intensity_percent": 43.6,
+      "nfhs4_mpi": 0.079,
+      "nfhs5_headcount_ratio_percent": 8.8,
+      "nfhs5_poverty_intensity_percent": 42.5,
+      "nfhs5_mpi": 0.037,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 40,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "18.2",
+          "nfhs4_poverty_intensity_percent": "43.6",
+          "nfhs4_mpi": "0.079",
+          "nfhs5_headcount_ratio_percent": "8.8",
+          "nfhs5_poverty_intensity_percent": "42.5",
+          "nfhs5_mpi": "0.037"
+        }
+      }
+    },
+    {
+      "district": "Akola",
+      "district_key": "akola",
+      "nfhs4_headcount_ratio_percent": 13.4,
+      "nfhs4_poverty_intensity_percent": 40.0,
+      "nfhs4_mpi": 0.054,
+      "nfhs5_headcount_ratio_percent": 6.1,
+      "nfhs5_poverty_intensity_percent": 38.8,
+      "nfhs5_mpi": 0.024,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 41,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "13.4",
+          "nfhs4_poverty_intensity_percent": "40.0",
+          "nfhs4_mpi": "0.054",
+          "nfhs5_headcount_ratio_percent": "6.1",
+          "nfhs5_poverty_intensity_percent": "38.8",
+          "nfhs5_mpi": "0.024"
+        }
+      }
+    },
+    {
+      "district": "Washim",
+      "district_key": "washim",
+      "nfhs4_headcount_ratio_percent": 22.5,
+      "nfhs4_poverty_intensity_percent": 41.7,
+      "nfhs4_mpi": 0.094,
+      "nfhs5_headcount_ratio_percent": 14.5,
+      "nfhs5_poverty_intensity_percent": 41.7,
+      "nfhs5_mpi": 0.061,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 42,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "22.5",
+          "nfhs4_poverty_intensity_percent": "41.7",
+          "nfhs4_mpi": "0.094",
+          "nfhs5_headcount_ratio_percent": "14.5",
+          "nfhs5_poverty_intensity_percent": "41.7",
+          "nfhs5_mpi": "0.061"
+        }
+      }
+    },
+    {
+      "district": "Amravati",
+      "district_key": "amravati",
+      "nfhs4_headcount_ratio_percent": 12.2,
+      "nfhs4_poverty_intensity_percent": 41.9,
+      "nfhs4_mpi": 0.051,
+      "nfhs5_headcount_ratio_percent": 8.2,
+      "nfhs5_poverty_intensity_percent": 39.9,
+      "nfhs5_mpi": 0.033,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 43,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "12.2",
+          "nfhs4_poverty_intensity_percent": "41.9",
+          "nfhs4_mpi": "0.051",
+          "nfhs5_headcount_ratio_percent": "8.2",
+          "nfhs5_poverty_intensity_percent": "39.9",
+          "nfhs5_mpi": "0.033"
+        }
+      }
+    },
+    {
+      "district": "Yavatmal",
+      "district_key": "yavatmal",
+      "nfhs4_headcount_ratio_percent": 23.5,
+      "nfhs4_poverty_intensity_percent": 43.6,
+      "nfhs4_mpi": 0.103,
+      "nfhs5_headcount_ratio_percent": 10.5,
+      "nfhs5_poverty_intensity_percent": 41.4,
+      "nfhs5_mpi": 0.043,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 44,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "23.5",
+          "nfhs4_poverty_intensity_percent": "43.6",
+          "nfhs4_mpi": "0.103",
+          "nfhs5_headcount_ratio_percent": "10.5",
+          "nfhs5_poverty_intensity_percent": "41.4",
+          "nfhs5_mpi": "0.043"
+        }
+      }
+    },
+    {
+      "district": "Wardha",
+      "district_key": "wardha",
+      "nfhs4_headcount_ratio_percent": 8.8,
+      "nfhs4_poverty_intensity_percent": 40.5,
+      "nfhs4_mpi": 0.036,
+      "nfhs5_headcount_ratio_percent": 2.4,
+      "nfhs5_poverty_intensity_percent": 41.0,
+      "nfhs5_mpi": 0.01,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 45,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "8.8",
+          "nfhs4_poverty_intensity_percent": "40.5",
+          "nfhs4_mpi": "0.036",
+          "nfhs5_headcount_ratio_percent": "2.4",
+          "nfhs5_poverty_intensity_percent": "41.0",
+          "nfhs5_mpi": "0.010"
+        }
+      }
+    },
+    {
+      "district": "Nagpur",
+      "district_key": "nagpur",
+      "nfhs4_headcount_ratio_percent": 6.7,
+      "nfhs4_poverty_intensity_percent": 38.0,
+      "nfhs4_mpi": 0.026,
+      "nfhs5_headcount_ratio_percent": 1.3,
+      "nfhs5_poverty_intensity_percent": 34.2,
+      "nfhs5_mpi": 0.004,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 46,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "6.7",
+          "nfhs4_poverty_intensity_percent": "38.0",
+          "nfhs4_mpi": "0.026",
+          "nfhs5_headcount_ratio_percent": "1.3",
+          "nfhs5_poverty_intensity_percent": "34.2",
+          "nfhs5_mpi": "0.004"
+        }
+      }
+    },
+    {
+      "district": "Bhandara",
+      "district_key": "bhandara",
+      "nfhs4_headcount_ratio_percent": 8.2,
+      "nfhs4_poverty_intensity_percent": 38.8,
+      "nfhs4_mpi": 0.032,
+      "nfhs5_headcount_ratio_percent": 5.9,
+      "nfhs5_poverty_intensity_percent": 37.8,
+      "nfhs5_mpi": 0.022,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 47,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "8.2",
+          "nfhs4_poverty_intensity_percent": "38.8",
+          "nfhs4_mpi": "0.032",
+          "nfhs5_headcount_ratio_percent": "5.9",
+          "nfhs5_poverty_intensity_percent": "37.8",
+          "nfhs5_mpi": "0.022"
+        }
+      }
+    },
+    {
+      "district": "Gondia",
+      "district_key": "gondia",
+      "nfhs4_headcount_ratio_percent": 18.8,
+      "nfhs4_poverty_intensity_percent": 39.3,
+      "nfhs4_mpi": 0.074,
+      "nfhs5_headcount_ratio_percent": 8.5,
+      "nfhs5_poverty_intensity_percent": 38.2,
+      "nfhs5_mpi": 0.032,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 48,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "18.8",
+          "nfhs4_poverty_intensity_percent": "39.3",
+          "nfhs4_mpi": "0.074",
+          "nfhs5_headcount_ratio_percent": "8.5",
+          "nfhs5_poverty_intensity_percent": "38.2",
+          "nfhs5_mpi": "0.032"
+        }
+      }
+    },
+    {
+      "district": "Chandrapur",
+      "district_key": "chandrapur",
+      "nfhs4_headcount_ratio_percent": 17.7,
+      "nfhs4_poverty_intensity_percent": 43.0,
+      "nfhs4_mpi": 0.076,
+      "nfhs5_headcount_ratio_percent": 5.7,
+      "nfhs5_poverty_intensity_percent": 41.8,
+      "nfhs5_mpi": 0.024,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 49,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "17.7",
+          "nfhs4_poverty_intensity_percent": "43.0",
+          "nfhs4_mpi": "0.076",
+          "nfhs5_headcount_ratio_percent": "5.7",
+          "nfhs5_poverty_intensity_percent": "41.8",
+          "nfhs5_mpi": "0.024"
+        }
+      }
+    },
+    {
+      "district": "Gadchiroli",
+      "district_key": "gadchiroli",
+      "nfhs4_headcount_ratio_percent": 20.6,
+      "nfhs4_poverty_intensity_percent": 41.7,
+      "nfhs4_mpi": 0.086,
+      "nfhs5_headcount_ratio_percent": 12.8,
+      "nfhs5_poverty_intensity_percent": 39.1,
+      "nfhs5_mpi": 0.05,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 50,
+        "source_values": {
+          "nfhs4_headcount_ratio_percent": "20.6",
+          "nfhs4_poverty_intensity_percent": "41.7",
+          "nfhs4_mpi": "0.086",
+          "nfhs5_headcount_ratio_percent": "12.8",
+          "nfhs5_poverty_intensity_percent": "39.1",
+          "nfhs5_mpi": "0.050"
+        }
+      }
+    }
+  ],
+  "review_required": []
+}

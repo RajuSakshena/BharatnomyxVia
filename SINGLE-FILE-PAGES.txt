@@ -1,0 +1,5 @@
+Single-file page architecture
+
+Edit one dashboard in one file under src/pages/. Page markup, logic, chart helpers, map/profile UI, interactions, tooltip behaviour, storytelling and CSS are embedded in that TSX file.
+
+The only shared runtime is src/main.tsx for hash routing and the global app header. Source data files remain in public/data/ as auditable JSON/GeoJSON assets.

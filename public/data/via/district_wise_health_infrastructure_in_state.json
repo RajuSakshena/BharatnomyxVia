@@ -1,0 +1,955 @@
+{
+  "metadata": {
+    "source_file": "District wise health infrastructure in state.pdf",
+    "file_type": "PDF",
+    "sha256": "3a698db8bf66cd43b79c8363cbdaa9fc65a12b8b741260423f5025718d825874",
+    "converted_at": "2026-12-14T06:28:52.484863+00:00",
+    "dataset_id": "health_infrastructure",
+    "title": "District-wise Health Infrastructure",
+    "annexure": "10.8",
+    "reporting_period": "Up to December 2025",
+    "unit": "Number of facilities",
+    "column_labels": [
+      "Sub-Centres",
+      "Primary Health Centres",
+      "Dispensaries",
+      "Sub-District Hospitals",
+      "District Hospitals",
+      "General Hospitals",
+      "Women Hospitals",
+      "Rural Hospitals"
+    ],
+    "column_order": [
+      "sub_centres",
+      "primary_health_centres",
+      "dispensaries",
+      "sub_district_hospitals",
+      "district_hospitals",
+      "general_hospitals",
+      "women_hospitals",
+      "rural_hospitals"
+    ],
+    "extraction_method": "dataset_specific_mapping"
+  },
+  "validation": {
+    "expected_district_rows": 36,
+    "extracted_district_rows": 35,
+    "row_count_match": false,
+    "duplicate_district_keys": [],
+    "review_required_rows": 0,
+    "ready_for_dashboard": false
+  },
+  "data": [
+    {
+      "district": "Brihan Mumbai",
+      "district_key": "brihan_mumbai",
+      "sub_centres": null,
+      "primary_health_centres": null,
+      "dispensaries": null,
+      "sub_district_hospitals": 0,
+      "district_hospitals": 0,
+      "general_hospitals": 1,
+      "women_hospitals": 0,
+      "rural_hospitals": 0,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 15,
+        "source_values": {
+          "sub_centres": "-",
+          "primary_health_centres": "-",
+          "dispensaries": "-",
+          "sub_district_hospitals": "0",
+          "district_hospitals": "0",
+          "general_hospitals": "1",
+          "women_hospitals": "0",
+          "rural_hospitals": "0"
+        }
+      }
+    },
+    {
+      "district": "Thane",
+      "district_key": "thane",
+      "sub_centres": 191,
+      "primary_health_centres": 33,
+      "dispensaries": 9,
+      "sub_district_hospitals": 3,
+      "district_hospitals": 1,
+      "general_hospitals": 2,
+      "women_hospitals": 1,
+      "rural_hospitals": 6,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 16,
+        "source_values": {
+          "sub_centres": "191",
+          "primary_health_centres": "33",
+          "dispensaries": "9",
+          "sub_district_hospitals": "3",
+          "district_hospitals": "1",
+          "general_hospitals": "2",
+          "women_hospitals": "1",
+          "rural_hospitals": "6"
+        }
+      }
+    },
+    {
+      "district": "Palghar",
+      "district_key": "palghar",
+      "sub_centres": 315,
+      "primary_health_centres": 46,
+      "dispensaries": 34,
+      "sub_district_hospitals": 3,
+      "district_hospitals": 0,
+      "general_hospitals": 0,
+      "women_hospitals": 0,
+      "rural_hospitals": 9,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 17,
+        "source_values": {
+          "sub_centres": "315",
+          "primary_health_centres": "46",
+          "dispensaries": "34",
+          "sub_district_hospitals": "3",
+          "district_hospitals": "0",
+          "general_hospitals": "0",
+          "women_hospitals": "0",
+          "rural_hospitals": "9"
+        }
+      }
+    },
+    {
+      "district": "Raigad",
+      "district_key": "raigad",
+      "sub_centres": 288,
+      "primary_health_centres": 55,
+      "dispensaries": 11,
+      "sub_district_hospitals": 6,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 0,
+      "rural_hospitals": 9,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 18,
+        "source_values": {
+          "sub_centres": "288",
+          "primary_health_centres": "55",
+          "dispensaries": "11",
+          "sub_district_hospitals": "6",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "0",
+          "rural_hospitals": "9"
+        }
+      }
+    },
+    {
+      "district": "Ratnagiri",
+      "district_key": "ratnagiri",
+      "sub_centres": 378,
+      "primary_health_centres": 68,
+      "dispensaries": 0,
+      "sub_district_hospitals": 3,
+      "district_hospitals": 0,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 8,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 19,
+        "source_values": {
+          "sub_centres": "378",
+          "primary_health_centres": "68",
+          "dispensaries": "0",
+          "sub_district_hospitals": "3",
+          "district_hospitals": "0",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "8"
+        }
+      }
+    },
+    {
+      "district": "Sindhudurg",
+      "district_key": "sindhudurg",
+      "sub_centres": 248,
+      "primary_health_centres": 38,
+      "dispensaries": 10,
+      "sub_district_hospitals": 4,
+      "district_hospitals": 0,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 6,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 20,
+        "source_values": {
+          "sub_centres": "248",
+          "primary_health_centres": "38",
+          "dispensaries": "10",
+          "sub_district_hospitals": "4",
+          "district_hospitals": "0",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "6"
+        }
+      }
+    },
+    {
+      "district": "Nashik",
+      "district_key": "nashik",
+      "sub_centres": 592,
+      "primary_health_centres": 112,
+      "dispensaries": 31,
+      "sub_district_hospitals": 6,
+      "district_hospitals": 1,
+      "general_hospitals": 1,
+      "women_hospitals": 1,
+      "rural_hospitals": 23,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 22,
+        "source_values": {
+          "sub_centres": "592",
+          "primary_health_centres": "112",
+          "dispensaries": "31",
+          "sub_district_hospitals": "6",
+          "district_hospitals": "1",
+          "general_hospitals": "1",
+          "women_hospitals": "1",
+          "rural_hospitals": "23"
+        }
+      }
+    },
+    {
+      "district": "Dhule",
+      "district_key": "dhule",
+      "sub_centres": 232,
+      "primary_health_centres": 41,
+      "dispensaries": 15,
+      "sub_district_hospitals": 2,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 6,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 23,
+        "source_values": {
+          "sub_centres": "232",
+          "primary_health_centres": "41",
+          "dispensaries": "15",
+          "sub_district_hospitals": "2",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "6"
+        }
+      }
+    },
+    {
+      "district": "Nandurbar",
+      "district_key": "nandurbar",
+      "sub_centres": 293,
+      "primary_health_centres": 61,
+      "dispensaries": 19,
+      "sub_district_hospitals": 2,
+      "district_hospitals": 0,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 12,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 24,
+        "source_values": {
+          "sub_centres": "293",
+          "primary_health_centres": "61",
+          "dispensaries": "19",
+          "sub_district_hospitals": "2",
+          "district_hospitals": "0",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "12"
+        }
+      }
+    },
+    {
+      "district": "Jalgaon",
+      "district_key": "jalgaon",
+      "sub_centres": 443,
+      "primary_health_centres": 78,
+      "dispensaries": 20,
+      "sub_district_hospitals": 3,
+      "district_hospitals": 0,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 19,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 25,
+        "source_values": {
+          "sub_centres": "443",
+          "primary_health_centres": "78",
+          "dispensaries": "20",
+          "sub_district_hospitals": "3",
+          "district_hospitals": "0",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "19"
+        }
+      }
+    },
+    {
+      "district": "Ahilyanagar",
+      "district_key": "ahilyanagar",
+      "sub_centres": 565,
+      "primary_health_centres": 98,
+      "dispensaries": 9,
+      "sub_district_hospitals": 3,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 0,
+      "rural_hospitals": 22,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 26,
+        "source_values": {
+          "sub_centres": "565",
+          "primary_health_centres": "98",
+          "dispensaries": "9",
+          "sub_district_hospitals": "3",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "0",
+          "rural_hospitals": "22"
+        }
+      }
+    },
+    {
+      "district": "Pune",
+      "district_key": "pune",
+      "sub_centres": 543,
+      "primary_health_centres": 108,
+      "dispensaries": 33,
+      "sub_district_hospitals": 6,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 23,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 28,
+        "source_values": {
+          "sub_centres": "543",
+          "primary_health_centres": "108",
+          "dispensaries": "33",
+          "sub_district_hospitals": "6",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "23"
+        }
+      }
+    },
+    {
+      "district": "Satara",
+      "district_key": "satara",
+      "sub_centres": 414,
+      "primary_health_centres": 84,
+      "dispensaries": 26,
+      "sub_district_hospitals": 3,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 0,
+      "rural_hospitals": 15,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 29,
+        "source_values": {
+          "sub_centres": "414",
+          "primary_health_centres": "84",
+          "dispensaries": "26",
+          "sub_district_hospitals": "3",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "0",
+          "rural_hospitals": "15"
+        }
+      }
+    },
+    {
+      "district": "Sangli",
+      "district_key": "sangli",
+      "sub_centres": 357,
+      "primary_health_centres": 69,
+      "dispensaries": 17,
+      "sub_district_hospitals": 3,
+      "district_hospitals": 0,
+      "general_hospitals": 0,
+      "women_hospitals": 0,
+      "rural_hospitals": 12,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 30,
+        "source_values": {
+          "sub_centres": "357",
+          "primary_health_centres": "69",
+          "dispensaries": "17",
+          "sub_district_hospitals": "3",
+          "district_hospitals": "0",
+          "general_hospitals": "0",
+          "women_hospitals": "0",
+          "rural_hospitals": "12"
+        }
+      }
+    },
+    {
+      "district": "Solapur",
+      "district_key": "solapur",
+      "sub_centres": 434,
+      "primary_health_centres": 77,
+      "dispensaries": 6,
+      "sub_district_hospitals": 3,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 16,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 31,
+        "source_values": {
+          "sub_centres": "434",
+          "primary_health_centres": "77",
+          "dispensaries": "6",
+          "sub_district_hospitals": "3",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "16"
+        }
+      }
+    },
+    {
+      "district": "Kolhapur",
+      "district_key": "kolhapur",
+      "sub_centres": 413,
+      "primary_health_centres": 82,
+      "dispensaries": 29,
+      "sub_district_hospitals": 5,
+      "district_hospitals": 0,
+      "general_hospitals": 1,
+      "women_hospitals": 0,
+      "rural_hospitals": 15,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 32,
+        "source_values": {
+          "sub_centres": "413",
+          "primary_health_centres": "82",
+          "dispensaries": "29",
+          "sub_district_hospitals": "5",
+          "district_hospitals": "0",
+          "general_hospitals": "1",
+          "women_hospitals": "0",
+          "rural_hospitals": "15"
+        }
+      }
+    },
+    {
+      "district": "Chhatrapati Sambhajinagar",
+      "district_key": "chhatrapati_sambhajinagar",
+      "sub_centres": 279,
+      "primary_health_centres": 53,
+      "dispensaries": 12,
+      "sub_district_hospitals": 3,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 0,
+      "rural_hospitals": 10,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 34,
+        "source_values": {
+          "sub_centres": "279",
+          "primary_health_centres": "53",
+          "dispensaries": "12",
+          "sub_district_hospitals": "3",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "0",
+          "rural_hospitals": "10"
+        }
+      }
+    },
+    {
+      "district": "Jalna",
+      "district_key": "jalna",
+      "sub_centres": 223,
+      "primary_health_centres": 44,
+      "dispensaries": 9,
+      "sub_district_hospitals": 1,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 9,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 35,
+        "source_values": {
+          "sub_centres": "223",
+          "primary_health_centres": "44",
+          "dispensaries": "9",
+          "sub_district_hospitals": "1",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "9"
+        }
+      }
+    },
+    {
+      "district": "Parbhani",
+      "district_key": "parbhani",
+      "sub_centres": 215,
+      "primary_health_centres": 37,
+      "dispensaries": 11,
+      "sub_district_hospitals": 2,
+      "district_hospitals": 0,
+      "general_hospitals": 0,
+      "women_hospitals": 0,
+      "rural_hospitals": 7,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 36,
+        "source_values": {
+          "sub_centres": "215",
+          "primary_health_centres": "37",
+          "dispensaries": "11",
+          "sub_district_hospitals": "2",
+          "district_hospitals": "0",
+          "general_hospitals": "0",
+          "women_hospitals": "0",
+          "rural_hospitals": "7"
+        }
+      }
+    },
+    {
+      "district": "Hingoli",
+      "district_key": "hingoli",
+      "sub_centres": 139,
+      "primary_health_centres": 24,
+      "dispensaries": 8,
+      "sub_district_hospitals": 2,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 3,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 37,
+        "source_values": {
+          "sub_centres": "139",
+          "primary_health_centres": "24",
+          "dispensaries": "8",
+          "sub_district_hospitals": "2",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "3"
+        }
+      }
+    },
+    {
+      "district": "Beed",
+      "district_key": "beed",
+      "sub_centres": 296,
+      "primary_health_centres": 56,
+      "dispensaries": 21,
+      "sub_district_hospitals": 3,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 2,
+      "rural_hospitals": 11,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 38,
+        "source_values": {
+          "sub_centres": "296",
+          "primary_health_centres": "56",
+          "dispensaries": "21",
+          "sub_district_hospitals": "3",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "2",
+          "rural_hospitals": "11"
+        }
+      }
+    },
+    {
+      "district": "Nanded",
+      "district_key": "nanded",
+      "sub_centres": 383,
+      "primary_health_centres": 70,
+      "dispensaries": 19,
+      "sub_district_hospitals": 6,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 12,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 39,
+        "source_values": {
+          "sub_centres": "383",
+          "primary_health_centres": "70",
+          "dispensaries": "19",
+          "sub_district_hospitals": "6",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "12"
+        }
+      }
+    },
+    {
+      "district": "Dharashiv",
+      "district_key": "dharashiv",
+      "sub_centres": 216,
+      "primary_health_centres": 45,
+      "dispensaries": 10,
+      "sub_district_hospitals": 5,
+      "district_hospitals": 0,
+      "general_hospitals": 0,
+      "women_hospitals": 0,
+      "rural_hospitals": 7,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 40,
+        "source_values": {
+          "sub_centres": "216",
+          "primary_health_centres": "45",
+          "dispensaries": "10",
+          "sub_district_hospitals": "5",
+          "district_hospitals": "0",
+          "general_hospitals": "0",
+          "women_hospitals": "0",
+          "rural_hospitals": "7"
+        }
+      }
+    },
+    {
+      "district": "Latur",
+      "district_key": "latur",
+      "sub_centres": 252,
+      "primary_health_centres": 51,
+      "dispensaries": 8,
+      "sub_district_hospitals": 1,
+      "district_hospitals": 0,
+      "general_hospitals": 1,
+      "women_hospitals": 1,
+      "rural_hospitals": 11,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 41,
+        "source_values": {
+          "sub_centres": "252",
+          "primary_health_centres": "51",
+          "dispensaries": "8",
+          "sub_district_hospitals": "1",
+          "district_hospitals": "0",
+          "general_hospitals": "1",
+          "women_hospitals": "1",
+          "rural_hospitals": "11"
+        }
+      }
+    },
+    {
+      "district": "Buldhana",
+      "district_key": "buldhana",
+      "sub_centres": 282,
+      "primary_health_centres": 56,
+      "dispensaries": 75,
+      "sub_district_hospitals": 1,
+      "district_hospitals": 1,
+      "general_hospitals": 2,
+      "women_hospitals": 1,
+      "rural_hospitals": 14,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 44,
+        "source_values": {
+          "sub_centres": "282",
+          "primary_health_centres": "56",
+          "dispensaries": "75",
+          "sub_district_hospitals": "1",
+          "district_hospitals": "1",
+          "general_hospitals": "2",
+          "women_hospitals": "1",
+          "rural_hospitals": "14"
+        }
+      }
+    },
+    {
+      "district": "Akola",
+      "district_key": "akola",
+      "sub_centres": 179,
+      "primary_health_centres": 31,
+      "dispensaries": 31,
+      "sub_district_hospitals": 1,
+      "district_hospitals": 0,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 5,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 45,
+        "source_values": {
+          "sub_centres": "179",
+          "primary_health_centres": "31",
+          "dispensaries": "31",
+          "sub_district_hospitals": "1",
+          "district_hospitals": "0",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "5"
+        }
+      }
+    },
+    {
+      "district": "Washim",
+      "district_key": "washim",
+      "sub_centres": 159,
+      "primary_health_centres": 27,
+      "dispensaries": 12,
+      "sub_district_hospitals": 1,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 6,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 46,
+        "source_values": {
+          "sub_centres": "159",
+          "primary_health_centres": "27",
+          "dispensaries": "12",
+          "sub_district_hospitals": "1",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "6"
+        }
+      }
+    },
+    {
+      "district": "Amravati",
+      "district_key": "amravati",
+      "sub_centres": 340,
+      "primary_health_centres": 59,
+      "dispensaries": 105,
+      "sub_district_hospitals": 6,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 2,
+      "rural_hospitals": 8,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 47,
+        "source_values": {
+          "sub_centres": "340",
+          "primary_health_centres": "59",
+          "dispensaries": "105",
+          "sub_district_hospitals": "6",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "2",
+          "rural_hospitals": "8"
+        }
+      }
+    },
+    {
+      "district": "Yavatmal",
+      "district_key": "yavatmal",
+      "sub_centres": 450,
+      "primary_health_centres": 67,
+      "dispensaries": 25,
+      "sub_district_hospitals": 3,
+      "district_hospitals": 0,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 15,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 48,
+        "source_values": {
+          "sub_centres": "450",
+          "primary_health_centres": "67",
+          "dispensaries": "25",
+          "sub_district_hospitals": "3",
+          "district_hospitals": "0",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "15"
+        }
+      }
+    },
+    {
+      "district": "Wardha",
+      "district_key": "wardha",
+      "sub_centres": 183,
+      "primary_health_centres": 32,
+      "dispensaries": 31,
+      "sub_district_hospitals": 2,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 0,
+      "rural_hospitals": 8,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 50,
+        "source_values": {
+          "sub_centres": "183",
+          "primary_health_centres": "32",
+          "dispensaries": "31",
+          "sub_district_hospitals": "2",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "0",
+          "rural_hospitals": "8"
+        }
+      }
+    },
+    {
+      "district": "Nagpur",
+      "district_key": "nagpur",
+      "sub_centres": 317,
+      "primary_health_centres": 56,
+      "dispensaries": 63,
+      "sub_district_hospitals": 2,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 11,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 51,
+        "source_values": {
+          "sub_centres": "317",
+          "primary_health_centres": "56",
+          "dispensaries": "63",
+          "sub_district_hospitals": "2",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "11"
+        }
+      }
+    },
+    {
+      "district": "Bhandara",
+      "district_key": "bhandara",
+      "sub_centres": 193,
+      "primary_health_centres": 33,
+      "dispensaries": 33,
+      "sub_district_hospitals": 2,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 0,
+      "rural_hospitals": 7,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 52,
+        "source_values": {
+          "sub_centres": "193",
+          "primary_health_centres": "33",
+          "dispensaries": "33",
+          "sub_district_hospitals": "2",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "0",
+          "rural_hospitals": "7"
+        }
+      }
+    },
+    {
+      "district": "Gondia",
+      "district_key": "gondia",
+      "sub_centres": 258,
+      "primary_health_centres": 45,
+      "dispensaries": 34,
+      "sub_district_hospitals": 1,
+      "district_hospitals": 0,
+      "general_hospitals": 0,
+      "women_hospitals": 0,
+      "rural_hospitals": 10,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 53,
+        "source_values": {
+          "sub_centres": "258",
+          "primary_health_centres": "45",
+          "dispensaries": "34",
+          "sub_district_hospitals": "1",
+          "district_hospitals": "0",
+          "general_hospitals": "0",
+          "women_hospitals": "0",
+          "rural_hospitals": "10"
+        }
+      }
+    },
+    {
+      "district": "Chandrapur",
+      "district_key": "chandrapur",
+      "sub_centres": 342,
+      "primary_health_centres": 65,
+      "dispensaries": 27,
+      "sub_district_hospitals": 4,
+      "district_hospitals": 0,
+      "general_hospitals": 0,
+      "women_hospitals": 0,
+      "rural_hospitals": 10,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 54,
+        "source_values": {
+          "sub_centres": "342",
+          "primary_health_centres": "65",
+          "dispensaries": "27",
+          "sub_district_hospitals": "4",
+          "district_hospitals": "0",
+          "general_hospitals": "0",
+          "women_hospitals": "0",
+          "rural_hospitals": "10"
+        }
+      }
+    },
+    {
+      "district": "Gadchiroli",
+      "district_key": "gadchiroli",
+      "sub_centres": 376,
+      "primary_health_centres": 52,
+      "dispensaries": 48,
+      "sub_district_hospitals": 3,
+      "district_hospitals": 1,
+      "general_hospitals": 0,
+      "women_hospitals": 1,
+      "rural_hospitals": 9,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 55,
+        "source_values": {
+          "sub_centres": "376",
+          "primary_health_centres": "52",
+          "dispensaries": "48",
+          "sub_district_hospitals": "3",
+          "district_hospitals": "1",
+          "general_hospitals": "0",
+          "women_hospitals": "1",
+          "rural_hospitals": "9"
+        }
+      }
+    }
+  ],
+  "review_required": []
+}

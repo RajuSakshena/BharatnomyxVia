@@ -1,0 +1,907 @@
+{
+  "metadata": {
+    "source_file": "District-wise annual credit plan.pdf",
+    "file_type": "PDF",
+    "sha256": "af85b3b9362353a030fd928515259450cdca03829794b90f93ee39b88c3f032d",
+    "converted_at": "2026-12-14T06:28:52.484863+00:00",
+    "dataset_id": "annual_credit_plan",
+    "title": "District-wise Annual Credit Plan",
+    "annexure": "6.2",
+    "reporting_period": "2025-26",
+    "unit": "INR Crore",
+    "column_labels": [
+      "Total credit",
+      "Of which, crop loan",
+      "NFS",
+      "OPS",
+      "Total",
+      "NPS",
+      "Total Plan"
+    ],
+    "column_order": [
+      "total_credit",
+      "crop_loan",
+      "nfs",
+      "ops",
+      "total",
+      "nps",
+      "total_plan"
+    ],
+    "extraction_method": "dataset_specific_mapping"
+  },
+  "validation": {
+    "expected_district_rows": 36,
+    "extracted_district_rows": 36,
+    "row_count_match": true,
+    "duplicate_district_keys": [],
+    "review_required_rows": 0,
+    "ready_for_dashboard": true
+  },
+  "data": [
+    {
+      "district": "Mumbai City",
+      "district_key": "mumbai_city",
+      "total_credit": 28169,
+      "crop_loan": 369,
+      "nfs": 191500,
+      "ops": 22000,
+      "total": 241669,
+      "nps": 2540000,
+      "total_plan": 2781669,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 19,
+        "source_values": {
+          "total_credit": "28,169",
+          "crop_loan": "369",
+          "nfs": "1,91,500",
+          "ops": "22,000",
+          "total": "2,41,669",
+          "nps": "25,40,000",
+          "total_plan": "27,81,669"
+        }
+      }
+    },
+    {
+      "district": "Mumbai Suburban",
+      "district_key": "mumbai_suburban",
+      "total_credit": 12327,
+      "crop_loan": 101,
+      "nfs": 110225,
+      "ops": 11448,
+      "total": 133999,
+      "nps": 512037,
+      "total_plan": 646037,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 20,
+        "source_values": {
+          "total_credit": "12,327",
+          "crop_loan": "101",
+          "nfs": "1,10,225",
+          "ops": "11,448",
+          "total": "1,33,999",
+          "nps": "5,12,037",
+          "total_plan": "6,46,037"
+        }
+      }
+    },
+    {
+      "district": "Thane",
+      "district_key": "thane",
+      "total_credit": 4300,
+      "crop_loan": 600,
+      "nfs": 35000,
+      "ops": 5500,
+      "total": 44800,
+      "nps": 100000,
+      "total_plan": 144800,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 21,
+        "source_values": {
+          "total_credit": "4,300",
+          "crop_loan": "600",
+          "nfs": "35,000",
+          "ops": "5,500",
+          "total": "44,800",
+          "nps": "1,00,000",
+          "total_plan": "1,44,800"
+        }
+      }
+    },
+    {
+      "district": "Palghar",
+      "district_key": "palghar",
+      "total_credit": 1097,
+      "crop_loan": 400,
+      "nfs": 4700,
+      "ops": 1650,
+      "total": 7447,
+      "nps": 8000,
+      "total_plan": 15447,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 22,
+        "source_values": {
+          "total_credit": "1,097",
+          "crop_loan": "400",
+          "nfs": "4,700",
+          "ops": "1,650",
+          "total": "7,447",
+          "nps": "8,000",
+          "total_plan": "15,447"
+        }
+      }
+    },
+    {
+      "district": "Raigad",
+      "district_key": "raigad",
+      "total_credit": 2225,
+      "crop_loan": 625,
+      "nfs": 5700,
+      "ops": 2200,
+      "total": 10125,
+      "nps": 51000,
+      "total_plan": 61125,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 23,
+        "source_values": {
+          "total_credit": "2,225",
+          "crop_loan": "625",
+          "nfs": "5,700",
+          "ops": "2,200",
+          "total": "10,125",
+          "nps": "51,000",
+          "total_plan": "61,125"
+        }
+      }
+    },
+    {
+      "district": "Ratnagiri",
+      "district_key": "ratnagiri",
+      "total_credit": 2420,
+      "crop_loan": 925,
+      "nfs": 1850,
+      "ops": 900,
+      "total": 5170,
+      "nps": 2500,
+      "total_plan": 7670,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 24,
+        "source_values": {
+          "total_credit": "2,420",
+          "crop_loan": "925",
+          "nfs": "1,850",
+          "ops": "900",
+          "total": "5,170",
+          "nps": "2,500",
+          "total_plan": "7,670"
+        }
+      }
+    },
+    {
+      "district": "Sindhudurg",
+      "district_key": "sindhudurg",
+      "total_credit": 1250,
+      "crop_loan": 600,
+      "nfs": 1000,
+      "ops": 300,
+      "total": 2550,
+      "nps": 3000,
+      "total_plan": 5550,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 25,
+        "source_values": {
+          "total_credit": "1,250",
+          "crop_loan": "600",
+          "nfs": "1,000",
+          "ops": "300",
+          "total": "2,550",
+          "nps": "3,000",
+          "total_plan": "5,550"
+        }
+      }
+    },
+    {
+      "district": "Nashik",
+      "district_key": "nashik",
+      "total_credit": 10403,
+      "crop_loan": 4500,
+      "nfs": 17200,
+      "ops": 3000,
+      "total": 30603,
+      "nps": 22000,
+      "total_plan": 52603,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 26,
+        "source_values": {
+          "total_credit": "10,403",
+          "crop_loan": "4,500",
+          "nfs": "17,200",
+          "ops": "3,000",
+          "total": "30,603",
+          "nps": "22,000",
+          "total_plan": "52,603"
+        }
+      }
+    },
+    {
+      "district": "Dhule",
+      "district_key": "dhule",
+      "total_credit": 2700,
+      "crop_loan": 1280,
+      "nfs": 1960,
+      "ops": 400,
+      "total": 5060,
+      "nps": 2500,
+      "total_plan": 7560,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 27,
+        "source_values": {
+          "total_credit": "2,700",
+          "crop_loan": "1,280",
+          "nfs": "1,960",
+          "ops": "400",
+          "total": "5,060",
+          "nps": "2,500",
+          "total_plan": "7,560"
+        }
+      }
+    },
+    {
+      "district": "Nandurbar",
+      "district_key": "nandurbar",
+      "total_credit": 1507,
+      "crop_loan": 901,
+      "nfs": 600,
+      "ops": 150,
+      "total": 2257,
+      "nps": 1200,
+      "total_plan": 3457,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 28,
+        "source_values": {
+          "total_credit": "1,507",
+          "crop_loan": "901",
+          "nfs": "600",
+          "ops": "150",
+          "total": "2,257",
+          "nps": "1,200",
+          "total_plan": "3,457"
+        }
+      }
+    },
+    {
+      "district": "Jalgaon",
+      "district_key": "jalgaon",
+      "total_credit": 8500,
+      "crop_loan": 4500,
+      "nfs": 4499,
+      "ops": 899,
+      "total": 13898,
+      "nps": 5000,
+      "total_plan": 18898,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 29,
+        "source_values": {
+          "total_credit": "8,500",
+          "crop_loan": "4,500",
+          "nfs": "4,499",
+          "ops": "899",
+          "total": "13,898",
+          "nps": "5,000",
+          "total_plan": "18,898"
+        }
+      }
+    },
+    {
+      "district": "Ahilyanagar",
+      "district_key": "ahilyanagar",
+      "total_credit": 12027,
+      "crop_loan": 7727,
+      "nfs": 5500,
+      "ops": 700,
+      "total": 18227,
+      "nps": 16800,
+      "total_plan": 35027,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 30,
+        "source_values": {
+          "total_credit": "12,027",
+          "crop_loan": "7,727",
+          "nfs": "5,500",
+          "ops": "700",
+          "total": "18,227",
+          "nps": "16,800",
+          "total_plan": "35,027"
+        }
+      }
+    },
+    {
+      "district": "Pune",
+      "district_key": "pune",
+      "total_credit": 18799,
+      "crop_loan": 7300,
+      "nfs": 65200,
+      "ops": 8199,
+      "total": 92198,
+      "nps": 270000,
+      "total_plan": 362197,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 31,
+        "source_values": {
+          "total_credit": "18,799",
+          "crop_loan": "7,300",
+          "nfs": "65,200",
+          "ops": "8,199",
+          "total": "92,198",
+          "nps": "2,70,000",
+          "total_plan": "3,62,197"
+        }
+      }
+    },
+    {
+      "district": "Satara",
+      "district_key": "satara",
+      "total_credit": 6300,
+      "crop_loan": 3800,
+      "nfs": 3300,
+      "ops": 4300,
+      "total": 13900,
+      "nps": 6000,
+      "total_plan": 19900,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 32,
+        "source_values": {
+          "total_credit": "6,300",
+          "crop_loan": "3,800",
+          "nfs": "3,300",
+          "ops": "4,300",
+          "total": "13,900",
+          "nps": "6,000",
+          "total_plan": "19,900"
+        }
+      }
+    },
+    {
+      "district": "Sangli",
+      "district_key": "sangli",
+      "total_credit": 6600,
+      "crop_loan": 3400,
+      "nfs": 4900,
+      "ops": 600,
+      "total": 12100,
+      "nps": 12000,
+      "total_plan": 24100,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 33,
+        "source_values": {
+          "total_credit": "6,600",
+          "crop_loan": "3,400",
+          "nfs": "4,900",
+          "ops": "600",
+          "total": "12,100",
+          "nps": "12,000",
+          "total_plan": "24,100"
+        }
+      }
+    },
+    {
+      "district": "Solapur",
+      "district_key": "solapur",
+      "total_credit": 9800,
+      "crop_loan": 5200,
+      "nfs": 4800,
+      "ops": 700,
+      "total": 15300,
+      "nps": 7100,
+      "total_plan": 22400,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 34,
+        "source_values": {
+          "total_credit": "9,800",
+          "crop_loan": "5,200",
+          "nfs": "4,800",
+          "ops": "700",
+          "total": "15,300",
+          "nps": "7,100",
+          "total_plan": "22,400"
+        }
+      }
+    },
+    {
+      "district": "Kolhapur",
+      "district_key": "kolhapur",
+      "total_credit": 7300,
+      "crop_loan": 3900,
+      "nfs": 12500,
+      "ops": 900,
+      "total": 20700,
+      "nps": 21500,
+      "total_plan": 42200,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 35,
+        "source_values": {
+          "total_credit": "7,300",
+          "crop_loan": "3,900",
+          "nfs": "12,500",
+          "ops": "900",
+          "total": "20,700",
+          "nps": "21,500",
+          "total_plan": "42,200"
+        }
+      }
+    },
+    {
+      "district": "Chhatrapati Sambhajinagar",
+      "district_key": "chhatrapati_sambhajinagar",
+      "total_credit": 5600,
+      "crop_loan": 2400,
+      "nfs": 9700,
+      "ops": 1401,
+      "total": 16701,
+      "nps": 16800,
+      "total_plan": 33501,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 36,
+        "source_values": {
+          "total_credit": "5,600",
+          "crop_loan": "2,400",
+          "nfs": "9,700",
+          "ops": "1,401",
+          "total": "16,701",
+          "nps": "16,800",
+          "total_plan": "33,501"
+        }
+      }
+    },
+    {
+      "district": "Jalna",
+      "district_key": "jalna",
+      "total_credit": 2770,
+      "crop_loan": 1820,
+      "nfs": 1900,
+      "ops": 200,
+      "total": 4870,
+      "nps": 2900,
+      "total_plan": 7770,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 37,
+        "source_values": {
+          "total_credit": "2,770",
+          "crop_loan": "1,820",
+          "nfs": "1,900",
+          "ops": "200",
+          "total": "4,870",
+          "nps": "2,900",
+          "total_plan": "7,770"
+        }
+      }
+    },
+    {
+      "district": "Parbhani",
+      "district_key": "parbhani",
+      "total_credit": 3510,
+      "crop_loan": 2260,
+      "nfs": 1650,
+      "ops": 200,
+      "total": 5360,
+      "nps": 2400,
+      "total_plan": 7760,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 38,
+        "source_values": {
+          "total_credit": "3,510",
+          "crop_loan": "2,260",
+          "nfs": "1,650",
+          "ops": "200",
+          "total": "5,360",
+          "nps": "2,400",
+          "total_plan": "7,760"
+        }
+      }
+    },
+    {
+      "district": "Hingoli",
+      "district_key": "hingoli",
+      "total_credit": 2100,
+      "crop_loan": 1425,
+      "nfs": 650,
+      "ops": 200,
+      "total": 2950,
+      "nps": 1200,
+      "total_plan": 4150,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 39,
+        "source_values": {
+          "total_credit": "2,100",
+          "crop_loan": "1,425",
+          "nfs": "650",
+          "ops": "200",
+          "total": "2,950",
+          "nps": "1,200",
+          "total_plan": "4,150"
+        }
+      }
+    },
+    {
+      "district": "Beed",
+      "district_key": "beed",
+      "total_credit": 3210,
+      "crop_loan": 2410,
+      "nfs": 2150,
+      "ops": 300,
+      "total": 5660,
+      "nps": 2200,
+      "total_plan": 7860,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 40,
+        "source_values": {
+          "total_credit": "3,210",
+          "crop_loan": "2,410",
+          "nfs": "2,150",
+          "ops": "300",
+          "total": "5,660",
+          "nps": "2,200",
+          "total_plan": "7,860"
+        }
+      }
+    },
+    {
+      "district": "Nanded",
+      "district_key": "nanded",
+      "total_credit": 4533,
+      "crop_loan": 2533,
+      "nfs": 2500,
+      "ops": 500,
+      "total": 7533,
+      "nps": 4000,
+      "total_plan": 11533,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 41,
+        "source_values": {
+          "total_credit": "4,533",
+          "crop_loan": "2,533",
+          "nfs": "2,500",
+          "ops": "500",
+          "total": "7,533",
+          "nps": "4,000",
+          "total_plan": "11,533"
+        }
+      }
+    },
+    {
+      "district": "Dharashiv",
+      "district_key": "dharashiv",
+      "total_credit": 3065,
+      "crop_loan": 2280,
+      "nfs": 1000,
+      "ops": 200,
+      "total": 4265,
+      "nps": 1500,
+      "total_plan": 5765,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 42,
+        "source_values": {
+          "total_credit": "3,065",
+          "crop_loan": "2,280",
+          "nfs": "1,000",
+          "ops": "200",
+          "total": "4,265",
+          "nps": "1,500",
+          "total_plan": "5,765"
+        }
+      }
+    },
+    {
+      "district": "Latur",
+      "district_key": "latur",
+      "total_credit": 5250,
+      "crop_loan": 3100,
+      "nfs": 3250,
+      "ops": 700,
+      "total": 9200,
+      "nps": 4100,
+      "total_plan": 13300,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 43,
+        "source_values": {
+          "total_credit": "5,250",
+          "crop_loan": "3,100",
+          "nfs": "3,250",
+          "ops": "700",
+          "total": "9,200",
+          "nps": "4,100",
+          "total_plan": "13,300"
+        }
+      }
+    },
+    {
+      "district": "Buldhana",
+      "district_key": "buldhana",
+      "total_credit": 3700,
+      "crop_loan": 2000,
+      "nfs": 1900,
+      "ops": 300,
+      "total": 5900,
+      "nps": 4200,
+      "total_plan": 10100,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 44,
+        "source_values": {
+          "total_credit": "3,700",
+          "crop_loan": "2,000",
+          "nfs": "1,900",
+          "ops": "300",
+          "total": "5,900",
+          "nps": "4,200",
+          "total_plan": "10,100"
+        }
+      }
+    },
+    {
+      "district": "Akola",
+      "district_key": "akola",
+      "total_credit": 3200,
+      "crop_loan": 1500,
+      "nfs": 2500,
+      "ops": 400,
+      "total": 6100,
+      "nps": 2900,
+      "total_plan": 9000,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 45,
+        "source_values": {
+          "total_credit": "3,200",
+          "crop_loan": "1,500",
+          "nfs": "2,500",
+          "ops": "400",
+          "total": "6,100",
+          "nps": "2,900",
+          "total_plan": "9,000"
+        }
+      }
+    },
+    {
+      "district": "Washim",
+      "district_key": "washim",
+      "total_credit": 2546,
+      "crop_loan": 1650,
+      "nfs": 950,
+      "ops": 250,
+      "total": 3746,
+      "nps": 1000,
+      "total_plan": 4746,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 46,
+        "source_values": {
+          "total_credit": "2,546",
+          "crop_loan": "1,650",
+          "nfs": "950",
+          "ops": "250",
+          "total": "3,746",
+          "nps": "1,000",
+          "total_plan": "4,746"
+        }
+      }
+    },
+    {
+      "district": "Amravati",
+      "district_key": "amravati",
+      "total_credit": 3950,
+      "crop_loan": 2100,
+      "nfs": 3700,
+      "ops": 500,
+      "total": 8150,
+      "nps": 4100,
+      "total_plan": 12250,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 47,
+        "source_values": {
+          "total_credit": "3,950",
+          "crop_loan": "2,100",
+          "nfs": "3,700",
+          "ops": "500",
+          "total": "8,150",
+          "nps": "4,100",
+          "total_plan": "12,250"
+        }
+      }
+    },
+    {
+      "district": "Yavatmal",
+      "district_key": "yavatmal",
+      "total_credit": 3950,
+      "crop_loan": 2400,
+      "nfs": 1800,
+      "ops": 450,
+      "total": 6200,
+      "nps": 3100,
+      "total_plan": 9300,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 48,
+        "source_values": {
+          "total_credit": "3,950",
+          "crop_loan": "2,400",
+          "nfs": "1,800",
+          "ops": "450",
+          "total": "6,200",
+          "nps": "3,100",
+          "total_plan": "9,300"
+        }
+      }
+    },
+    {
+      "district": "Wardha",
+      "district_key": "wardha",
+      "total_credit": 2600,
+      "crop_loan": 1200,
+      "nfs": 1900,
+      "ops": 200,
+      "total": 4700,
+      "nps": 1600,
+      "total_plan": 6300,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 49,
+        "source_values": {
+          "total_credit": "2,600",
+          "crop_loan": "1,200",
+          "nfs": "1,900",
+          "ops": "200",
+          "total": "4,700",
+          "nps": "1,600",
+          "total_plan": "6,300"
+        }
+      }
+    },
+    {
+      "district": "Nagpur",
+      "district_key": "nagpur",
+      "total_credit": 8300,
+      "crop_loan": 1900,
+      "nfs": 22000,
+      "ops": 2000,
+      "total": 32300,
+      "nps": 31000,
+      "total_plan": 63300,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 50,
+        "source_values": {
+          "total_credit": "8,300",
+          "crop_loan": "1,900",
+          "nfs": "22,000",
+          "ops": "2,000",
+          "total": "32,300",
+          "nps": "31,000",
+          "total_plan": "63,300"
+        }
+      }
+    },
+    {
+      "district": "Bhandara",
+      "district_key": "bhandara",
+      "total_credit": 1512,
+      "crop_loan": 895,
+      "nfs": 770,
+      "ops": 200,
+      "total": 2482,
+      "nps": 900,
+      "total_plan": 3382,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 51,
+        "source_values": {
+          "total_credit": "1,512",
+          "crop_loan": "895",
+          "nfs": "770",
+          "ops": "200",
+          "total": "2,482",
+          "nps": "900",
+          "total_plan": "3,382"
+        }
+      }
+    },
+    {
+      "district": "Gondia",
+      "district_key": "gondia",
+      "total_credit": 2055,
+      "crop_loan": 755,
+      "nfs": 1500,
+      "ops": 200,
+      "total": 3755,
+      "nps": 1200,
+      "total_plan": 4955,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 52,
+        "source_values": {
+          "total_credit": "2,055",
+          "crop_loan": "755",
+          "nfs": "1,500",
+          "ops": "200",
+          "total": "3,755",
+          "nps": "1,200",
+          "total_plan": "4,955"
+        }
+      }
+    },
+    {
+      "district": "Chandrapur",
+      "district_key": "chandrapur",
+      "total_credit": 2450,
+      "crop_loan": 1250,
+      "nfs": 2100,
+      "ops": 450,
+      "total": 5000,
+      "nps": 3300,
+      "total_plan": 8300,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 53,
+        "source_values": {
+          "total_credit": "2,450",
+          "crop_loan": "1,250",
+          "nfs": "2,100",
+          "ops": "450",
+          "total": "5,000",
+          "nps": "3,300",
+          "total_plan": "8,300"
+        }
+      }
+    },
+    {
+      "district": "Gadchiroli",
+      "district_key": "gadchiroli",
+      "total_credit": 700,
+      "crop_loan": 415,
+      "nfs": 390,
+      "ops": 200,
+      "total": 1290,
+      "nps": 1600,
+      "total_plan": 2890,
+      "_audit": {
+        "source_page": 1,
+        "source_line": 54,
+        "source_values": {
+          "total_credit": "700",
+          "crop_loan": "415",
+          "nfs": "390",
+          "ops": "200",
+          "total": "1,290",
+          "nps": "1,600",
+          "total_plan": "2,890"
+        }
+      }
+    }
+  ],
+  "review_required": []
+}
